@@ -12,6 +12,7 @@ import os
 from pathlib import Path
 import subprocess
 import tempfile
+from source_notices import retain_notices
 
 ANTLR_VERSION = "4.13.2"
 ANTLR_SHA256 = "eae2dfa119a64327444672aff63e9ec35a20180dc5b8090b7a6ab85125df4d76"
@@ -108,6 +109,8 @@ def main():
         vocabulary = read_vocabulary(Path(directory) / (grammar.stem + ".interp"))
         source = render(grammar, lexer, parser, rules, vocabulary, lexer_path)
     args.output.mkdir(parents=True, exist_ok=True)
+    notices = retain_notices([grammar] + ([lexer_path] if lexer_path else []), args.output)
+    source = notices + source if notices else source
     (args.output / "grammar.mbt").write_text(source, encoding="utf-8", newline="\n")
     (args.output / "moon.pkg").write_text(
         'import { "wdgodghl/moonantlr" @runtime }\n', encoding="utf-8", newline="\n",

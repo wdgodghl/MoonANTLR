@@ -26,13 +26,13 @@ MoonANTLR 面向 ANTLR4 的 MoonBit 代码生成目标与运行时：让 `.g4` �
 
 ## 安装与运行
 
-Mooncakes 模块为 `wdgodghl/moonantlr`。本次验收版本为 **0.2.0**，安装时明确指定版本：
+Mooncakes 模块为 `wdgodghl/moonantlr`。本次验收版本为 **0.2.1**，安装时明确指定版本：
 
 ```sh
-moon add wdgodghl/moonantlr@0.2.0
+moon add wdgodghl/moonantlr@0.2.1
 ```
 
-旧的 0.1.2 发布包不包含本次验收的全部功能，请使用 0.2.0 或对应源码。
+旧的 0.1.2 发布包不包含本次验收的全部功能，请使用 0.2.1 或对应源码。
 
 需要 MoonBit 编译器 **1.0.0-rc1 或更新版本**。CI 固定使用 **1.0.0-rc1+3c0520448**，检查、构建和测试 wasm、wasm-gc、JS、native 四个目标。也可从源码运行：
 
@@ -137,3 +137,5 @@ moon run examples/typed
 ## 许可证
 
 核心组件采用 BSD-3-Clause，C# 派生组件采用 EPL-1.0。项目代码版权归 `wdgodghl`，上游代码与参考来源保留其原有版权。详见 [LICENSE](LICENSE) 和 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。
+
+两个生成入口均保留语法开头的注释，并将语法文件同目录的 LICENSE、COPYING、NOTICE 等文件原样复制到输出的 `licenses/<语法名称>/`；原生目标也保留被导入语法的声明。复制生成结果时应同时携带这些文件。工具不会推断未提供的许可证，也不会自动收集父目录中的声明文件；此类来源需要补充核对。将应用编译为独立 JS、WASM 或二进制分发时，还应随产品附带 MoonANTLR 及实际链接依赖的许可证。CI 使用 `python tools/check_distribution.py --self-test` 检查实际发布 ZIP，拒绝缺失或改动的声明。

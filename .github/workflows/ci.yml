@@ -65,6 +65,7 @@ jobs:
         run: |
           mkdir -p .local
           curl -fLsS --retry 3 -o .local/antlr.jar https://www.antlr.org/download/antlr-4.13.2-complete.jar
+          python tools/check_source_notices.py --jar .local/antlr.jar
           python tools/generate.py grammars/Json.g4 --output generated/json --jar .local/antlr.jar
           python tools/generate.py grammars/Arithmetic.g4 --output generated/arithmetic --jar .local/antlr.jar
           python tools/generate.py grammars/Csv.g4 --output generated/csv --jar .local/antlr.jar
@@ -101,3 +102,5 @@ jobs:
           git diff --exit-code -- generated tests csharp conformance
       - run: moon test --deny-warn
       - run: python tools/check_cli.py
+      - name: Verify notices in publication ZIP
+        run: python tools/check_distribution.py --self-test
