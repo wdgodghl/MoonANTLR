@@ -8,7 +8,7 @@ from upstream_actions import print_statements,lexer_bindings,validate_action
 ROOT=Path(__file__).resolve().parents[1]
 EXPECTED_CATEGORIES={'CompositeLexers':2,'CompositeParsers':15,'FullContextParsing':15,
     'LeftRecursion':98,'LexerErrors':12,'LexerExec':42,'Listeners':7,'ParseTrees':10,
-    'ParserErrors':34,'ParserExec':50,'SemPredEvalLexer':8,'SemPredEvalParser':26,'Sets':31}
+    'ParserErrors':34,'ParserExec':50,'SemPredEvalLexer':8,'SemPredEvalParser':26,'Sets':31,'Performance':7}
 
 def run(args,**kwargs):
     args=list(args)
@@ -32,7 +32,14 @@ def sections(path):
     data['type']=data['type'].replace('Composite','')
     return data
 
-def quoted(value):return json.dumps(value,ensure_ascii=False)
+def quoted(value):
+    rendered=json.dumps(value,ensure_ascii=False)
+    if len(rendered)<=8000:return rendered
+    if isinstance(value,str):
+        # Preserve every character of large upstream trees/attribute snapshots
+        # without exceeding MoonBit's source-column limit for one literal.
+        return '(\n'+' +\n'.join(json.dumps(value[i:i+2048],ensure_ascii=False) for i in range(0,len(value),2048))+'\n)'
+    return json.dumps(value,ensure_ascii=False,indent=2)
 
 def package_key(key):
     # MSVC repeats the package basename in object and executable paths.
@@ -42,7 +49,7 @@ def package_key(key):
 def descriptor_order(path):
     # Path ordering itself is case-insensitive on Windows and case-sensitive
     # on Unix. Case-fold explicitly to keep aliases and manifests identical.
-    return path.parent.name.casefold(),path.name.casefold()
+    return path.parent.name == 'Performance',path.parent.name.casefold(),path.name.casefold()
 
 def label_sites(source):
     result={}

@@ -22,3 +22,4 @@ a?b=c:d
 [output]
 """(s (e (e a) ? (e (e b) = (e c)) : (e d)) <EOF>)
 """
+

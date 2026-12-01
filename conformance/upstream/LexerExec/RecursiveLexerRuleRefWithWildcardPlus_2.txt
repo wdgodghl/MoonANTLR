@@ -21,3 +21,4 @@ WS : (' '|'\n')+;
 [errors]
 line 1:9 token recognition error at: 'x'
 line 3:16 token recognition error at: 'x'
+

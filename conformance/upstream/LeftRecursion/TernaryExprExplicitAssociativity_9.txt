@@ -26,3 +26,4 @@ a?b: c?d:e
 [output]
 """(s (e (e a) ? (e b) : (e (e c) ? (e d) : (e e))) <EOF>)
 """
+

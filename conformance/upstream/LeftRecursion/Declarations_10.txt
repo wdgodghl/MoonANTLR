@@ -26,3 +26,4 @@ s
 [output]
 """(s (declarator (declarator ( (declarator * (declarator a)) )) [ ]) <EOF>)
 """
+

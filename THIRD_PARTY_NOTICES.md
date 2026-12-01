@@ -13,6 +13,8 @@ reuses the Java output-model templates bundled in the official tool jar.
 The default error strategy ports the insertion/deletion, context recovery
 and error suppression logic of upstream `DefaultErrorStrategy.java`.
 The SLL conflict termination condition follows upstream `PredictionMode`.
+Adaptive prediction's left-recursive loop-entry pruning and shared prediction
+context merging follow `ParserATNSimulator` and `PredictionContextUtils`.
 Prediction and MoonBit emitters are implemented in this project.
 The upstream BSD-3-Clause license is reproduced in
 [licenses/ANTLR-LICENSE.txt](licenses/ANTLR-LICENSE.txt).
@@ -38,7 +40,8 @@ The tests and source mapping are documented in `docs/CSHARP_MIGRATION.md`.
 
 ## ANTLR runtime test descriptors
 
-`conformance/upstream` contains the original static functional descriptors and
+`conformance/upstream` contains all 357 original static descriptors, including
+the seven Performance regression descriptors, and the
 Java target template from ANTLR 4.13.2's `runtime-testsuite/resources`.
 They retain the upstream BSD-3-Clause license in `conformance/upstream/LICENSE`.
 `conformance/position_adjusting_test.mbt` adapts the descriptor's Java
@@ -46,5 +49,5 @@ PositionAdjustingLexer operations. Generated fixture packages under
 `generated/upstream` derive from those descriptor grammars. Source paths,
 reproduction and comparison boundaries are recorded in `conformance/README.md`.
 `tools/Upstream*.java`, `tools/upstream_oracle.py` and the CSharpTraceOracle
-test driver are MoonANTLR verification code; they do not replace the original
+and CSharpBoundaryOracle test drivers are MoonANTLR verification code; they do not replace the original
 reference helper sources.

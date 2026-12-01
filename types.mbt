@@ -49,6 +49,7 @@ pub struct Atn {
   adaptive_decisions : Array[Int32]
   adaptive_metadata : Bool
   adaptive_sites : Map[Int32, Int32]
+  block_ends : Map[Int32, Int32]
 }
 
 ///|

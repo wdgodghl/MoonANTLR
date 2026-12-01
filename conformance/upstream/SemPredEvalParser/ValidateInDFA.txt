@@ -23,3 +23,4 @@ x ; y
 [errors]
 line 1:0 no viable alternative at input 'x'
 line 1:4 no viable alternative at input 'y'
+

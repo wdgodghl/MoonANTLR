@@ -16,3 +16,4 @@ stat
 
 [input]
 x
+

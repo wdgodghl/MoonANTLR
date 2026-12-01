@@ -23,3 +23,4 @@ xyyxyxz
 [output]
 """(a x y y x y x z)
 """
+

@@ -19,3 +19,4 @@ s0-' '->:s3=>3
 
 [flags]
 showDFA
+

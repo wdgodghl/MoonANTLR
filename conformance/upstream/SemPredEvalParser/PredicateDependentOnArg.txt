@@ -28,3 +28,4 @@ a b
 [output]
 alt 2
 alt 1
+

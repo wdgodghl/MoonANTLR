@@ -18,3 +18,4 @@ start
 
 [input]
 a+b+a
+

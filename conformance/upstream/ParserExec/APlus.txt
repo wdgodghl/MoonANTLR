@@ -18,3 +18,4 @@ a b c
 [output]
 """abc
 """
+

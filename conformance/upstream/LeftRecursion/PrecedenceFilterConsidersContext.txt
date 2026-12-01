@@ -22,3 +22,4 @@ aa
 [output]
 """(prog (statement (letterA a)) (statement (letterA a)) <EOF>)
 """
+

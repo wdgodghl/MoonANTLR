@@ -1,0 +1,42 @@
+{
+  "upstream": "antlr/grammars-v4",
+  "commit": "7bb150f62f54e587f18e323b71fa0309bdec5056",
+  "sources": [
+    {
+      "path": "csharp/v6/CSharpLexer.g4",
+      "sha": "8ec5d774b5ef5ff16a82a90b5f0f8139023d030a",
+      "size": 31382,
+      "local": "grammars/csharp/CSharpLexer.g4"
+    },
+    {
+      "path": "csharp/v6/CSharpParser.g4",
+      "sha": "6ce8e651278548904747bdcd35d21c3618878411",
+      "size": 30701,
+      "local": "grammars/csharp/CSharpParser.g4"
+    },
+    {
+      "path": "csharp/v6/CSharpPreprocessorParser.g4",
+      "sha": "93c42f5b36586ca89031f3c1721f8fe5671930d5",
+      "size": 3656,
+      "local": "grammars/csharp/CSharpPreprocessorParser.g4"
+    },
+    {
+      "path": "csharp/v6/Java/CSharpLexerBase.java",
+      "sha": "4c3bd75a6b3120cb3b920146d5aa637131958b32",
+      "size": 2404,
+      "local": "tools/reference/csharp/CSharpLexerBase.java"
+    },
+    {
+      "path": "csharp/v6/Java/CSharpParserBase.java",
+      "sha": "a534475f5dafce456782deb9338657d70a24e9b3",
+      "size": 794,
+      "local": "tools/reference/csharp/CSharpParserBase.java"
+    },
+    {
+      "path": "csharp/v6/Java/CSharpPreprocessorParserBase.java",
+      "sha": "eb6bca3952fb465ad9d79559c94f86d447072895",
+      "size": 7538,
+      "local": "tools/reference/csharp/CSharpPreprocessorParserBase.java"
+    }
+  ]
+}

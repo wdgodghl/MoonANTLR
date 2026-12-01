@@ -22,17 +22,17 @@ MoonANTLR 面向 ANTLR4 的 MoonBit 代码生成目标与运行时：让 `.g4` �
 - 畸形 ATN、错误输入和不支持特性的回归测试。
 - 带通道筛选和安全游标操作的 Token 流、可读错误诊断和通用树折叠接口。
 
-预测按共享工作预算逐 Token 前瞻，支持 SLL／LL 冲突选择、上下文谓词、左递归属性帧、即时动作、规则生命周期和默认错误恢复。已迁移 ANTLR 4.13.2 的 13 类、350 个官方静态功能描述用例，逐项比较 Java 的 Token、树、诊断、动作及属性。宿主语言正文仍需绑定等义 MoonBit 实现。验证范围见[上游对照说明](conformance/README.md)和[架构说明](docs/ARCHITECTURE.md)。
+预测按共享工作预算逐 Token 前瞻，支持 SLL／LL 冲突选择、上下文谓词、左递归属性帧、即时动作、规则生命周期和默认错误恢复。已迁移 ANTLR 4.13.2 原有 13 类 350 项及 Performance 类 7 项，共 357 个官方静态描述用例，逐项比较 Java 的 Token、树、诊断、动作及属性。宿主语言正文仍需绑定等义 MoonBit 实现。验证范围见[上游对照说明](conformance/README.md)和[架构说明](docs/ARCHITECTURE.md)。
 
 ## 安装与运行
 
-Mooncakes 模块为 `wdgodghl/moonantlr`。本次验收版本为 **0.2.1**，安装时明确指定版本：
+Mooncakes 模块为 `wdgodghl/moonantlr`。本次验收版本为 **0.2.2**，安装时明确指定版本：
 
 ```sh
-moon add wdgodghl/moonantlr@0.2.1
+moon add wdgodghl/moonantlr@0.2.2
 ```
 
-旧的 0.1.2 发布包不包含本次验收的全部功能，请使用 0.2.1 或对应源码。
+旧的 0.1.2 发布包不包含本次验收的全部功能，请使用 0.2.2 或对应源码。
 
 需要 MoonBit 编译器 **1.0.0-rc1 或更新版本**。CI 固定使用 **1.0.0-rc1+3c0520448**，检查、构建和测试 wasm、wasm-gc、JS、native 四个目标。也可从源码运行：
 
@@ -120,7 +120,7 @@ moon run examples/typed
 
 ## 后续方向
 
-继续扩大真实语法兼容性，完善与上游一致的冲突处理、语义谓词、词法决策和结构化错误恢复；扩大规则属性类型、真实 C# 输入及上游运行时分类用例覆盖。
+可选后续工作包括更多真实语法与性能度量。当前固定语料、C# 异常输入、四目标执行及线上发布包的验收证据见[最终验收报告](docs/FINAL_ACCEPTANCE.md)；未解释差异和未执行用例会使验收门禁失败。
 
 ## 文档与来源
 
@@ -129,6 +129,7 @@ moon run examples/typed
 - [ANTLR4 兼容矩阵与计划交付](docs/ANTLR_COMPATIBILITY.md)
 - [ANTLR 4.13.2 完整兼容目标与验收](docs/ANTLR_CONFORMANCE.md)
 - [C# 真实语法迁移案例与接入成本](docs/CSHARP_MIGRATION.md)
+- [最终验收报告与独立发布包验证](docs/FINAL_ACCEPTANCE.md)
 - [验证与测试重现](docs/VERIFICATION.md)
 - [申报功能逐项验收清单](docs/DELIVERY_CHECKLIST.md)
 - [ANTLR 4.13.2](https://github.com/antlr/antlr4/tree/4.13.2)

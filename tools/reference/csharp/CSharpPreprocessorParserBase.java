@@ -201,4 +201,3 @@ abstract class CSharpPreprocessorParserBase extends Parser
         d.value = (d.expr1.value.equals("true") || d.expr2.value.equals("true") ? "true" : "false");
     }
 }
-

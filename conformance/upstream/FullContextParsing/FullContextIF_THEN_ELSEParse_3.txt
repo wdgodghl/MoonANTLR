@@ -30,3 +30,4 @@ line 1:38 reportAmbiguity d=1 (stat): ambigAlts={1, 2}, input='elsefoo}'
 
 [flags]
 showDiagnosticErrors
+

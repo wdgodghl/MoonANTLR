@@ -30,8 +30,9 @@ Caches belong to one parse and cannot retain another input's tokens or trees.
 `Grammar::parse_detailed` returns decision, full-context-fallback, DFA-state and
 cache-hit counters alongside the concrete context.
 
-This is a bounded implementation of adaptive prediction, not a port of the
-complete ANTLR `ParserATNSimulator`. Completed entry-rule alternatives are retained for local failure fallback. Lookahead follows the DFA until the alternatives resolve, the input ends or
+The snapshot convenience entries (`parse`/`parse_detailed`) retain completed
+entry-rule alternatives for local failure fallback. Their transactional search
+is distinct from committed ANTLR prediction in `parse_default`. Lookahead follows the DFA until the alternatives resolve, the input ends or
 the work budget is exhausted. Surviving alternatives remain available to the
 memoized executor. If several complete
 parses remain, the first complete grammar-order result is chosen. This does
@@ -66,7 +67,7 @@ predicates on the real token traversal and avoids structural DFA pruning. Result
 are scoped to a single parse. Lexer non-greedy decisions use ordered NFA closure;
 competing rules still use longest match with rule-order tie breaking.
 
-The default parser entry is strict. The opt-in recovery entry tries single Token
+`Grammar.parse` and `parse_context` are strict convenience entries. The opt-in recovery entry tries single Token
 insertion/deletion and caller-specified synchronization, returning diagnostics
 and an available tree. Inserted Tokens have empty text and zero-width spans.
 Unrecoverable input returns the furthest available root prefix, if any.
@@ -146,3 +147,30 @@ ATN closure sets. Predicate-dependent Lexer edges and start states are not cache
 Actions inside referenced Lexer rules are suppressed, matching Java. The pinned
 host adapters reject unknown action bodies and compare original stdout rather
 than returning strings taken from reference expectations.
+
+## Final acceptance changes in 0.2.2
+
+Adaptive prediction now merges equal return-state heads into shared context
+DAGs. The serialized block-end links support the original left-recursive
+loop-entry branch optimization. Pure symbolic SLL reach sets are cached using
+the complete configuration state, precedence and decision rule. Actual predicate
+values and full-context transitions are not cached. The seven upstream
+Performance regression inputs run under the unchanged default work budget.
+
+Nullable attribute accessors preserve Java null as `None`. Host action failures
+retain committed state and consumed Lexer position. The optional `diagnostic`
+callback on committed parser entries delivers diagnostics before a later host
+exception can prevent a result from returning. Existing signatures remain
+callable with their previous arguments.
+
+`csharp/observe_boundary` executes the same host bindings as application parsing
+and exposes partial tokens, failed action state, nullable frames and recovery
+diagnostics. It never consults reference answers. The Java boundary observer
+subclasses the original helpers and catches errors per input; it neither edits
+the grammar nor replaces the stream. Standard Boolean convenience preprocessing
+remains strict, while the observation/attribute APIs retain nullable Java results.
+
+Finite conformance evidence is not a formal proof for arbitrary grammars.
+Work budgets, manual host-body migration and the documented snapshot API
+behavior remain intentional boundaries. Final receipts distinguish complete
+fixed-corpus execution from those broader claims.

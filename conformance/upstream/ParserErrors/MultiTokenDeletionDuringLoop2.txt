@@ -14,3 +14,4 @@ abaaababc
 [errors]
 line 1:2 extraneous input 'a' expecting {'b', 'z', 'c'}
 line 1:6 extraneous input 'a' expecting {'b', 'z', 'c'}
+

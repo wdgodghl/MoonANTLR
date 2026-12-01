@@ -32,3 +32,4 @@ line 1:7 reportAmbiguity d=0 (a): ambigAlts={2, 3}, input='y'
 
 [flags]
 showDiagnosticErrors
+

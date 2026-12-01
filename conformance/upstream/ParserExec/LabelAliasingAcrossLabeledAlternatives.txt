@@ -25,3 +25,4 @@ xy
 [output]
 x
 y
+

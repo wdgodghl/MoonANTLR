@@ -35,3 +35,4 @@ expression
 [errors]
 """line 1:0 mismatched input '<EOF>' expecting {'(', BOOLEAN_LITERAL, ID, '$'}
 """
+

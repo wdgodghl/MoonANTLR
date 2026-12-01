@@ -19,3 +19,4 @@ x y
 [output]
 """(s (a (a x) y))
 """
+

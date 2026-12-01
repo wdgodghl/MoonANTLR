@@ -19,3 +19,4 @@ a.
 [errors]
 """line 1:1 mismatched input '.' expecting '!'
 """
+

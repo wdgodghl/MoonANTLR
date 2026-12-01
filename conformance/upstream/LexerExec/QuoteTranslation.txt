@@ -11,3 +11,4 @@ QUOTE : '"' ; // make sure this compiles
 [output]
 [@0,0:0='"',<1>,1:0]
 [@1,1:0='<EOF>',<-1>,1:1]
+

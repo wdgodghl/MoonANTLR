@@ -26,3 +26,4 @@ cde
 
 [flags]
 showDFA
+

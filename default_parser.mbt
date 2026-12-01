@@ -23,6 +23,7 @@ priv struct DefaultParser {
   predictor : Predictor
   budget : Budget
   diagnostics : Array[Diagnostic]
+  diagnostic : ((Diagnostic) -> Unit)?
   action : ParserAction?
   semantics : RuleSemantics?
   predicate : ParserPredicate?
@@ -101,6 +102,14 @@ fn DefaultParser::next_set(
 }
 
 ///|
+fn DefaultParser::emit(self : DefaultParser, diagnostic : Diagnostic) -> Unit {
+  self.diagnostics.push(diagnostic)
+  if self.diagnostic is Some(report) {
+    report(diagnostic)
+  }
+}
+
+///|
 fn DefaultParser::report(
   self : DefaultParser,
   expected : Array[Int32],
@@ -109,7 +118,7 @@ fn DefaultParser::report(
   self.collect_lexer_errors()
   if !self.recovering {
     let token = self.input.token(index.unwrap_or(self.pos))
-    self.diagnostics.push(
+    self.emit(
       SyntaxError(token.line, token.column, expected.filter(k => k != -2)).diagnostic(
         self.grammar,
       ),
@@ -165,7 +174,7 @@ fn DefaultParser::prediction_diagnostic(
       text.to_string() +
       "'"
   }
-  self.diagnostics.push({
+  self.emit({
     code: "prediction_" + event.kind,
     message,
     line: Some(line),
@@ -207,7 +216,7 @@ fn DefaultParser::collect_lexer_errors(self : DefaultParser) -> Unit {
   if self.input.lexer is Some(lexer) {
     let errors = lexer.diagnostics()
     for index in self.lexical_errors..<errors.length() {
-      self.diagnostics.push(errors[index].diagnostic(self.grammar))
+      self.emit(errors[index].diagnostic(self.grammar))
     }
     self.lexical_errors = errors.length()
   }
@@ -767,6 +776,7 @@ pub fn Grammar::parse_default(
   semantics? : RuleSemantics,
   arguments~ : Map[String, Json] = Map([]),
   shared~ : Map[String, Json] = Map([]),
+  diagnostic? : (Diagnostic) -> Unit,
 ) -> DefaultParseResult raise RuntimeError {
   let cursor = self.lexer_cursor(
     source,
@@ -788,6 +798,7 @@ pub fn Grammar::parse_default(
     semantics?,
     arguments~,
     shared~,
+    diagnostic?,
   )
 }
 
@@ -808,6 +819,7 @@ pub fn Grammar::parse_default_tokens(
   semantics? : RuleSemantics,
   arguments~ : Map[String, Json] = Map([]),
   shared~ : Map[String, Json] = Map([]),
+  diagnostic? : (Diagnostic) -> Unit,
 ) -> DefaultParseResult raise RuntimeError {
   let visible = TokenStream::new(tokens, channel~).visible_tokens()
   self.default_input(
@@ -822,6 +834,7 @@ pub fn Grammar::parse_default_tokens(
     semantics?,
     arguments~,
     shared~,
+    diagnostic?,
   )
 }
 
@@ -839,6 +852,7 @@ fn Grammar::default_input(
   semantics? : RuleSemantics,
   arguments~ : Map[String, Json] = Map([]),
   shared~ : Map[String, Json] = Map([]),
+  diagnostic? : (Diagnostic) -> Unit,
 ) -> DefaultParseResult raise RuntimeError {
   if self.parser.kind != 1 || self.rules.length() != self.parser.starts.length() {
     raise InvalidAtn("parser ATN and matching rule-name table required")
@@ -865,6 +879,7 @@ fn Grammar::default_input(
     predictor: Predictor::new(self.parser, budget),
     budget,
     diagnostics: [],
+    diagnostic,
     action: parser_action,
     semantics,
     predicate,

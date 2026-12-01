@@ -41,6 +41,7 @@ pub struct Atn {
   adaptive_decisions : Array[Int32]
   adaptive_metadata : Bool
   adaptive_sites : Map[Int32, Int32]
+  block_ends : Map[Int32, Int32]
 }
 pub fn Atn::lexer_cursor(Self, String, work_limit? : Int32, lexer_predicate? : (Int32, Int32, Int32, String) -> Bool, lexer_context_predicate? : (LexerPredicateEvent) -> Bool, lexer_action? : (LexerActionEvent, String) -> Unit raise RuntimeError, recover? : Bool) -> LexerCursor raise RuntimeError
 pub fn Atn::tokenize(Self, String, work_limit? : Int32, lexer_predicate? : (Int32, Int32, Int32, String) -> Bool, lexer_context_predicate? : (LexerPredicateEvent) -> Bool, lexer_action? : (LexerActionEvent, String) -> Unit raise RuntimeError) -> Array[Token] raise RuntimeError
@@ -89,8 +90,8 @@ pub(all) struct Grammar {
 pub fn Grammar::lexer_cursor(Self, String, work_limit? : Int32, lexer_predicate? : (Int32, Int32, Int32, String) -> Bool, lexer_context_predicate? : (LexerPredicateEvent) -> Bool, lexer_action? : (LexerActionEvent, String) -> Unit raise RuntimeError, recover? : Bool) -> LexerCursor raise RuntimeError
 pub fn Grammar::parse(Self, String, start_rule? : Int32, work_limit? : Int32, predicate? : (Int32, Int32, Token) -> Bool, lexer_predicate? : (Int32, Int32, Int32, String) -> Bool, lexer_context_predicate? : (LexerPredicateEvent) -> Bool, lexer_action? : (LexerActionEvent, String) -> Unit raise RuntimeError, parser_action? : (ParserActionEvent) -> Unit) -> ParseTree raise RuntimeError
 pub fn Grammar::parse_context(Self, String, start_rule? : Int32, work_limit? : Int32, predicate? : (Int32, Int32, Token) -> Bool, lexer_predicate? : (Int32, Int32, Int32, String) -> Bool, lexer_context_predicate? : (LexerPredicateEvent) -> Bool, lexer_action? : (LexerActionEvent, String) -> Unit raise RuntimeError, parser_action? : (ParserActionEvent) -> Unit) -> RuleContext raise RuntimeError
-pub fn Grammar::parse_default(Self, String, report_prediction? : Bool, prediction_mode? : PredictionMode, build_tree? : Bool, start_rule? : Int32, work_limit? : Int32, lexer_predicate? : (Int32, Int32, Int32, String) -> Bool, lexer_context_predicate? : (LexerPredicateEvent) -> Bool, lexer_action? : (LexerActionEvent, String) -> Unit raise RuntimeError, parser_action? : (ParserActionEvent) -> Unit, predicate? : (Int32, Int32, Token) -> Bool, semantics? : RuleSemantics, arguments? : Map[String, @json.Json], shared? : Map[String, @json.Json]) -> DefaultParseResult raise RuntimeError
-pub fn Grammar::parse_default_tokens(Self, Array[Token], original_tokens? : Array[Token], channel? : Int32, report_prediction? : Bool, prediction_mode? : PredictionMode, build_tree? : Bool, start_rule? : Int32, work_limit? : Int32, parser_action? : (ParserActionEvent) -> Unit, predicate? : (Int32, Int32, Token) -> Bool, semantics? : RuleSemantics, arguments? : Map[String, @json.Json], shared? : Map[String, @json.Json]) -> DefaultParseResult raise RuntimeError
+pub fn Grammar::parse_default(Self, String, report_prediction? : Bool, prediction_mode? : PredictionMode, build_tree? : Bool, start_rule? : Int32, work_limit? : Int32, lexer_predicate? : (Int32, Int32, Int32, String) -> Bool, lexer_context_predicate? : (LexerPredicateEvent) -> Bool, lexer_action? : (LexerActionEvent, String) -> Unit raise RuntimeError, parser_action? : (ParserActionEvent) -> Unit, predicate? : (Int32, Int32, Token) -> Bool, semantics? : RuleSemantics, arguments? : Map[String, @json.Json], shared? : Map[String, @json.Json], diagnostic? : (Diagnostic) -> Unit) -> DefaultParseResult raise RuntimeError
+pub fn Grammar::parse_default_tokens(Self, Array[Token], original_tokens? : Array[Token], channel? : Int32, report_prediction? : Bool, prediction_mode? : PredictionMode, build_tree? : Bool, start_rule? : Int32, work_limit? : Int32, parser_action? : (ParserActionEvent) -> Unit, predicate? : (Int32, Int32, Token) -> Bool, semantics? : RuleSemantics, arguments? : Map[String, @json.Json], shared? : Map[String, @json.Json], diagnostic? : (Diagnostic) -> Unit) -> DefaultParseResult raise RuntimeError
 pub fn Grammar::parse_detailed(Self, String, start_rule? : Int32, work_limit? : Int32, predicate? : (Int32, Int32, Token) -> Bool, lexer_predicate? : (Int32, Int32, Int32, String) -> Bool, lexer_context_predicate? : (LexerPredicateEvent) -> Bool, lexer_action? : (LexerActionEvent, String) -> Unit raise RuntimeError, parser_action? : (ParserActionEvent) -> Unit) -> ParseResult raise RuntimeError
 pub fn Grammar::parse_prefix(Self, String, start_rule? : Int32, work_limit? : Int32, predicate? : (Int32, Int32, Token) -> Bool, lexer_predicate? : (Int32, Int32, Int32, String) -> Bool, lexer_context_predicate? : (LexerPredicateEvent) -> Bool, lexer_action? : (LexerActionEvent, String) -> Unit raise RuntimeError, parser_action? : (ParserActionEvent) -> Unit) -> PrefixResult raise RuntimeError
 pub fn Grammar::parse_prefix_lazy(Self, String, start_rule? : Int32, work_limit? : Int32, lexer_predicate? : (Int32, Int32, Int32, String) -> Bool, lexer_context_predicate? : (LexerPredicateEvent) -> Bool, lexer_action? : (LexerActionEvent, String) -> Unit raise RuntimeError, parser_action? : (ParserActionEvent) -> Unit) -> PrefixResult raise RuntimeError
@@ -151,7 +152,9 @@ pub struct LexerCursor {
 pub fn LexerCursor::diagnostics(Self) -> Array[RuntimeError]
 pub fn LexerCursor::dump_dfa(Self, mode? : Int32) -> String
 pub fn LexerCursor::enable_dfa_trace(Self) -> Unit
+pub fn LexerCursor::mode_state(Self) -> (Int32, Array[Int32])
 pub fn LexerCursor::next_token(Self) -> Token raise RuntimeError
+pub fn LexerCursor::position(Self) -> (Int32, Int32, Int32)
 pub fn LexerCursor::seek(Self, Int32) -> Unit raise RuntimeError
 
 pub struct LexerDfa {

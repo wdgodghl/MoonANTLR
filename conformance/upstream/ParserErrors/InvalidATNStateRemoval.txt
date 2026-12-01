@@ -20,3 +20,4 @@ start
 
 [input]
 x:x
+

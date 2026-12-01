@@ -14,3 +14,4 @@ aabc
 [errors]
 line 1:1 extraneous input 'a' expecting {<EOF>, 'b'}
 line 1:3 token recognition error at: 'c'
+

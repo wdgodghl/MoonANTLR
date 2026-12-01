@@ -5,7 +5,7 @@
     {
       "group": "CompositeLexers",
       "name": "LexerDelegatorInvokesDelegateRule",
-      "descriptor_sha256": "89061fa9b9aa87ffa19fc5aa125e6ee701994254d0d083ff1383ddfcb657dcd3",
+      "descriptor_sha256": "d49dba56d3446f915df5e41aaeb022c6f43bb41e9cd8dc9ff48e5b5015ab7971",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -15,7 +15,7 @@
     {
       "group": "CompositeLexers",
       "name": "LexerDelegatorRuleOverridesDelegate",
-      "descriptor_sha256": "7aef57f77c146ec14d5cbf2e90e3320a0c1e80561758c0072f7bae664c6367df",
+      "descriptor_sha256": "9345d9bdd5c131a2ba235485f11d2706b417e509318bb7be5c9e763645144bc7",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -25,7 +25,7 @@
     {
       "group": "CompositeParsers",
       "name": "BringInLiteralsFromDelegate",
-      "descriptor_sha256": "044bbd217e54622a16e788a0d5844b3c4a26edb6f4c825fba9f2896d63af8286",
+      "descriptor_sha256": "c9380d71f79373d96f42a8bc46ea083ac941defbf1703d544b22740a9e439419",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -35,7 +35,7 @@
     {
       "group": "CompositeParsers",
       "name": "CombinedImportsCombined",
-      "descriptor_sha256": "736ac8f84bff7098a6ad5f068cc3b587d2437760571d59b6f7296aedaaed057f",
+      "descriptor_sha256": "17603960ac6c581a1752ad5b7df0a482a49eb9be5b62bb51f895c04dfb676d88",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -45,7 +45,7 @@
     {
       "group": "CompositeParsers",
       "name": "DelegatesSeeSameTokenType",
-      "descriptor_sha256": "52a8e72e04c3057217edd9bb9649d9940884c4567baa5d4dcb8cff2fd0c92ff0",
+      "descriptor_sha256": "f7d61a85f2f4a4ed1e7e7a86c74ece7d4cc22caa815dd6f02971b76f1f0a8582",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -55,7 +55,7 @@
     {
       "group": "CompositeParsers",
       "name": "DelegatorAccessesDelegateMembers",
-      "descriptor_sha256": "bf8f82795f41f8811df9c17fbee46e4798f1b16099c8282da7ec0ece5535814c",
+      "descriptor_sha256": "903c64b2ade978252782d4d2711211223a35f3a06e942227f2549dc16a2765d0",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -65,7 +65,7 @@
     {
       "group": "CompositeParsers",
       "name": "DelegatorInvokesDelegateRule",
-      "descriptor_sha256": "962c907398756a42411b9f06e85bb298b93f52cb9829276cd14b785c2376efc8",
+      "descriptor_sha256": "4932ebc003fba6c70af35bb836ce07ef15b35a650b4e035ad8336563dd81865b",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -75,7 +75,7 @@
     {
       "group": "CompositeParsers",
       "name": "DelegatorInvokesDelegateRuleWithArgs",
-      "descriptor_sha256": "265e9944148968d0a6b6cfa34bddbca8741348a3b995538139b07885df218d30",
+      "descriptor_sha256": "d4855b00bf00f47146bb5f73afde0268c6cebc9f069f50232f87739509d900c4",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -85,7 +85,7 @@
     {
       "group": "CompositeParsers",
       "name": "DelegatorInvokesDelegateRuleWithReturnStruct",
-      "descriptor_sha256": "be19357c11beaa911d21682a51b5f53368eb57a7925783813079ab271356e2fb",
+      "descriptor_sha256": "32040194d71e73fe3c061d82f1cc8304a8bd3e7b515f17357da3a436a81a2dec",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -95,7 +95,7 @@
     {
       "group": "CompositeParsers",
       "name": "DelegatorInvokesFirstVersionOfDelegateRule",
-      "descriptor_sha256": "4f607efd79c157e694b68fb79bc7e8fbf9c2ac7de0f24a04dd1731883f3136b8",
+      "descriptor_sha256": "6644db7df5025c05825058972ab5b03494d18bd4e2680eb45870868237c9b1c8",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -105,7 +105,7 @@
     {
       "group": "CompositeParsers",
       "name": "DelegatorRuleOverridesDelegate",
-      "descriptor_sha256": "6052563c79072d5262994af4d4cc2dcc5a30bb4ca4558e9bc274c2e3c61438aa",
+      "descriptor_sha256": "dd55426db33984c8a5f488f070fefcbe2a1d2ec301ae28c4a1d0802b5130ab03",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -115,7 +115,7 @@
     {
       "group": "CompositeParsers",
       "name": "DelegatorRuleOverridesDelegates",
-      "descriptor_sha256": "aab31b078e90e442df21595e3f3261d9f2015e95bb7218c7e09e83c549c205f4",
+      "descriptor_sha256": "a1f07ffbea18a1e1cae4df5a42d4ba1e763b1a35639fb9ec3cf0753b2c2fc06a",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -125,7 +125,7 @@
     {
       "group": "CompositeParsers",
       "name": "DelegatorRuleOverridesLookaheadInDelegate",
-      "descriptor_sha256": "c8df88a643a777a7d79a2e5c343cfd5ca95dd9411e1616a2c907fb1495d4c5e6",
+      "descriptor_sha256": "1089ad066071da000fe0511d3c73560760c663a308dd6ea167fc19cf18e8a472",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -135,7 +135,7 @@
     {
       "group": "CompositeParsers",
       "name": "ImportedGrammarWithEmptyOptions",
-      "descriptor_sha256": "3103577febcf9090650f6205a3b2b9c17112126daaf1b888f1cb520b584c3f10",
+      "descriptor_sha256": "44a8bc6cecc59e05c689b1390c244ffeacb0f39f9bd400a91a1a40cc1a5cd032",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -145,7 +145,7 @@
     {
       "group": "CompositeParsers",
       "name": "ImportedRuleWithAction",
-      "descriptor_sha256": "6fb97d9b24deebe3bac1128ae3d5238b54a7f59469aae472b09d327525a0ff23",
+      "descriptor_sha256": "558be5eddb6270f143763b8ead5bb7f76b852acbb26bad69f0dccd40298b4a5d",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -155,7 +155,7 @@
     {
       "group": "CompositeParsers",
       "name": "ImportLexerWithOnlyFragmentRules",
-      "descriptor_sha256": "d9d3635b3e4c8b475426ccafb332d24e8d7fd8a1dfd70fb48bbb1c9afe2f9569",
+      "descriptor_sha256": "545fcc8215ae80a1b29af9ed41230f3e5608239a5cb3e324540f242ccea60059",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -165,7 +165,7 @@
     {
       "group": "CompositeParsers",
       "name": "KeywordVSIDOrder",
-      "descriptor_sha256": "e21629dac2dfe95f8dfb3c64c6c6f4309246e614d97abc24836bc27303a1c138",
+      "descriptor_sha256": "b28e0a6409094f265e04865cfd615a96955c8a4cd61d2a263d6369ae11387917",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -175,7 +175,7 @@
     {
       "group": "FullContextParsing",
       "name": "AmbiguityNoLoop",
-      "descriptor_sha256": "e4d8648cefc8359cc714fc6bed093a22242026cd39280fc0fdd0bd2a203f5bac",
+      "descriptor_sha256": "7e56139d84aa65313a8f3998d24435dd69a165b1006a79667111596f4509c3cf",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [
@@ -187,7 +187,7 @@
     {
       "group": "FullContextParsing",
       "name": "AmbigYieldsCtxSensitiveDFA",
-      "descriptor_sha256": "4cd00a126e319e3dbc56ab17c4599d2d45b2539de5fa8c27927a5bdf3976e060",
+      "descriptor_sha256": "9ee2374d33434d1571a40e6249e55c2f0a1ebd4dae9ecefe2e846dcfee75d7eb",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [
@@ -199,7 +199,7 @@
     {
       "group": "FullContextParsing",
       "name": "CtxSensitiveDFA_1",
-      "descriptor_sha256": "8f29c342b5f46acf97a5c95a6b4c699b8852257279c88718204b9c51faad6b70",
+      "descriptor_sha256": "5a39312672b0b0241933f0af5c51d7254da3cd1ff2a280e7100b86cfeb4bcf60",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [
@@ -211,7 +211,7 @@
     {
       "group": "FullContextParsing",
       "name": "CtxSensitiveDFA_2",
-      "descriptor_sha256": "70ae8f3a590daefe9b1b0f06824737bd17aaa1a7f8b55778c114bb36688fe2e5",
+      "descriptor_sha256": "1190461914fe23439b751d66f81be863286b5b52f945191cad5d76b97a4c1b4d",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [
@@ -223,7 +223,7 @@
     {
       "group": "FullContextParsing",
       "name": "CtxSensitiveDFATwoDiffInput",
-      "descriptor_sha256": "200aa40e2582fd3dd793eb8628fed87d715c89ce64a7155b5097babdc722cf09",
+      "descriptor_sha256": "3391c315ed54b542f64719740efacac9606e4b43c79919d55e0e635f93856d8b",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [
@@ -235,7 +235,7 @@
     {
       "group": "FullContextParsing",
       "name": "ExprAmbiguity_1",
-      "descriptor_sha256": "a817d67059e2f92c47268dbec790c78db13d84864a5a643a76a45ec04f2e2484",
+      "descriptor_sha256": "c452c1d7eefd1a0d168d1de31c45eb9b0053e2d502308e1c1d66489ab09f504c",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [
@@ -247,7 +247,7 @@
     {
       "group": "FullContextParsing",
       "name": "ExprAmbiguity_2",
-      "descriptor_sha256": "e4372a807b20ff1d3bc58c379ec99d6be4fe62710c04d325c76059570945a6aa",
+      "descriptor_sha256": "4885f74685260b5f7bee0734f38d57d5acc744f09f9577136391ce0dbc8e2b3b",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [
@@ -259,7 +259,7 @@
     {
       "group": "FullContextParsing",
       "name": "FullContextIF_THEN_ELSEParse_1",
-      "descriptor_sha256": "2ab6fa5b7a2d54353610fa9bb09539b3972b57b1ac671db6898c2e19679bd2f2",
+      "descriptor_sha256": "fc1433e64ea88c7e314332f6c758d9aeb71d6831d78fba5d9788b45370e0c661",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [
@@ -271,7 +271,7 @@
     {
       "group": "FullContextParsing",
       "name": "FullContextIF_THEN_ELSEParse_2",
-      "descriptor_sha256": "721d3b9dfb5e9bc5cda7ab0767f180fec7c4b88e59df06b5dcd48b2e5bde46d1",
+      "descriptor_sha256": "6bb43dd224218bfac185766dac5f3f2f9d5c211d3e9960f36036ae7f99b76c45",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [
@@ -283,7 +283,7 @@
     {
       "group": "FullContextParsing",
       "name": "FullContextIF_THEN_ELSEParse_3",
-      "descriptor_sha256": "98f277f9b8410344e4eaa34a8f90958de29dd96ae69ce71bcb9892196a1ccdc3",
+      "descriptor_sha256": "6f00586e6a499a8fd8b7e74a492afc956f179a5cc02dff72e55bbfaa29810d22",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [
@@ -295,7 +295,7 @@
     {
       "group": "FullContextParsing",
       "name": "FullContextIF_THEN_ELSEParse_4",
-      "descriptor_sha256": "aeb519e5adb54a303e94c099d61018a1205234b6d6a360d5f73a6d7c5c4156a4",
+      "descriptor_sha256": "d943002338979b2bfeece028f2c7db7eb6bb76335be5da95699fae45e4e77f5d",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [
@@ -307,7 +307,7 @@
     {
       "group": "FullContextParsing",
       "name": "FullContextIF_THEN_ELSEParse_5",
-      "descriptor_sha256": "f4975dd61d16ebbe8e4e320973390da85581506f676da9c372ff4a2a37ae9cb2",
+      "descriptor_sha256": "dfe377f674f26ddbe324bda2ace6ac04b0acb484816545832219884c52c8f646",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [
@@ -319,7 +319,7 @@
     {
       "group": "FullContextParsing",
       "name": "FullContextIF_THEN_ELSEParse_6",
-      "descriptor_sha256": "f4975dd61d16ebbe8e4e320973390da85581506f676da9c372ff4a2a37ae9cb2",
+      "descriptor_sha256": "dfe377f674f26ddbe324bda2ace6ac04b0acb484816545832219884c52c8f646",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [
@@ -331,7 +331,7 @@
     {
       "group": "FullContextParsing",
       "name": "LoopsSimulateTailRecursion",
-      "descriptor_sha256": "4ff2b7525c247b5f839a3c171f9012c5534a76a722cb70186f8f326c1a116416",
+      "descriptor_sha256": "441fe51472bc3f132e1a0b8ddd4ef9475eab795b9aee9343395bbd784f937b88",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [
@@ -343,7 +343,7 @@
     {
       "group": "FullContextParsing",
       "name": "SLLSeesEOFInLLGrammar",
-      "descriptor_sha256": "0ca950bcf3fcb25522f291f6c1af0d9d6bd002279fec33d1a292033de450f7ab",
+      "descriptor_sha256": "aad214e4bcffb7ea24864b62a9ac52d0ca182f5b0d2a3efcbee730298799596d",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [
@@ -355,7 +355,7 @@
     {
       "group": "LeftRecursion",
       "name": "AmbigLR_1",
-      "descriptor_sha256": "c815841ab308a0401c06d8c47f9f1d97279aa0a5a8572de06ed4f7b484c27215",
+      "descriptor_sha256": "348a2b03b03a6761051d8ce315aaa4ef55f1827192dda81111e23af40b670a7d",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -365,7 +365,7 @@
     {
       "group": "LeftRecursion",
       "name": "AmbigLR_2",
-      "descriptor_sha256": "54681cc16675a64c00f4814d310253cff7bfed7d961937fb8ae17544194c5a42",
+      "descriptor_sha256": "0d197f7adc5e682defe2f25de01277519c477e22dfb54e11bf124bb4355506b4",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -375,7 +375,7 @@
     {
       "group": "LeftRecursion",
       "name": "AmbigLR_3",
-      "descriptor_sha256": "895599db935ddc45f305ce05d716501bee93a6a96dfe3c4c53d148fdc710f3b2",
+      "descriptor_sha256": "df2785986fe3341194818d283055b887832f1a464b5756b922891802bd2d6a7e",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -385,7 +385,7 @@
     {
       "group": "LeftRecursion",
       "name": "AmbigLR_4",
-      "descriptor_sha256": "e4fff58e540a2f77bff52222c832951db7e42bea4829504ea849d7815bc77a66",
+      "descriptor_sha256": "a60145b074166415f7f949cf060dd043e8d9a7c41e1eed225b959864675b79b1",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -395,7 +395,7 @@
     {
       "group": "LeftRecursion",
       "name": "AmbigLR_5",
-      "descriptor_sha256": "3ea8eb41ef7b2f058e6f8e6447b1f84a5fa259cf9d685a79132f295d0f2f4f2c",
+      "descriptor_sha256": "923992261e29451daf7d1f5cdc903b22932d7a2dffd9830460534a3e24e9d0de",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -405,7 +405,7 @@
     {
       "group": "LeftRecursion",
       "name": "Declarations_1",
-      "descriptor_sha256": "f36461ca312abbd0c0f282b928a79a4d8d604d3b6a7e84e66e910b69c4439306",
+      "descriptor_sha256": "253ca5d8659b532f43d2dda065502c06922104e0c80a8877b3fdda617e811dac",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -415,7 +415,7 @@
     {
       "group": "LeftRecursion",
       "name": "Declarations_10",
-      "descriptor_sha256": "8077ceb19d4ca392af3d26fb3877a53f9ae297346f5c03bbc2fdb5ebbace59ea",
+      "descriptor_sha256": "09cb0523ba945aea4ee46bf27c8de5460de741b9d73ba1f5d8a3a38f9047b5c6",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -425,7 +425,7 @@
     {
       "group": "LeftRecursion",
       "name": "Declarations_2",
-      "descriptor_sha256": "258d028cf8e090e894b1bd9c758aeac805079a1b6bab8a6913470cfb39c195a6",
+      "descriptor_sha256": "7c07cdd8125c7d2161302c988259ea19dd91703aab09a8ffc757f91003062389",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -435,7 +435,7 @@
     {
       "group": "LeftRecursion",
       "name": "Declarations_3",
-      "descriptor_sha256": "8969118322208166c212f35457a96624d69ad2898c17071a754268dbc0d1b831",
+      "descriptor_sha256": "3294de78a5f1c20b11114f33264d2ac2a41ceac38de7f44dbf341e5fb4623c3d",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -445,7 +445,7 @@
     {
       "group": "LeftRecursion",
       "name": "Declarations_4",
-      "descriptor_sha256": "695413b685b81341689d7c7deeee95104c56063c5449b327fc2ac4435adfc08d",
+      "descriptor_sha256": "d2f3dd8a639277aebac72255e98a448a4a8e6aca721c238c66fcb16d83d26c6d",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -455,7 +455,7 @@
     {
       "group": "LeftRecursion",
       "name": "Declarations_5",
-      "descriptor_sha256": "18e4dae34fd22cd2ac12264c78d47ca0c3469b3f53785a231c890bb67ec8ba5a",
+      "descriptor_sha256": "22ffbc7feb5b15927cc4577f23a0a4f710f3982793a26dbd89c586adb2359983",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -465,7 +465,7 @@
     {
       "group": "LeftRecursion",
       "name": "Declarations_6",
-      "descriptor_sha256": "ada0654fe7bb198eae4a2e1ab8796632d349f4a437960c3c4c4d3df80250341a",
+      "descriptor_sha256": "9e670d8253516d21324287306707de28c2de1a76768bbbf5f5db70da1465e996",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -475,7 +475,7 @@
     {
       "group": "LeftRecursion",
       "name": "Declarations_7",
-      "descriptor_sha256": "b37ae65b396d41d385efa464a3179d264aef9524d617973f2ca7765ddd6a8304",
+      "descriptor_sha256": "25c3f0d1d5f3276a0e04e9dff0196549fbbd05a6eb937850dc8b9c4ad9f97b37",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -485,7 +485,7 @@
     {
       "group": "LeftRecursion",
       "name": "Declarations_8",
-      "descriptor_sha256": "cdc548de8158190723b37e49bb38204895456ff7c8b84163859d11624a1ec039",
+      "descriptor_sha256": "a67e45010ec1b1711701cf7a2852b3ec37ef4dfbc8e41bc6d6ead4406a39d141",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -495,7 +495,7 @@
     {
       "group": "LeftRecursion",
       "name": "Declarations_9",
-      "descriptor_sha256": "fc9e5555f7d31995dd3cbcc17d40b4bed1a2785f73d412823549ca16c17b8e7d",
+      "descriptor_sha256": "4c560853f4a4423e13f9ee631ec1b3be5edfbb24c4eaaac9f7bdeb93bfe7620e",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -505,7 +505,7 @@
     {
       "group": "LeftRecursion",
       "name": "DirectCallToLeftRecursiveRule_1",
-      "descriptor_sha256": "000077e2a8194195a6a1221244c5be809d18592504803005eb20ec321bb3a0cd",
+      "descriptor_sha256": "a6dc4165344aade938fa51c388b3001f3948b15773af11b51fd79d8ebafebfa1",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -515,7 +515,7 @@
     {
       "group": "LeftRecursion",
       "name": "DirectCallToLeftRecursiveRule_2",
-      "descriptor_sha256": "2358830129f887cd31a02356eb554409452432d5b9d21b10009937c5ca160ce8",
+      "descriptor_sha256": "6a754581fd3656f9b2e39fddca8377d85455392d29fd8b41d00a6165e11386d9",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -525,7 +525,7 @@
     {
       "group": "LeftRecursion",
       "name": "DirectCallToLeftRecursiveRule_3",
-      "descriptor_sha256": "673ac8e931e42f8f38f87b9106aec908a00c77c431359aa26dcef67ca21cf9f4",
+      "descriptor_sha256": "89d40c9a27e8641540c47ed0a5f07ea7a6a2e19788801985a2da9fe7fec26f0d",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -535,7 +535,7 @@
     {
       "group": "LeftRecursion",
       "name": "Expressions_1",
-      "descriptor_sha256": "70430d43c8fd6e180ac00796e78d7c566687e0f07ba1b6c4afe53c82b0033841",
+      "descriptor_sha256": "b52ffffa6979809fe815b5be7454ea8d09f614e0e3edb15721907494e53a7ecc",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -545,7 +545,7 @@
     {
       "group": "LeftRecursion",
       "name": "Expressions_2",
-      "descriptor_sha256": "34e4afe06f7431e690fd7b42f95f842370b6bf4b3445dd0b1b48869739f970fa",
+      "descriptor_sha256": "5dbacfcf5c181fdb6a346bc8a147103284859e5431ad08fa18d7ddc9647e7d9e",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -555,7 +555,7 @@
     {
       "group": "LeftRecursion",
       "name": "Expressions_3",
-      "descriptor_sha256": "aa6db3b84b15621ada3f07bc78b33c411b568b4986b876588e60a5999b87bd64",
+      "descriptor_sha256": "cb6a1141ad7d05c8fc6e3d6bcb0c1b1093079ff9c244c7dbb7cac2b7a6adf596",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -565,7 +565,7 @@
     {
       "group": "LeftRecursion",
       "name": "Expressions_4",
-      "descriptor_sha256": "e77b095425de5934036ae42b2571cbbf190d2b6f4b01464aa2b71c21741fd820",
+      "descriptor_sha256": "86f2c9069d16a4d381f79627d13885baed1fd634daca5653c652152df5096160",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -575,7 +575,7 @@
     {
       "group": "LeftRecursion",
       "name": "Expressions_5",
-      "descriptor_sha256": "a821db69d81a95204934bc1dc51feda495b17692f7506e6b3de3933168623631",
+      "descriptor_sha256": "b60efdb79d197a7f3c3bc1292428de58c7a889fa69f90357928c9a4640aad38e",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -585,7 +585,7 @@
     {
       "group": "LeftRecursion",
       "name": "Expressions_6",
-      "descriptor_sha256": "b72cde99a8d4eceb9a97a60361a85b252a49dcfba0612d572185082d85ad2163",
+      "descriptor_sha256": "a0f876307806d58dd452928b9dfb2fd9aeffdf62ee03d2707a93bc30742e3c71",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -595,7 +595,7 @@
     {
       "group": "LeftRecursion",
       "name": "Expressions_7",
-      "descriptor_sha256": "09a47311cc02a8a6e4deb38774c3ef12e590f0ce4c11218e428796ecc3739199",
+      "descriptor_sha256": "347475b5cc4fe8ef4be0609ddbfaf8e79a2e1ee96b7fd0cf84e5bbc8c41fd39b",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -605,7 +605,7 @@
     {
       "group": "LeftRecursion",
       "name": "JavaExpressions_1",
-      "descriptor_sha256": "96532e91d8c8eb90e912b41e05880c4faafc75c6b9bc986091524da6ad5d7c73",
+      "descriptor_sha256": "df7dab0fe8e232226e75c375e1461791cf1d696ece5f5afc8a57f5f30a8fc206",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -615,7 +615,7 @@
     {
       "group": "LeftRecursion",
       "name": "JavaExpressions_10",
-      "descriptor_sha256": "044803fa31e494f22de349ea9c7c9fa381d716b45ea254314f1eb5e11e931334",
+      "descriptor_sha256": "985ec7fd743d7680c79e63a5d835b0b458ebaf1d23be204784e38bde6e834b1c",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -625,7 +625,7 @@
     {
       "group": "LeftRecursion",
       "name": "JavaExpressions_11",
-      "descriptor_sha256": "b95d3f2dc8b06bc8d498f86537922204441ac5a8848168eb50038e722ececde0",
+      "descriptor_sha256": "1189dfaa99104f197205ce662215485c49fcbb32d4b8ed9f71c155b540258125",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -635,7 +635,7 @@
     {
       "group": "LeftRecursion",
       "name": "JavaExpressions_12",
-      "descriptor_sha256": "4f514ed6d5388b25fd34b46135d46564f75545d989752b2409a02b5c24ad9305",
+      "descriptor_sha256": "984cd83559c662294dc9f9f4323574b2aee05b41c0a441d0021737fb6c5401b6",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -645,7 +645,7 @@
     {
       "group": "LeftRecursion",
       "name": "JavaExpressions_2",
-      "descriptor_sha256": "01010e91eed4837545193478e6e51738a331cfd95b27c41e2772341e6685a2f3",
+      "descriptor_sha256": "da4e9c84f1255b532714b687c2406aeddfd5a8fffdac3faea6321c8ea7031638",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -655,7 +655,7 @@
     {
       "group": "LeftRecursion",
       "name": "JavaExpressions_3",
-      "descriptor_sha256": "8d18e8fcc0f5b32e92ce07745d421bcbac226c7b261c0a299ff49143cd660ded",
+      "descriptor_sha256": "2f1f978cff299475c59e9d9d048c0572bc01f5bb21309c7e9f738cc0f40d5b57",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -665,7 +665,7 @@
     {
       "group": "LeftRecursion",
       "name": "JavaExpressions_4",
-      "descriptor_sha256": "327cd05d3ec7e574d455e0a46d83c90876f0b40884c3e60dda94999f28b9ec92",
+      "descriptor_sha256": "fcf807bdef588a569864936e56e0914eb9abac24f665a459911f9b52d9a197c7",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -675,7 +675,7 @@
     {
       "group": "LeftRecursion",
       "name": "JavaExpressions_5",
-      "descriptor_sha256": "dfa99e21cce200015221c53560ab88985bdb14eed3220088c2450906e5301d71",
+      "descriptor_sha256": "ca3b8812b26538150b72c3eef7dcb8a8242bd81c11612d3142b63286cd6ac6ab",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -685,7 +685,7 @@
     {
       "group": "LeftRecursion",
       "name": "JavaExpressions_6",
-      "descriptor_sha256": "f2a42ee5312e379ef420cc2cde66d0c04d764eec86a23bc9c05ae08233ecb7b3",
+      "descriptor_sha256": "ea87ba7b74898941f5a07a37a48cb3ba1c028e6ae8f42251a7ee4ce128f33762",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -695,7 +695,7 @@
     {
       "group": "LeftRecursion",
       "name": "JavaExpressions_7",
-      "descriptor_sha256": "b5ea1382b8a69496d3b1463b9239f72404752d48ea0eccee6f8f13a288865158",
+      "descriptor_sha256": "c4add875991d6c80c16a20f2f180f2c7f02729face07d26ea476e9fbca382974",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -705,7 +705,7 @@
     {
       "group": "LeftRecursion",
       "name": "JavaExpressions_8",
-      "descriptor_sha256": "d06e3278ba31b1ac8f27138ccfa8adcba9a48fab33e783b74842ef1830bf33ef",
+      "descriptor_sha256": "61460546e01bb32c57f29beebce383097a6c5aa6b9aa4104b3b8beaef2dcf995",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -715,7 +715,7 @@
     {
       "group": "LeftRecursion",
       "name": "JavaExpressions_9",
-      "descriptor_sha256": "502f8bb0b7b91e2cfc48c080e55cc68746f817b439fbbab3d50e4844f7127a78",
+      "descriptor_sha256": "ed9df823c11b130c1c4ab1f5fa8b32e3ae495d5a5e4dd6107c1f3276a48b1300",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -725,7 +725,7 @@
     {
       "group": "LeftRecursion",
       "name": "LabelsOnOpSubrule_1",
-      "descriptor_sha256": "4c793a159c7d6c98b278e60175bb1a30403d5ae23ac5f486bea388d100794f1d",
+      "descriptor_sha256": "3bf74f41f00b4ff5fc61e6d42c0440a288385e1c0bc9453149c675536534ab53",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -735,7 +735,7 @@
     {
       "group": "LeftRecursion",
       "name": "LabelsOnOpSubrule_2",
-      "descriptor_sha256": "5ce5da46b0d58a48d42f7093cacdf986bfcc909a0c6717342dc197ebc57e9ca6",
+      "descriptor_sha256": "0c7a95480039d2f2d6e2fad9612e9cbb9503383feda542f219c2c9a4efc7cc57",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -745,7 +745,7 @@
     {
       "group": "LeftRecursion",
       "name": "LabelsOnOpSubrule_3",
-      "descriptor_sha256": "ff6ae2a94c0e5f497e0c65239aa908a7695f16ec01915ecea1fac0a35f413525",
+      "descriptor_sha256": "c393936597072a780ca06ae74a92eaeb46eb788cd8b24aeacaf583c129b70655",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -755,7 +755,7 @@
     {
       "group": "LeftRecursion",
       "name": "MultipleActions_1",
-      "descriptor_sha256": "1cbf5765876d643c3b99d45ed3be48c129213799e4534a901243265d1c1332c5",
+      "descriptor_sha256": "2e28881f07070280e23759d5928b670eec36ce26a3608161dc1cefccc5844296",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -765,7 +765,7 @@
     {
       "group": "LeftRecursion",
       "name": "MultipleActions_2",
-      "descriptor_sha256": "7154f05fdeb18fa5ba148bf02e1ded6912dab5fb695afd9a07731c6c3d751d58",
+      "descriptor_sha256": "c720bfef8217b04f8d52918b823845bc781e42f4a411db8aebbabfb6cf711f4a",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -775,7 +775,7 @@
     {
       "group": "LeftRecursion",
       "name": "MultipleActions_3",
-      "descriptor_sha256": "22a578eadfc74da1ab70fc5baa400b8397947664c92f425777872f47fd1a0f47",
+      "descriptor_sha256": "a58cb36ba74dd01b740a66a0b1a99d3d0e6ae35ac8bf4164d5972f4ae2c23eb4",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -785,7 +785,7 @@
     {
       "group": "LeftRecursion",
       "name": "MultipleActionsPredicatesOptions_1",
-      "descriptor_sha256": "254621ddd5d8909d6c4ce1df8fdb0181ce6eda5adc2e7d001ddd3be0098345bd",
+      "descriptor_sha256": "ae7ce97409246c7c739218d5e3a06897fcba18921c2fb42493be67c397c758d4",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -795,7 +795,7 @@
     {
       "group": "LeftRecursion",
       "name": "MultipleActionsPredicatesOptions_2",
-      "descriptor_sha256": "8d92baede962c63fd1f3ac1cd7811685914fa0a62bbf1a0e19c8666f720a0c96",
+      "descriptor_sha256": "c9bceacbef76ffbbb678af4e21b41863003a20e2a2781d03211e1278efb680a0",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -805,7 +805,7 @@
     {
       "group": "LeftRecursion",
       "name": "MultipleActionsPredicatesOptions_3",
-      "descriptor_sha256": "9bf93410af26b0ccac352b7656c8a5216f8b88b0ec4421eed656f5bfb60d0ced",
+      "descriptor_sha256": "97bad79fcae5261c48629111ae43528f10279e2039606f42c6d9984fa9357bd0",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -815,7 +815,7 @@
     {
       "group": "LeftRecursion",
       "name": "MultipleAlternativesWithCommonLabel_1",
-      "descriptor_sha256": "6b0c9ae8bf43f502bdd1ed28197ca42ba575c7c2caefc8794e9af155ba12ca1f",
+      "descriptor_sha256": "ab1e2b595fbb5385100928effd3a74137aa95bc38d685a9eb1a9983d25106b55",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -825,7 +825,7 @@
     {
       "group": "LeftRecursion",
       "name": "MultipleAlternativesWithCommonLabel_2",
-      "descriptor_sha256": "017e203b1e8b7d4fe9b2d2f63e81e43b8d014b419b1f59b7387f5f7844829c6e",
+      "descriptor_sha256": "7df8e289226b858744b139cdf322a6a402885194cb0848a401287f836bf9e401",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -835,7 +835,7 @@
     {
       "group": "LeftRecursion",
       "name": "MultipleAlternativesWithCommonLabel_3",
-      "descriptor_sha256": "dd7735ef52972216b45a2fd936d4bfafe612381b285f8d032d0536d3827fa042",
+      "descriptor_sha256": "cc7fdba235cae0e57e797d39d2a041dca500f26e350121ce64591c45925f8f9d",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -845,7 +845,7 @@
     {
       "group": "LeftRecursion",
       "name": "MultipleAlternativesWithCommonLabel_4",
-      "descriptor_sha256": "36520b634696d2b06a613134e6496127e3f4a49b7f0f8595b5336e81b258ceef",
+      "descriptor_sha256": "bb04c1c9d0ffd2e59f26eaf068d9566a083b5b4f824241b91989dd72b08bc3da",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -855,7 +855,7 @@
     {
       "group": "LeftRecursion",
       "name": "MultipleAlternativesWithCommonLabel_5",
-      "descriptor_sha256": "0ccf0edb5f9d89d23ab2bdd5fa24e396126ee6eeb902366000dd0ed77a17b0cb",
+      "descriptor_sha256": "b61d7fee0f589385eb8acaed7fd4a820f837f032c437a5900a2b6e0ee930f50d",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -865,7 +865,7 @@
     {
       "group": "LeftRecursion",
       "name": "PrecedenceFilterConsidersContext",
-      "descriptor_sha256": "410b3872f0fb288ca4f87fed3c5390ff16a5442e90d75335b607dcefb6130843",
+      "descriptor_sha256": "8fb48cf81902917dbcd24c7572e75d9c07db31b8aa4ff8912dcc23f52fd8e91e",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -875,7 +875,7 @@
     {
       "group": "LeftRecursion",
       "name": "PrefixAndOtherAlt_1",
-      "descriptor_sha256": "af4b1393c88a512bab4c701a7953fab93098c254de73d1321a63b301438d1b89",
+      "descriptor_sha256": "5db59d19f40d23e7f9eb89ddf3fb433300946e23a12344c16d062412b429750d",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -885,7 +885,7 @@
     {
       "group": "LeftRecursion",
       "name": "PrefixAndOtherAlt_2",
-      "descriptor_sha256": "f6e9beadd571cacb3b284d34bdebf4525e80137cef7defcbbee7edbe1a52bf53",
+      "descriptor_sha256": "c9f7760019d07a55befcaed306f740f5acac4298a8132650f18303a8b99b64c3",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -895,7 +895,7 @@
     {
       "group": "LeftRecursion",
       "name": "PrefixOpWithActionAndLabel_1",
-      "descriptor_sha256": "104eb2a58c9aec1ea3c83fe735af2c0307942973529f3fe339fa004c93fde34e",
+      "descriptor_sha256": "4d3db5b406128979c52cd0e7b8ebba5fa8a7f6caeb1f9fed53ce46613ddee7e9",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -905,7 +905,7 @@
     {
       "group": "LeftRecursion",
       "name": "PrefixOpWithActionAndLabel_2",
-      "descriptor_sha256": "9af54329397e23b12485b567a8ce4844998686cd25970b39c44b35ca809c9b42",
+      "descriptor_sha256": "32cb6930a7d07eb579d865ca58e8c0f5b8edc3f5230573b26be9d4c07bb503a0",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -915,7 +915,7 @@
     {
       "group": "LeftRecursion",
       "name": "PrefixOpWithActionAndLabel_3",
-      "descriptor_sha256": "edcdf95ce91d38089c3f445c3c2c6fb4b857134b5b5ed585e22961763c11721d",
+      "descriptor_sha256": "47f9bdec829c418124f889f914dc129682b52c9d45d0049b56e12b67542d3fc0",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -925,7 +925,7 @@
     {
       "group": "LeftRecursion",
       "name": "ReturnValueAndActions_1",
-      "descriptor_sha256": "c50a36e21d3ae2b91186c23c3c0a01bebf9c90ee021dcc3450a940f7b1cbdfae",
+      "descriptor_sha256": "3acf191e9c8b345292459c4e3a20ed272e527201ce6f06ef4c159cb7fc53ea25",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -935,7 +935,7 @@
     {
       "group": "LeftRecursion",
       "name": "ReturnValueAndActions_2",
-      "descriptor_sha256": "25b03b955c8a35bf233b6ccd694334008924354e07b7fef1f46534d6503c465b",
+      "descriptor_sha256": "3bbba6637164783c0c54b0370b9ea45fd7ccc9c553d31042f4be0b13162b113a",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -945,7 +945,7 @@
     {
       "group": "LeftRecursion",
       "name": "ReturnValueAndActions_3",
-      "descriptor_sha256": "0e4c7e2c371c08930d359e9c94042b035174ad9eb4feef6b4abd64a556c33da4",
+      "descriptor_sha256": "41e8bdaed802efbeb98cbbe2217919a6ffcc3b0bb3cde1c094dc7854fb3dfbe3",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -955,7 +955,7 @@
     {
       "group": "LeftRecursion",
       "name": "ReturnValueAndActions_4",
-      "descriptor_sha256": "75faf809f9ad548e75d6abbe428cdac8bcdbb374335e5e15bfc87e940751198c",
+      "descriptor_sha256": "3de740c77930d33c8482df2d0602a98939d085decd1fb73465ca05febc0e6fbc",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -965,7 +965,7 @@
     {
       "group": "LeftRecursion",
       "name": "ReturnValueAndActionsAndLabels_1",
-      "descriptor_sha256": "c5c3e4b16ec03510b306b9d23a921071d433da696a4d4b0b37736cdd0afc8d7c",
+      "descriptor_sha256": "6f9fe6ad13a17b7b1c1c138fefe6e51c7ea7708c78594d53f4fd459f47e0a20c",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -975,7 +975,7 @@
     {
       "group": "LeftRecursion",
       "name": "ReturnValueAndActionsAndLabels_2",
-      "descriptor_sha256": "3d3671b0bfed4d62bf388bfbf15e6593746bffde7f0eb7106ce6cca10b1dfc28",
+      "descriptor_sha256": "6be28f38f15ca2912145a91e82e0556fba8329dbf3518e1b4f548a2f476842c9",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -985,7 +985,7 @@
     {
       "group": "LeftRecursion",
       "name": "ReturnValueAndActionsAndLabels_3",
-      "descriptor_sha256": "7a24e56e66e63e7481e0c26683c25e06b246066af30f25df8ce386525933350d",
+      "descriptor_sha256": "ff5e87ed413da7b8df4a6ad955191be3e74c83cecacf2bddcc552632f8ce5ce5",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -995,7 +995,7 @@
     {
       "group": "LeftRecursion",
       "name": "ReturnValueAndActionsAndLabels_4",
-      "descriptor_sha256": "c4435372090e329fd14ab6e703f1ea92ba3040cdd4332b5f11194bb85d050685",
+      "descriptor_sha256": "e968992a73955f4a7605ffe4527411f18f1d30ae06829d0333ecff65d3209cfa",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -1005,7 +1005,7 @@
     {
       "group": "LeftRecursion",
       "name": "ReturnValueAndActionsList1_1",
-      "descriptor_sha256": "e96fba36499f3428665ff7d72c7509f5c322dc8718f8f161b9ac5b832393b653",
+      "descriptor_sha256": "bc2db39a14b633dd0a9c094cda9ec237afecf27a836f110f470ab75a0e74d1c3",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -1015,7 +1015,7 @@
     {
       "group": "LeftRecursion",
       "name": "ReturnValueAndActionsList1_2",
-      "descriptor_sha256": "575206adafbd7be0d556d711a804e4e79ac31646536cec3dea5da6ee69439efc",
+      "descriptor_sha256": "6bb2192018c191b1cf287dd0bf2a4b8fd8e363dfd5e5208b1f21998482d83130",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -1025,7 +1025,7 @@
     {
       "group": "LeftRecursion",
       "name": "ReturnValueAndActionsList1_3",
-      "descriptor_sha256": "a628ae1f2604b4020253273a90c48ed6e0f29fb22e3fd887225d853d5d6cc137",
+      "descriptor_sha256": "b55e92ca880b069617a24c72fe18aa3c6b5a6296a146b8f2ce6717c2f8450251",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -1035,7 +1035,7 @@
     {
       "group": "LeftRecursion",
       "name": "ReturnValueAndActionsList1_4",
-      "descriptor_sha256": "7bd70a3dde4bb4139bac999dba58cde9200a354f005daa3c281f9bb7013b176b",
+      "descriptor_sha256": "73f759fa3b003518dba2df8376c7d67b2289c7788d24b4316533a62d43f81360",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -1045,7 +1045,7 @@
     {
       "group": "LeftRecursion",
       "name": "ReturnValueAndActionsList2_1",
-      "descriptor_sha256": "b674768112d884c1b0bc69cb0092a75f6fc08ceab5125104d028d8fec446d22b",
+      "descriptor_sha256": "03ee3a74066138b76a2cb153b7851f9fdfc3fefe17319d25b1ada055ddc9b454",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -1055,7 +1055,7 @@
     {
       "group": "LeftRecursion",
       "name": "ReturnValueAndActionsList2_2",
-      "descriptor_sha256": "bf66ec3d3f2ffed049c5bad9cdec9f0c06e58e4b1b4802c88b6d4912e57a378d",
+      "descriptor_sha256": "e369d1524cd2d65144f62a86f1e106b930847002a4080dbb86e92c4911712520",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -1065,7 +1065,7 @@
     {
       "group": "LeftRecursion",
       "name": "ReturnValueAndActionsList2_3",
-      "descriptor_sha256": "13a941392652e3bd3d3a19cbb4bfb65dbf54940fee65795e75d1e058ba243c82",
+      "descriptor_sha256": "8c791663b38c5e882c836f9b945e742d04b0929da3d36f8c994bcadec52f3108",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -1075,7 +1075,7 @@
     {
       "group": "LeftRecursion",
       "name": "ReturnValueAndActionsList2_4",
-      "descriptor_sha256": "ef41a64c003c5c8a1413997672a1bdf6418a76baf8a7e2b1d00984e8f892b402",
+      "descriptor_sha256": "3401cc579823103867067298a483295a4c066c2585fdba3a7c29bc5a43858559",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -1085,7 +1085,7 @@
     {
       "group": "LeftRecursion",
       "name": "SemPred",
-      "descriptor_sha256": "85eda1fa92b1ff60041c51ea6e340d3ffda49fa6f9760de4f40bc5923732ee56",
+      "descriptor_sha256": "c44c584325cea6ea998c6973ce8b7c10a1b58fea7ae3f4f5854c473e411289c7",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -1095,7 +1095,7 @@
     {
       "group": "LeftRecursion",
       "name": "SemPredFailOption",
-      "descriptor_sha256": "6c783f07104a3153ce3a2a6198cebdb4037ce686a812104df9b91d10aee72975",
+      "descriptor_sha256": "cf8722ee840d3d8b07b63178a421e1e96cfff0015ddc7d08cb1ef81956c01648",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -1105,7 +1105,7 @@
     {
       "group": "LeftRecursion",
       "name": "Simple_1",
-      "descriptor_sha256": "ecf9c0d36a4be1e97f8c08c805398360ca905ff6282431d2c3bd1b5f6ebea8c2",
+      "descriptor_sha256": "c7769f9f092c184379b252fbc4de8aff46efa4bc473d2efae3b6298f05331c8b",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -1115,7 +1115,7 @@
     {
       "group": "LeftRecursion",
       "name": "Simple_2",
-      "descriptor_sha256": "960e4fa1c3eeca504b551c05df6271344920d108485b94f08e278992e34c1fe0",
+      "descriptor_sha256": "2568b5f536a086e746b5d707d0c8e03a81c1ebef580b36ba43e12963eb0bd705",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -1125,7 +1125,7 @@
     {
       "group": "LeftRecursion",
       "name": "Simple_3",
-      "descriptor_sha256": "402eb4f46ea87d3b4ef368a7113b7ed34166ba75a5955f4e6bc6216d209e3160",
+      "descriptor_sha256": "97399d76aa59656c3e1d54492ad9c99976886d2c627388e446a6238e673b5b4b",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -1135,7 +1135,7 @@
     {
       "group": "LeftRecursion",
       "name": "TernaryExpr_1",
-      "descriptor_sha256": "57a82e6aeeceddca2fee92e85b32146d1e93a6137571dd6fa9bd9fb0b597a4b3",
+      "descriptor_sha256": "3f9562b998a88fb4ee02fa2fb3ecf371afeeaf17494aaa9a74ab518a3cf819ab",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -1145,7 +1145,7 @@
     {
       "group": "LeftRecursion",
       "name": "TernaryExpr_2",
-      "descriptor_sha256": "9e5d0c3374a7e78bd615a845c0ae49a0329b0123033bcc94d05b95366f212b0a",
+      "descriptor_sha256": "70a2ea253edca9e4df751106f14728e709e66b319340ea9ee42018a8701379b0",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -1155,7 +1155,7 @@
     {
       "group": "LeftRecursion",
       "name": "TernaryExpr_3",
-      "descriptor_sha256": "e5d17365275f2e19fb038c6215cc4ddec4683639dffd2a2704188d283cac88d4",
+      "descriptor_sha256": "a32953ee7d2f97b4ccde1cba908ca3d7b13a56b563c79107a4c09bf733413fd5",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -1165,7 +1165,7 @@
     {
       "group": "LeftRecursion",
       "name": "TernaryExpr_4",
-      "descriptor_sha256": "c6a5b242dbd540cd885ff5be910118e933e345461a5d184f0542dc4b60cc1ea6",
+      "descriptor_sha256": "9e6533add72a02446b54443b6f5b00c6b9682cf3390464a958df5b6811c8d519",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -1175,7 +1175,7 @@
     {
       "group": "LeftRecursion",
       "name": "TernaryExpr_5",
-      "descriptor_sha256": "12436de5462e45f14ff1219f448d7462d93851e8ed72adcfd5397c9d4b8fedc2",
+      "descriptor_sha256": "da096cbf7e5d0b4bf46a4784a8259a7f3e3fdb959069668aeda80c0f91b740fb",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -1185,7 +1185,7 @@
     {
       "group": "LeftRecursion",
       "name": "TernaryExpr_6",
-      "descriptor_sha256": "a61d7008f9506aaee3439ae7007331f63a17ef40c62f4aaefec42810b8760d7a",
+      "descriptor_sha256": "4f410080234aad7a276aa43bfb0ad6585b0be55ca1043dba464c77e4260ae652",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -1195,7 +1195,7 @@
     {
       "group": "LeftRecursion",
       "name": "TernaryExpr_7",
-      "descriptor_sha256": "e09a1c48334b326060e8141a88cc5f538d9ac7bc927cd5ba25ba28b529452ae6",
+      "descriptor_sha256": "cca319eb407cee347860f1e5f8f13a618eda93a957066ff55a817b0bb28f4bca",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -1205,7 +1205,7 @@
     {
       "group": "LeftRecursion",
       "name": "TernaryExpr_8",
-      "descriptor_sha256": "652222a3fe979458d768a10e253b94141d215544462f6b0b2b4e33eecd9b3388",
+      "descriptor_sha256": "9c42f934d45b1299e89725869df2328c3124f8f758d4c35a5feec9dbeb39b809",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -1215,7 +1215,7 @@
     {
       "group": "LeftRecursion",
       "name": "TernaryExpr_9",
-      "descriptor_sha256": "0e3cacfc8b81b608cf6b7ddc25994dcce3be40a25328ef26101cb81f62a3d37a",
+      "descriptor_sha256": "53b0a30b59ccf043a559346f30365243f19019c83e11b02e3783f5a79b638a1b",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -1225,7 +1225,7 @@
     {
       "group": "LeftRecursion",
       "name": "TernaryExprExplicitAssociativity_1",
-      "descriptor_sha256": "2be0052bb0b29b6ed18e576db67b54a173f2a1b632191bf0779f1c3850a552ec",
+      "descriptor_sha256": "0f047c3b25118680a0f0c9f7780643302092cdc4c181bab4bc416617ed50e84c",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -1235,7 +1235,7 @@
     {
       "group": "LeftRecursion",
       "name": "TernaryExprExplicitAssociativity_2",
-      "descriptor_sha256": "318a499a8353d3f81c6ee39f4192f648f902403e3d9a0db26272b9dc46198033",
+      "descriptor_sha256": "d3e28f777ca8ed49937632ea29c63fee0b9bfdba2cc53fb0fdccbb8c5ce51e28",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -1245,7 +1245,7 @@
     {
       "group": "LeftRecursion",
       "name": "TernaryExprExplicitAssociativity_3",
-      "descriptor_sha256": "d3eca8063c75014bb3d8b59c07e709e8af8bcbb8306a6aae541192d7f4dfc2c6",
+      "descriptor_sha256": "84d7906eb96071609293055f9f1f23e8c6cc1efc4751a17fe55fe5da0a75dd74",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -1255,7 +1255,7 @@
     {
       "group": "LeftRecursion",
       "name": "TernaryExprExplicitAssociativity_4",
-      "descriptor_sha256": "fb10d82ac188142021c3973c1a40fd7bf3ad538d14d17e91bc8bf8bc4da2deb2",
+      "descriptor_sha256": "23efb7ebaf401aa821b7051119c4e6f1be7b24bf03f1a23273cb9d3459814b18",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -1265,7 +1265,7 @@
     {
       "group": "LeftRecursion",
       "name": "TernaryExprExplicitAssociativity_5",
-      "descriptor_sha256": "95c5406f47e69eadb5d7eafb1e30db00a10929b39933e1837e76e2d5a1d9550b",
+      "descriptor_sha256": "f82f5e66e421411c8182e4ec3e83800962994b1259b72f6ea6d40b5683191c59",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -1275,7 +1275,7 @@
     {
       "group": "LeftRecursion",
       "name": "TernaryExprExplicitAssociativity_6",
-      "descriptor_sha256": "f25882c39abbfce46d106825207990a55508738e5d9973d89001266f19babebe",
+      "descriptor_sha256": "c3d1d8303214f0c097a0b94959b558d5b11a3ffac36cb32bfd59ceffec285fd7",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -1285,7 +1285,7 @@
     {
       "group": "LeftRecursion",
       "name": "TernaryExprExplicitAssociativity_7",
-      "descriptor_sha256": "2c442bcd26ed2136b56cf0f0269f9c4f8e4432bb681395434849cffd6ea9b0a3",
+      "descriptor_sha256": "3539eaeab37bd778615208a2e737b65dd00a58c6f0aae499f80deefcd33414aa",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -1295,7 +1295,7 @@
     {
       "group": "LeftRecursion",
       "name": "TernaryExprExplicitAssociativity_8",
-      "descriptor_sha256": "e3c2a289dfc0e94c87d930369d42e34425a4cc97094f17105259cecc4fd44aae",
+      "descriptor_sha256": "1ce31584395609cccc95f28608d47027e6cad09c6553c453b93eb94dcb554ee7",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -1305,7 +1305,7 @@
     {
       "group": "LeftRecursion",
       "name": "TernaryExprExplicitAssociativity_9",
-      "descriptor_sha256": "a99a5d348cc5449015514205ce4a2757cfa14e60873b4435bc87a46452d93cf8",
+      "descriptor_sha256": "547ce3ca8b5a46f2c06606180577d72828e1591d00bf84717e1b6a7476d3e59f",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -1315,7 +1315,7 @@
     {
       "group": "LeftRecursion",
       "name": "WhitespaceInfluence_1",
-      "descriptor_sha256": "b4342fbc79451649c6485e3973d7cfb12ce1c9bebaadd03cf0172a77ebc93505",
+      "descriptor_sha256": "a68b23f3e9653389802a2442adc6a6ccf8abbd9c18e5bcfe0e433ff3818e684c",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -1325,7 +1325,7 @@
     {
       "group": "LeftRecursion",
       "name": "WhitespaceInfluence_2",
-      "descriptor_sha256": "8f811bd3535144927bb946ab657deaca34f68d1b39a82ee518d3a003654fad84",
+      "descriptor_sha256": "5e1ad558969f32f055c55cafa35019dc61eae788ec2c8972793eefb59cbfec16",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -1335,7 +1335,7 @@
     {
       "group": "LexerErrors",
       "name": "DFAToATNThatFailsBackToDFA",
-      "descriptor_sha256": "706cc65ff23c136892bd0e8da607d32b932827a3869d92bf68420a5e54b37130",
+      "descriptor_sha256": "e695844fce3edb97995497dc9ceb827c0cd375a04a2b61745a48a091f6795bb4",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -1345,7 +1345,7 @@
     {
       "group": "LexerErrors",
       "name": "DFAToATNThatMatchesThenFailsInATN",
-      "descriptor_sha256": "b713a24fd37972ac52a5f38fb414c3e2cd1a051fd69d08ab59bbb53493c89b7a",
+      "descriptor_sha256": "78e5e406e71f649567f45e3e0e5761858b7039c3a86636728bd1b616487cc055",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -1355,7 +1355,7 @@
     {
       "group": "LexerErrors",
       "name": "EnforcedGreedyNestedBraces_1",
-      "descriptor_sha256": "098092cf3a3b9e3e2f57f80a974ea605323f1bcc6749225283c1edbd9be18b0b",
+      "descriptor_sha256": "85ba0ffd8b0ef7153ae8ef6f754d46a002c7d51088e28e4c609697f41d129e0a",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -1365,7 +1365,7 @@
     {
       "group": "LexerErrors",
       "name": "EnforcedGreedyNestedBraces_2",
-      "descriptor_sha256": "765cbbc4b1234d37c9ea4e9266827592f998c6141a51133135986d08acea6392",
+      "descriptor_sha256": "7abdd46548fc1398e39c6d2ac4a9dcd7a77fc7deaac51d9ac0b21667c21357f1",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -1375,7 +1375,7 @@
     {
       "group": "LexerErrors",
       "name": "ErrorInMiddle",
-      "descriptor_sha256": "eda388222fa3fda6e9ac9b378a12b868572c536a70c0801a0d4e0350ad993158",
+      "descriptor_sha256": "712e176434ad9c68ec5ded86a037a275c4a49fd1b6b359c2ade4cd1380547639",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -1385,7 +1385,7 @@
     {
       "group": "LexerErrors",
       "name": "InvalidCharAtStart",
-      "descriptor_sha256": "b5f1daf9b1efc9af80ebdc667543b4cc97d743958d5df440fb853788ce05b9bd",
+      "descriptor_sha256": "ea5feebcac95c486381a4c7e536cf45721b6a01be6dc6645322b3287eaa1189e",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -1395,7 +1395,7 @@
     {
       "group": "LexerErrors",
       "name": "InvalidCharAtStartAfterDFACache",
-      "descriptor_sha256": "1f62a75334f297bd0be69039d6c83d6c19cccfea6a3f20900d35147a2a63b0c8",
+      "descriptor_sha256": "4f9de454b873bec5b7ef9be827ee9dc5c9e58848742faafcebde5e50b874f2ea",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -1405,7 +1405,7 @@
     {
       "group": "LexerErrors",
       "name": "InvalidCharInToken",
-      "descriptor_sha256": "9ef4953a9c792a88872cdac1b602eb9a612f1d4761ffc3b5f12e1721abd1b50f",
+      "descriptor_sha256": "ca57991f89e1aa5a8127ac95457548b23347bbefbc6922653a4548049af37cf2",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -1415,7 +1415,7 @@
     {
       "group": "LexerErrors",
       "name": "InvalidCharInTokenAfterDFACache",
-      "descriptor_sha256": "b152dfa20c007bf6408978d9a5f9b08831ee3b0188ac15ae03e66b910557e8ef",
+      "descriptor_sha256": "5e25ab43b7002aed1b4c621730bc941e5055566351afa1fffdb0acade808a212",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -1425,7 +1425,7 @@
     {
       "group": "LexerErrors",
       "name": "LexerExecDFA",
-      "descriptor_sha256": "e019bd7684baf5eca5c0347c7b38325fd650a0abf4c636868475b0852d7a7c8a",
+      "descriptor_sha256": "0fd971355a6a3abba3dab12ca22ea2d794eff44cef5afa72460440d68b898861",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -1435,7 +1435,7 @@
     {
       "group": "LexerErrors",
       "name": "StringsEmbeddedInActions_1",
-      "descriptor_sha256": "04ccfa62130d6d5b2d0ce2d7d19f8eeae2b54866968a7a877bb5722ce5871d6d",
+      "descriptor_sha256": "386be06ce77ca1e5b8908fd69976858bcb6dca9b3b1c9bb3e12c761ec86e3206",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -1445,7 +1445,7 @@
     {
       "group": "LexerErrors",
       "name": "StringsEmbeddedInActions_2",
-      "descriptor_sha256": "d99dc37d52b839cb28f5c1ae5eb3e438a472513b26e8fd4e17abbb44ede994d9",
+      "descriptor_sha256": "ac3a94f79435d3e3014fe4b488a4185a1fe3c2e72e7eb83e523d9a209c4d132e",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -1455,7 +1455,7 @@
     {
       "group": "LexerExec",
       "name": "ActionPlacement",
-      "descriptor_sha256": "0b105dba744344ad4da014aae9ada3e2daf825fb5951f4f1b38eaf1a59b356ce",
+      "descriptor_sha256": "425edf5d0ad5811f7126b7705f47a476587389f2c3457e6971ec2db657936609",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -1465,7 +1465,7 @@
     {
       "group": "LexerExec",
       "name": "CharSet",
-      "descriptor_sha256": "7125ef1bb54f75d27148ec6edc6ababc9868d998f65ed8695558977a46f6da1f",
+      "descriptor_sha256": "c6dffdf2cf7d86596ac1a0bbeb414ace0fb605c4981a4f501290e58598e4477c",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -1475,7 +1475,7 @@
     {
       "group": "LexerExec",
       "name": "CharSetInSet",
-      "descriptor_sha256": "46da110357470058bdd961b982450b7aabc6359f4ee2a780b1a8b70838d629ab",
+      "descriptor_sha256": "817ddcc534ddb25f975981c451565c92c77c8b5eabe6293f63edcc68243c77dd",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -1485,7 +1485,7 @@
     {
       "group": "LexerExec",
       "name": "CharSetNot",
-      "descriptor_sha256": "b98dcfe171615a0c5e6816960ffc069619ac29cc68a7d7d74531c104215eb299",
+      "descriptor_sha256": "1f3f7a7846edbddf4c42ee2eed65e5ea6de0d2553c923f21dd9fff7b7aa08dbc",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -1495,7 +1495,7 @@
     {
       "group": "LexerExec",
       "name": "CharSetPlus",
-      "descriptor_sha256": "7e8e893757a30cf8f593bfce107deb32bab12aaad67bf2f2f4bcfb14b1f5d7f4",
+      "descriptor_sha256": "c3eb0f944939a7d2ff5dce8d9e6149304b33b32cf443a48dae38cdb3be21841e",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -1505,7 +1505,7 @@
     {
       "group": "LexerExec",
       "name": "CharSetRange",
-      "descriptor_sha256": "0dfeed7a3f2e9e69cc8f370974ae245d03b6beb540ff0a98ceeef0423b5629bb",
+      "descriptor_sha256": "2bd35ca122646a3889e4dfad8e6b452981b3d4bca38266fc1188c21f2349482b",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -1515,7 +1515,7 @@
     {
       "group": "LexerExec",
       "name": "CharSetWithEscapedChar",
-      "descriptor_sha256": "05d4a3670de25c8c70c4d5365594f39c439ae60e6ab2c40225517a5851ada39a",
+      "descriptor_sha256": "afa5d22653b437e1fd72fc859d16458d46d80438f266d96f39db161c5fe59bf6",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -1525,7 +1525,7 @@
     {
       "group": "LexerExec",
       "name": "CharSetWithMissingEscapeChar",
-      "descriptor_sha256": "d77acd5f9fb260b5503eff823984232bad6d1bd2a497f283cb1756c28ef8ed17",
+      "descriptor_sha256": "fb979ea80c8cf66273aa91dba7f9d0fbc2ee783a5ae1c51c9554616364ebaf6f",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -1535,7 +1535,7 @@
     {
       "group": "LexerExec",
       "name": "CharSetWithQuote1",
-      "descriptor_sha256": "890687f62ddc4709c5b37709c64ca856568a90027e4a334424173813407b23b9",
+      "descriptor_sha256": "0421f6a96f77ec21384b54d36f0b06293278dc8b30f19145b7f1c320feacef46",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -1545,7 +1545,7 @@
     {
       "group": "LexerExec",
       "name": "CharSetWithQuote2",
-      "descriptor_sha256": "66333ace4ba358e1c79a8c93e06c1fe5c2383464e826e8c9478fd0342d02df0f",
+      "descriptor_sha256": "149722c7f8b826a8e8c2cb1367fa7376a9b209ba1d6c99bbb7f6af01052de408",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -1555,7 +1555,7 @@
     {
       "group": "LexerExec",
       "name": "EOFByItself",
-      "descriptor_sha256": "e41c4893263c545fb55cf0d4c4f8f9e9cdd1dfbcb2eb0c9c9fb3814f9c5f0579",
+      "descriptor_sha256": "ad6ff58434c458608e5df5b487d07134755a7d535569ce5d8921e7620787a466",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -1565,7 +1565,7 @@
     {
       "group": "LexerExec",
       "name": "EOFSuffixInFirstRule_1",
-      "descriptor_sha256": "11eca98f4771d9d4a332d31ad6d5a7e06f52bbd3c5131d336964f85c9a20f434",
+      "descriptor_sha256": "1635ccdee93f6db4471bb6eb63d730fbe29aac1412a4364f7bf1a5a6a37c1f51",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -1575,7 +1575,7 @@
     {
       "group": "LexerExec",
       "name": "EOFSuffixInFirstRule_2",
-      "descriptor_sha256": "5aa2c90c919761d7898bd823f6a51ce7418355542852e6887a9f5a8802a1a04b",
+      "descriptor_sha256": "940d7e5a849e806dec14fe12d5aefa293fd99f725890b55ae159ee58ae6e5f8f",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -1605,7 +1605,7 @@
     {
       "group": "LexerExec",
       "name": "GreedyClosure",
-      "descriptor_sha256": "243103deb1904f48f37980dcae08b9b3d3144ea6d3b0f18e19d0655c61cb0e00",
+      "descriptor_sha256": "34e1ab67cf0cafc95f62c47b24c9f27afb0f4050aae28ac9ddf260314ce4d6be",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -1615,7 +1615,7 @@
     {
       "group": "LexerExec",
       "name": "GreedyConfigs",
-      "descriptor_sha256": "aff8ade3949200a3558bc81b0d428dee20a52baa05f2be78d60745ad93c929d6",
+      "descriptor_sha256": "86a4a024555e6f781eb813bda805961146232e20ded90aec25d145a674712e0d",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -1625,7 +1625,7 @@
     {
       "group": "LexerExec",
       "name": "GreedyOptional",
-      "descriptor_sha256": "64fb43433b96e40c4a998a1bd272414fa3d38ffc1274f926068c1a5a22185d6f",
+      "descriptor_sha256": "0cf7061a9f0b1296d22b0ec088a451eb3d55f4424123d3db73645858121de96c",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -1635,7 +1635,7 @@
     {
       "group": "LexerExec",
       "name": "GreedyPositiveClosure",
-      "descriptor_sha256": "4ae08598bf4a90904909b2cf6f0d212d4f0114f35a8236eee2ae30a122dd9693",
+      "descriptor_sha256": "c3df34fd8e2017fe40b6c67b62a88022cdc74b54540f0086f9cdff6631cde81a",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -1645,7 +1645,7 @@
     {
       "group": "LexerExec",
       "name": "HexVsID",
-      "descriptor_sha256": "cf13edd797af25b587d9fe5c3af74aabe473948fd3503e035390fcf745c89671",
+      "descriptor_sha256": "2d3aa99113f0408aceffedb5ec5def825566d91149615001ab35e208154cc7a5",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -1655,7 +1655,7 @@
     {
       "group": "LexerExec",
       "name": "KeywordID",
-      "descriptor_sha256": "79040041688de53fb1425cb2b16f3c5820bcfd5267e8093b3054825303962f02",
+      "descriptor_sha256": "16ac75e9dc16bd7295c7eab29d30d03081e4294adf6c5c8baab76c8d47c31b3f",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -1665,7 +1665,7 @@
     {
       "group": "LexerExec",
       "name": "NonGreedyClosure",
-      "descriptor_sha256": "d9c398f0778970ef6b30cb5e97a7265c8d613042bbe5b449b941e32fbad71b9d",
+      "descriptor_sha256": "12f7cbb3049d676016ee1e57e3fc947b75b81b7a6c775714ed24f11e38c33ea6",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -1675,7 +1675,7 @@
     {
       "group": "LexerExec",
       "name": "NonGreedyConfigs",
-      "descriptor_sha256": "c703867b3f1a0dd0833c4724aa28c833b14cb7d6686c657d953383b65776738c",
+      "descriptor_sha256": "b36469ca6de4c30578df6c9dcdc2913562f2a5475ea497311332f9a7125a34e4",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -1685,7 +1685,7 @@
     {
       "group": "LexerExec",
       "name": "NonGreedyOptional",
-      "descriptor_sha256": "0e69b738f63c594efeb7a2aac7a0f909b7096ca7787f074238c79120b0076a20",
+      "descriptor_sha256": "c92a2dd9a5abad8b8d930a0d7167674158a8e10b5e8e422058dbd4a822b925ad",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -1695,7 +1695,7 @@
     {
       "group": "LexerExec",
       "name": "NonGreedyPositiveClosure",
-      "descriptor_sha256": "7722e140f43e5d2b1dbf057fea090082d6d356b4ca70ab802425b9fa06cd3f11",
+      "descriptor_sha256": "96334c94108ab0fb69d884774910725be48efb287e6382ed9fb605fb6cb657b3",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -1705,7 +1705,7 @@
     {
       "group": "LexerExec",
       "name": "NonGreedyTermination1",
-      "descriptor_sha256": "ee42767b4a5b5eb7421bbe41ee800c7b38da08f0a03210ae64e70f095d1198a0",
+      "descriptor_sha256": "dc8b201f3431caa76efc0d4efd6d671968a1b924e8b330eeb44fc91356dbfe97",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -1715,7 +1715,7 @@
     {
       "group": "LexerExec",
       "name": "NonGreedyTermination2",
-      "descriptor_sha256": "d642c4b32e8773a670ba6f23e6e68230251d2fcd972718a4456b76ada8b52a31",
+      "descriptor_sha256": "cd4980be861308dd06197db380f4ef584a9fbf389607620a51bb849d386734dd",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -1725,7 +1725,7 @@
     {
       "group": "LexerExec",
       "name": "Parentheses",
-      "descriptor_sha256": "7e5d8bcd5216a6490da741043e010c857851c1be1588ee165a5f0ac1f9c04844",
+      "descriptor_sha256": "27c625281c131e55bd20f62020661c6523315b22338ea9f5413a58aba0ddd5fe",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -1735,7 +1735,7 @@
     {
       "group": "LexerExec",
       "name": "PositionAdjustingLexer",
-      "descriptor_sha256": "0c48069af93e827cd31be7c64f9bb5382a0769c5391e0921215d587e1b0d7073",
+      "descriptor_sha256": "62550dbb00990932f26955f5848749351ffa65fbcf97b18e92362dd33f37c15f",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -1745,7 +1745,7 @@
     {
       "group": "LexerExec",
       "name": "QuoteTranslation",
-      "descriptor_sha256": "68be23e47ac39c210aee94de04bb72e654be6d8b9211e9b743cd0a4cc1c2da54",
+      "descriptor_sha256": "7d074af026bda40ed7a06799f1e90dd2df7e296eae8a3e05ebf9ede384bf8c3a",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -1755,7 +1755,7 @@
     {
       "group": "LexerExec",
       "name": "RecursiveLexerRuleRefWithWildcardPlus_1",
-      "descriptor_sha256": "54f4f54c0ac3c3a29832fa85df1af34aef25b6c61033ae6e80160d3091032dd3",
+      "descriptor_sha256": "074696f33ebeccf834cc842c1562306f3a65b5ab4ddf639eefbcda3a4f6bc904",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -1765,7 +1765,7 @@
     {
       "group": "LexerExec",
       "name": "RecursiveLexerRuleRefWithWildcardPlus_2",
-      "descriptor_sha256": "608eb93580c8561eb1cc9590d33e2a28da490015e76b2488d01bbc22103fe5bc",
+      "descriptor_sha256": "77a756a036dd738de329259ffea7b1284e3f0d3defe26a4b04abba3bb262ced2",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -1775,7 +1775,7 @@
     {
       "group": "LexerExec",
       "name": "RecursiveLexerRuleRefWithWildcardStar_1",
-      "descriptor_sha256": "343d14ae292733beaad746d144e5f57fb5e2d17a9c37e9599ff7dd31782858f7",
+      "descriptor_sha256": "1024f22723e4e42f8c438f76df2a16532471e9f0367a15f2f1804230d9c5389b",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -1785,7 +1785,7 @@
     {
       "group": "LexerExec",
       "name": "RecursiveLexerRuleRefWithWildcardStar_2",
-      "descriptor_sha256": "746fe85f6f21a3535c80ffdf693d33f5af5bfef3c927d844028603deb76309ba",
+      "descriptor_sha256": "d2169304818d3db5d97528494cc44854f8f658a55408d228dacbcf3e2354e1c6",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -1795,7 +1795,7 @@
     {
       "group": "LexerExec",
       "name": "RefToRuleDoesNotSetTokenNorEmitAnother",
-      "descriptor_sha256": "06e01692b952d211019ce1226c25204e35ac617196c28a563fe21e687558a088",
+      "descriptor_sha256": "1647579c2f31cbb5617ab382053532f2aa75f97e68900dacc62fa6b074ee1247",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -1825,7 +1825,7 @@
     {
       "group": "LexerExec",
       "name": "Slashes",
-      "descriptor_sha256": "74869ef1502caa296484c8b1839869bde7920e2a843dace3335423418cefe221",
+      "descriptor_sha256": "aef56d077ea55d0baf76fa43b6dc236fd10e80dd2288b30af49a260faa8f0b35",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -1835,7 +1835,7 @@
     {
       "group": "LexerExec",
       "name": "StackoverflowDueToNotEscapedHyphen",
-      "descriptor_sha256": "e7417f9bcd2dff82978f86eab89a2f3f95691e002ffbecb5efe5ecce51e6cdd9",
+      "descriptor_sha256": "95f7d45e32756e80d8acca83d07706d2778cc27ee05bd89ed21beb946fc26d30",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -1855,7 +1855,7 @@
     {
       "group": "LexerExec",
       "name": "UnicodeCharSet",
-      "descriptor_sha256": "b65f8eeacb491b9d5164ca8b17fd1e21d90cf50046134f667ee6c7f0831cef96",
+      "descriptor_sha256": "69f5fabe5e72c15e3834d63e674110b9695d11283c099b941d5571aa4604bd89",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -1865,7 +1865,7 @@
     {
       "group": "LexerExec",
       "name": "ZeroLengthToken",
-      "descriptor_sha256": "cfea0b79c6e48488d891a71afee10c87a1c24a5690956764da43138bdfeaae10",
+      "descriptor_sha256": "8f19fc5e12a96a99e659ba45dda00f61daf1230e37b114d1af794fa6ed9393cb",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -1875,7 +1875,7 @@
     {
       "group": "Listeners",
       "name": "Basic",
-      "descriptor_sha256": "fcbdd4982408330a2267fa829e27876cb8266e46b9cad5b90a9f4cf27db3f6b0",
+      "descriptor_sha256": "c01c0daed069d5e6eb09ade29aa18666e81610412e4d42cf8bf5c05ce7299df8",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -1885,7 +1885,7 @@
     {
       "group": "Listeners",
       "name": "LR",
-      "descriptor_sha256": "fc7ab992e3438680c6152ed55b5e6ed936b4520787d4464bb96255fd078b1538",
+      "descriptor_sha256": "0b5ab091630e16ec91731b6c1637133d2ed128857ff73064e331bfa910862c87",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -1895,7 +1895,7 @@
     {
       "group": "Listeners",
       "name": "LRWithLabels",
-      "descriptor_sha256": "4371589e2d6bee39a43f74b8da99faae4c4c7baca36a0b4e69e826432cfb1d61",
+      "descriptor_sha256": "2898f8806bed57b73a12c8deba65c175513afa85d06c6ec1230971124c3a462b",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -1905,7 +1905,7 @@
     {
       "group": "Listeners",
       "name": "RuleGetters_1",
-      "descriptor_sha256": "6433d02b9a53a472c2112bcce4f16b6aebb450cabc183a4c95270ec8cebe9e5b",
+      "descriptor_sha256": "313977d826a97be8ad965f8c20ecfc5558579e84590947f6ded9295b02c30f73",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -1915,7 +1915,7 @@
     {
       "group": "Listeners",
       "name": "RuleGetters_2",
-      "descriptor_sha256": "bf29e6d3e1be87f66cd5ae3966f3c641f4a64f5b04a571b095c7dfea1481ac22",
+      "descriptor_sha256": "61c276c249cf4d561f1134963ca2241fd243744610db807239bf54c4276df7d1",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -1925,7 +1925,7 @@
     {
       "group": "Listeners",
       "name": "TokenGetters_1",
-      "descriptor_sha256": "2ab196b55a47b466ab6729e3c4c2018d655c260ad330a79cc2d0cd749b8919b6",
+      "descriptor_sha256": "2cbfe35b57ec3aebf089456455a7cf18591ceef84c58f76a8645156bb12b8cbb",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -1935,7 +1935,7 @@
     {
       "group": "Listeners",
       "name": "TokenGetters_2",
-      "descriptor_sha256": "7ce4eaa8c9e4ff80aecbc29d9d23a2b83740fcbd88a1e8ac19d4ca75db852c37",
+      "descriptor_sha256": "099e185c2352b8239d9b185187dfc09be5136dbbee8a7d9b5433020ff9f560f4",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -1945,7 +1945,7 @@
     {
       "group": "ParserErrors",
       "name": "ConjuringUpToken",
-      "descriptor_sha256": "2a03558894ff46f36858d109731776f335647e494a4c201078e823894adddd94",
+      "descriptor_sha256": "e9e1e522d03cc21f35da2c1eb9a49ea78f1a552f8b3f88c56ed6cf72e5a5c135",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -1955,7 +1955,7 @@
     {
       "group": "ParserErrors",
       "name": "ConjuringUpTokenFromSet",
-      "descriptor_sha256": "567c306570cb48c6088030d207df3b1f53d2b8f042bf9e0d2514756492062350",
+      "descriptor_sha256": "0f0888f35fe1ee99652e3abacc99d8d5e37bc216a10996df1ee9d3ec6f82eb37",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -1965,7 +1965,7 @@
     {
       "group": "ParserErrors",
       "name": "ContextListGetters",
-      "descriptor_sha256": "1bb43773060ea2eaef8ee6945a60767bffd14e401d027f98b7f9e212c85357fc",
+      "descriptor_sha256": "632cffeecf9b983bcadbed29f7bc131dbce5091654322dad69038622cf51369b",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -1975,7 +1975,7 @@
     {
       "group": "ParserErrors",
       "name": "DuplicatedLeftRecursiveCall_1",
-      "descriptor_sha256": "0ef64590c4efec8d297821ba9a4a456cd5196e7ef3906b895becec3d07ca363c",
+      "descriptor_sha256": "6eef71c43953cb94f166db6d48db0256beb09eecde19a921c02c386fdc280818",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -1985,7 +1985,7 @@
     {
       "group": "ParserErrors",
       "name": "DuplicatedLeftRecursiveCall_2",
-      "descriptor_sha256": "a3ddfccf8d0adcebbcac16e267939a730ae9b8b36255b168fc00793989e685e7",
+      "descriptor_sha256": "4493ad1099fd92fffe259e7f89a69b4c97db462346796278ab5348e34082cb9b",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -1995,7 +1995,7 @@
     {
       "group": "ParserErrors",
       "name": "DuplicatedLeftRecursiveCall_3",
-      "descriptor_sha256": "61648a195f228789926cb5fb7dfa07b4196d73d8a790cbfcc6cefb3758ebfc17",
+      "descriptor_sha256": "b8401e3363152646c8d3076f6acb4edc6f0ca48fe6219863b2d0fe8db566e87b",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -2005,7 +2005,7 @@
     {
       "group": "ParserErrors",
       "name": "DuplicatedLeftRecursiveCall_4",
-      "descriptor_sha256": "4a1ea0f0133149aba352867c9f3258cfb32aedacfd2c4d58d222d90e351388ac",
+      "descriptor_sha256": "16f9e71ee37e2fe9f7d49aeeaada4cd6c7fb7b1e297eb4458d866fdcc56fa84a",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -2025,7 +2025,7 @@
     {
       "group": "ParserErrors",
       "name": "InvalidATNStateRemoval",
-      "descriptor_sha256": "f49b90bf663edb49c70831f2e69d915bfc02009ec6c864f3b11111bb48452e48",
+      "descriptor_sha256": "f38811701cd159c998b61d3bf589d45b1bbffc74aac4853a037540957da841bd",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -2035,7 +2035,7 @@
     {
       "group": "ParserErrors",
       "name": "InvalidEmptyInput",
-      "descriptor_sha256": "442e47056d157c71dd99a4efdfede32a00bdb1f6b5e46b0efca6074ce005304d",
+      "descriptor_sha256": "efc440cf1396ba68ecce45417d53c45d67747d4fa6343ca6480879fe4b1f750d",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -2045,7 +2045,7 @@
     {
       "group": "ParserErrors",
       "name": "LL1ErrorInfo",
-      "descriptor_sha256": "3db847b1f6a165d5d8b185bdc01337a780b3e0c624cad5ca236dea348a13a4c9",
+      "descriptor_sha256": "2822d06d2821572c2d4497c46469ab65836b5d2baec10cb68bce1bff6139a7ca",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -2055,7 +2055,7 @@
     {
       "group": "ParserErrors",
       "name": "LL2",
-      "descriptor_sha256": "86a0585db4d3c326f86422d99aab644ce153c295678013c92825abf6ad6b2f35",
+      "descriptor_sha256": "92c840bb0881eafd8417bfbec0c03513fea93fb00b4f0dc4017a32cd109255f5",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -2065,7 +2065,7 @@
     {
       "group": "ParserErrors",
       "name": "LL3",
-      "descriptor_sha256": "75a9cfcadabde6067fb25b1ae6ede60d1586218191e95dcde6360bdf1eba1223",
+      "descriptor_sha256": "f8ac742eb4925d53b6d4803470772f32eb6219580d57f3a4eb5b53bb91e14c9c",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -2075,7 +2075,7 @@
     {
       "group": "ParserErrors",
       "name": "LLStar",
-      "descriptor_sha256": "4e9b06e5ced8d2328ba26066a6096086af9f9b9042fb8d36c0ebc18422fd03e4",
+      "descriptor_sha256": "0ef47ec9d072419e96642fdf76e20c6fa833690e83971c671be90a09c7c07a43",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -2085,7 +2085,7 @@
     {
       "group": "ParserErrors",
       "name": "MultiTokenDeletionBeforeLoop",
-      "descriptor_sha256": "6b8ea6e136aecf21200f4f98a28a0a918a5cacca5bea22639a9e8547f0ef736b",
+      "descriptor_sha256": "14f1c8d0a2e2ea21675797750f0a67a1007891f34ee2110c28fd446ad09984b6",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -2095,7 +2095,7 @@
     {
       "group": "ParserErrors",
       "name": "MultiTokenDeletionBeforeLoop2",
-      "descriptor_sha256": "a883af4d3bb10f07df24bdf8224a00a6658996cd5107b4b5e1015aa70a10e492",
+      "descriptor_sha256": "9b00e3858c09224ba933e9a4a752c3324ac41e84ffaacbcbd021011821e1e40b",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -2105,7 +2105,7 @@
     {
       "group": "ParserErrors",
       "name": "MultiTokenDeletionDuringLoop",
-      "descriptor_sha256": "b021efc0023ee924e0329a0a69759a259cb827d7d58f3c3c9b7f30524c6c4702",
+      "descriptor_sha256": "75c33a011f368b325e9674166f4c263f64bddbe62c2436c7a15ecc68308b76f9",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -2115,7 +2115,7 @@
     {
       "group": "ParserErrors",
       "name": "MultiTokenDeletionDuringLoop2",
-      "descriptor_sha256": "b6543aa9708e24925bf4a81e008f766309d8340b2bbe4685817c5bb10a46a6c9",
+      "descriptor_sha256": "d49e2def82954555ad247e5d0cbddb943aec2ac778b220b01a76196131389c3c",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -2125,7 +2125,7 @@
     {
       "group": "ParserErrors",
       "name": "NoViableAltAvoidance",
-      "descriptor_sha256": "42da4acdaf94a51851019fb9997087e8108e7b43f43e812a09a133c2d6bccc81",
+      "descriptor_sha256": "3e6cac481a436ac64f3d30c44f3eefe2e5674f3431cf3f0306f5d8b33ae13f39",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -2135,7 +2135,7 @@
     {
       "group": "ParserErrors",
       "name": "SingleSetInsertion",
-      "descriptor_sha256": "8497250107a1a01d277ecbe45e23acc0141339fd41e9fc07dc9d956922f6e92b",
+      "descriptor_sha256": "55695c5a8dcb5bcdf02db0e0fa6f710e8cf90ff6bf52fecb1022011f097b4a37",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -2145,7 +2145,7 @@
     {
       "group": "ParserErrors",
       "name": "SingleSetInsertionConsumption",
-      "descriptor_sha256": "7a3f80b638e877d307e7cb9dc00cb121a3a62b21bfe112f35b64e82c65433ae2",
+      "descriptor_sha256": "1446c917bc473b8ba1c01c2483927183958a3f12d3362cc72a304f7f3ecbfcd2",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -2155,7 +2155,7 @@
     {
       "group": "ParserErrors",
       "name": "SingleTokenDeletion",
-      "descriptor_sha256": "dd1b1d48e21f065ea56132f5e3ccf92d7bf571527e5e5a1d8964195413570604",
+      "descriptor_sha256": "fecf6a009936871f58890e189145fe3747aa4b405ddcc4fe5c2a848fbead70dd",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -2165,7 +2165,7 @@
     {
       "group": "ParserErrors",
       "name": "SingleTokenDeletionBeforeAlt",
-      "descriptor_sha256": "391b4d2096be2c439dcf808da8b47e56bb03c20670f93b5a0817190e971d8608",
+      "descriptor_sha256": "77a9ab3198258e28a163a7d6fa132a83ebae543b8fa79812164dfd3a77472b7a",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -2175,7 +2175,7 @@
     {
       "group": "ParserErrors",
       "name": "SingleTokenDeletionBeforeLoop",
-      "descriptor_sha256": "32b23490342c42eff9047d029a50e3476f71d8276f4a4acbef3f76d6296c1ede",
+      "descriptor_sha256": "afb34606d54b03ba49b2fbfbc7067caee55cbf9121eb5d66184085a5c548a8a3",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -2185,7 +2185,7 @@
     {
       "group": "ParserErrors",
       "name": "SingleTokenDeletionBeforeLoop2",
-      "descriptor_sha256": "392e837333bf426e76f50ad3ad0664b85867849da3770c29208e95e09c7bf74b",
+      "descriptor_sha256": "f1c30d0f87fc486a24b1324958635430c8dbe4c48c4a84b70e0db1f2143e58e6",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -2195,7 +2195,7 @@
     {
       "group": "ParserErrors",
       "name": "SingleTokenDeletionBeforePredict",
-      "descriptor_sha256": "33af47051a3eb654ebd47fe7ff42e91713e7b74404c951bb3d352aca54279d0f",
+      "descriptor_sha256": "3c3358ab804753931a4ea070ff389164ec42063cec0d0d9cb720cdf59b47b4f7",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -2205,7 +2205,7 @@
     {
       "group": "ParserErrors",
       "name": "SingleTokenDeletionConsumption",
-      "descriptor_sha256": "9a49b18d651e02e25a4435799d59acb578e04757f87e473f76c020c68386feaa",
+      "descriptor_sha256": "c27546cbd9acd4bb3856d49713c34887d2942faf2866a5fdeeb1dac5b8bd1155",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -2215,7 +2215,7 @@
     {
       "group": "ParserErrors",
       "name": "SingleTokenDeletionDuringLoop",
-      "descriptor_sha256": "5850a6a013a0073ce1aef1cdd15099080c68a82aed35d3b5a1115371fd905b34",
+      "descriptor_sha256": "292ee51e0e04d9d4a70366f406d71d7aab8f13a908de7dab86eadb3e6fc8f335",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -2225,7 +2225,7 @@
     {
       "group": "ParserErrors",
       "name": "SingleTokenDeletionDuringLoop2",
-      "descriptor_sha256": "3ec7bc76851c63af336675c4f1bd3e1e5ae30cc3fdfef65a4cab719f22c4b20a",
+      "descriptor_sha256": "20cd08978f1d94149fe6575f2a8b515baa2bfe631da677e546a8b1c8fa6b2671",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -2235,7 +2235,7 @@
     {
       "group": "ParserErrors",
       "name": "SingleTokenDeletionExpectingSet",
-      "descriptor_sha256": "b0850ec4cbcb6795941b7df2d95abe939857655ae4c0b275e846ec8027f0063c",
+      "descriptor_sha256": "ab24c1bfe493f1ef1fc1918ed856ee7e1c58877fc915b4db49c41dd0e1c85731",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -2245,7 +2245,7 @@
     {
       "group": "ParserErrors",
       "name": "SingleTokenInsertion",
-      "descriptor_sha256": "70d108d4c39b828ff473ab59f261cd768be6b4b683405978caaa7621a50b609d",
+      "descriptor_sha256": "8af6f087d382a324c70cc8de3b825d2bf7103c76eae48979d25bb190f5707e4c",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -2255,7 +2255,7 @@
     {
       "group": "ParserErrors",
       "name": "TokenMismatch",
-      "descriptor_sha256": "dd8445b2409f6e53a856d2bebbce25aeb19c797f0414c6562cd5a8c5c81fd981",
+      "descriptor_sha256": "e610e30738f3a9066ea866697fdeb1b3e232ea026159be4b0a042d8975cc983c",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -2265,7 +2265,7 @@
     {
       "group": "ParserErrors",
       "name": "TokenMismatch2",
-      "descriptor_sha256": "74ba9b3d585dacee907da0d67a97d8478c0e7d57296988442bf2aa8b5758145f",
+      "descriptor_sha256": "182e85d36fc5580fd5b7181590be413fef07b51039b9107983993bea359b5dde",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -2275,7 +2275,7 @@
     {
       "group": "ParserErrors",
       "name": "TokenMismatch3",
-      "descriptor_sha256": "03f7eb93609a4d47cfc4910e17d2a047bf3302528c8e4af54a125c26a663ab7d",
+      "descriptor_sha256": "819e46c6f6f8d504d7fdba33576132ef2657c2a90663efcac04a2f0031a62245",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -2285,7 +2285,7 @@
     {
       "group": "ParserExec",
       "name": "AorAPlus",
-      "descriptor_sha256": "4d121f1c12c6806e1cbebf75bbd920bf0a6629656c0b37b0f005f0e3c827fbca",
+      "descriptor_sha256": "38053e5af11067783a6b3cd6105ad52c85cd101cf8f1c9b643be763ed9fc905a",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -2295,7 +2295,7 @@
     {
       "group": "ParserExec",
       "name": "AorAStar_1",
-      "descriptor_sha256": "f1d0c409969ff659d2f6acbac58f2d5167c5a4e3d96fc8b82c31332d3ffedc69",
+      "descriptor_sha256": "c9e167964645c3a0061776dd944084f5ecbbd978325405b0bdf03b41018164f4",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -2305,7 +2305,7 @@
     {
       "group": "ParserExec",
       "name": "AorAStar_2",
-      "descriptor_sha256": "0a98e98b6c6c8c13b4ec6cba5d9b5d4a6371cd7111d7c40c16a09f76bb4bdf3b",
+      "descriptor_sha256": "fa1079378d67fd3d04183685469026c0db96f2bfb2435eff00deeb55f81cfc66",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -2315,7 +2315,7 @@
     {
       "group": "ParserExec",
       "name": "AorB",
-      "descriptor_sha256": "b8b254e44d0671d864c4908dc993ce89d0b715184b3fa48b6edb00c99d702d6b",
+      "descriptor_sha256": "cc92f05b08cfd658a92ff76a3635b23fd60386ee8542bc6bec9287444472abef",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -2325,7 +2325,7 @@
     {
       "group": "ParserExec",
       "name": "AorBPlus",
-      "descriptor_sha256": "84c76ac329120ef65c0f59005b1441e5cc931e3fc08ce1d64b0732256313c541",
+      "descriptor_sha256": "53f4483f6bea319441018f3a02ccac72f1c4119bb6c32018e1891d478635bcf7",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -2335,7 +2335,7 @@
     {
       "group": "ParserExec",
       "name": "AorBStar_1",
-      "descriptor_sha256": "7c62d248ccb58148e9f89f04869d8e079f71a6b9052c9a9396090d7c241a3f26",
+      "descriptor_sha256": "29a9acc3f2115f960e3ed5fc7abfacce1e751d812c67ec313d97134b721b0c84",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -2345,7 +2345,7 @@
     {
       "group": "ParserExec",
       "name": "AorBStar_2",
-      "descriptor_sha256": "120b080e50d0b7d7cf281e14db7e97fd1ed3ae8a76da5fc82673db1e263c736c",
+      "descriptor_sha256": "e83bd887348de76f3aea695d7522ab5af28be8f3177f46452c97d820c95e2b9a",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -2355,7 +2355,7 @@
     {
       "group": "ParserExec",
       "name": "APlus",
-      "descriptor_sha256": "1a22b742675a28da9899248d2049bfb5cf36765aeae06d36bca1aef2a6b90296",
+      "descriptor_sha256": "72fa84bb0ad992795038c3c460a7dbfdb97e9230d06f9dc6f020cb2da34035b0",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -2365,7 +2365,7 @@
     {
       "group": "ParserExec",
       "name": "AStar_1",
-      "descriptor_sha256": "f0573c51b70115db45c37007e820356b31892f3a70f91015ab3ff715abb2377b",
+      "descriptor_sha256": "2cd1141ff6a63abdb6895aafd00ea30c55abe1b7e4754ba60838114c58c22484",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -2375,7 +2375,7 @@
     {
       "group": "ParserExec",
       "name": "AStar_2",
-      "descriptor_sha256": "c536ca50fa3654268d78b29c6854a526735cd365b4502f23edb4876f849eb061",
+      "descriptor_sha256": "cfdc86cfb43c78ada478e9485d42e827d71ec6d769db05121f12265a4f3e0649",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -2385,7 +2385,7 @@
     {
       "group": "ParserExec",
       "name": "Basic",
-      "descriptor_sha256": "9d475fa6ac98fd6fd40466379a08c079c9fd62fa5df4f4f42cea6c003f23676f",
+      "descriptor_sha256": "b8379d6af7b7520d95358f431dec8a55c815d282994a00b5560d7667f86025f4",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -2417,7 +2417,7 @@
     {
       "group": "ParserExec",
       "name": "IfIfElseGreedyBinding1",
-      "descriptor_sha256": "1dec304fb42c220e8a12784bb001657f2fbd0afeb0961e140f77e17ce3b2951f",
+      "descriptor_sha256": "1dcb2fbb52fe28d9598e18137c4616d5db1b75c57d456cbd1ec03197df0cbe2b",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -2427,7 +2427,7 @@
     {
       "group": "ParserExec",
       "name": "IfIfElseGreedyBinding2",
-      "descriptor_sha256": "419f5a937e9c7f8e9ca39faa24d97604038a2e93b4063381ead1c6e198aad1ed",
+      "descriptor_sha256": "c11c4144e92c7c82c0b36d6a4cd3d5e2f3cb8591874bf29adde4a9ff25599b54",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -2437,7 +2437,7 @@
     {
       "group": "ParserExec",
       "name": "IfIfElseNonGreedyBinding1",
-      "descriptor_sha256": "dbf4b0a92bf25526d5c9a0ba64032b18a0ed214a6f4b40772b91af9be720ca52",
+      "descriptor_sha256": "22d27539137f4f809d2e7c4dd94c4d760951689c11804cd4f9d5afa25731bc36",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -2447,7 +2447,7 @@
     {
       "group": "ParserExec",
       "name": "IfIfElseNonGreedyBinding2",
-      "descriptor_sha256": "c2e6c5dc98993184867ad7c0f556d6bd4148e6e21d67f592abc0fa5ef9eca397",
+      "descriptor_sha256": "e63b7e3365f6107b231caa6108b88986881cbc26ccb82494d7c64f43d2228bdd",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -2457,7 +2457,7 @@
     {
       "group": "ParserExec",
       "name": "Keyword_1",
-      "descriptor_sha256": "bd511c916bca09c835d671111375769160955c143ddf2bd49de670b7568f8463",
+      "descriptor_sha256": "314b2112c7fac9b503e0c9b2e003841dec7a02e8856202b081f11b248712c5dc",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -2467,7 +2467,7 @@
     {
       "group": "ParserExec",
       "name": "Keyword_2",
-      "descriptor_sha256": "18c004b3845f40f8dfea248a276ce88c21c4e03a467a36477561886b752986e6",
+      "descriptor_sha256": "df770432924fb359705ea1748d8c8f1d3f6f700a03ada8cbccfe555859a01e82",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -2477,7 +2477,7 @@
     {
       "group": "ParserExec",
       "name": "Keyword_3",
-      "descriptor_sha256": "ae8241e6fad1ae5eb0e8edefcd044a75d5c41f064766243cd91e1ba789feefa6",
+      "descriptor_sha256": "ae2f0198fbc29607a0b4f6af410b0f6d061f0e024b7a6fd9f74ec870eb45d555",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -2487,7 +2487,7 @@
     {
       "group": "ParserExec",
       "name": "Keyword_4",
-      "descriptor_sha256": "4a26867d7f2d9f8878178b33ec860042e38ca0163d324698350e14bd65948e04",
+      "descriptor_sha256": "4df8ad5881af32dbccd6fc9a1062a70059ba72cb640a067a87192805a1c83e0c",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -2497,7 +2497,7 @@
     {
       "group": "ParserExec",
       "name": "Keyword_5",
-      "descriptor_sha256": "0ad66120fa5b0f74aab598453eb10a859121a535b0e23e85238204cbf9bd3388",
+      "descriptor_sha256": "1ce49574104971f553288f3ea66ef3b33764c8b9e0c5159709f87703affed48e",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -2507,7 +2507,7 @@
     {
       "group": "ParserExec",
       "name": "Keyword_6",
-      "descriptor_sha256": "fe296586d5ef9a3d5d8ee3d5bab13f2c5fe7c0a1d0272876602e45acdb325b25",
+      "descriptor_sha256": "901f228f387b0d388ed32c77937ca21615007eac4f77ea40ee97151562348c0e",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -2517,7 +2517,7 @@
     {
       "group": "ParserExec",
       "name": "LabelAliasingAcrossLabeledAlternatives",
-      "descriptor_sha256": "d6618547234835369fb422ab14a55a20b999394ff4276ccad3ba11e3980127d2",
+      "descriptor_sha256": "8205e5d41578166e9f6cae33387b29ed752b73f7085b2d364e27f1fb52725ba9",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -2527,7 +2527,7 @@
     {
       "group": "ParserExec",
       "name": "Labels",
-      "descriptor_sha256": "83d2f387dce991c66f9e6019b2737ba7c270b0d89862f00ec3e5f7d92fefd978",
+      "descriptor_sha256": "78e73719adb098883a478d4d84c0867c612b358d8d9b6af2ac8d6d552b419d45",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -2537,7 +2537,7 @@
     {
       "group": "ParserExec",
       "name": "ListLabelForClosureContext",
-      "descriptor_sha256": "58618aa620ae482b5cbdfecab7745fdbb64f602c18ee7a575e6561186b2a12e3",
+      "descriptor_sha256": "80be613573fad0b4845436e9a90b848d4f176434c4360fee0297d97117d400a2",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -2547,7 +2547,7 @@
     {
       "group": "ParserExec",
       "name": "ListLabelsOnRuleRefStartOfAlt",
-      "descriptor_sha256": "b1a2814e8da2fe6fcbfd9b11d57892778a4f1d0f9c0d1bc6ed305f8e6c29a9b7",
+      "descriptor_sha256": "d806bbb39c77bae46ea3b64de33fcfb0ee915f267179d17c93a9c26e6f1376d5",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -2557,7 +2557,7 @@
     {
       "group": "ParserExec",
       "name": "ListLabelsOnSet",
-      "descriptor_sha256": "c614ff1308f91624b8b693d66e3bf6f8d30f62617be69ff1099d84e9f62eacdb",
+      "descriptor_sha256": "15accdca4015fc5164edebcb87a7fc1f5fff37c8e82f15270a8d12c7a64125af",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -2567,7 +2567,7 @@
     {
       "group": "ParserExec",
       "name": "LL1OptionalBlock_1",
-      "descriptor_sha256": "542d8be63f59c0ffb81fe9b9debc87c8983833efc5dd3686c737e23d6823a7c6",
+      "descriptor_sha256": "c90dc483403474714d18b97f945220784f1f943f6c7af5757a88f4164d5e14d3",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -2577,7 +2577,7 @@
     {
       "group": "ParserExec",
       "name": "LL1OptionalBlock_2",
-      "descriptor_sha256": "3f3e1e8498ae9ff46250fde3b8c0187e2cff141ab9036c3f3f0dc46237ef9b34",
+      "descriptor_sha256": "d49c737afb835f4a532f5de80043f572265fbeef65baa9b756bf0078583729df",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -2587,7 +2587,7 @@
     {
       "group": "ParserExec",
       "name": "MultipleEOFHandling",
-      "descriptor_sha256": "acca318310c42530c1593bf1f4434092b989e91693c41524dbeddca04ee72120",
+      "descriptor_sha256": "bbc421ab81b68406270e512a99671205e99f0e807a451b64a793bec6b0457b14",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -2597,7 +2597,7 @@
     {
       "group": "ParserExec",
       "name": "OpenDeviceStatement_Case1",
-      "descriptor_sha256": "50aa41d9dd962c5fe599c86cc51595b9d281a33005f9bd80257b8e9636edd335",
+      "descriptor_sha256": "8381433e856e68abb12b3076bd3c5ec6bda34c6aac75df5cc943cd219ec92dfc",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -2607,7 +2607,7 @@
     {
       "group": "ParserExec",
       "name": "OpenDeviceStatement_Case2",
-      "descriptor_sha256": "40dffd26663d162a69324147a741c71c6dee869b1ae5efc94861c0048cf70d59",
+      "descriptor_sha256": "9b5753f2941c9ea390ae63a9a7af2c4f0e2584462ec94043285a6829f7e28bf0",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -2617,7 +2617,7 @@
     {
       "group": "ParserExec",
       "name": "OpenDeviceStatement_Case3",
-      "descriptor_sha256": "7be4d490d8c15c241d50536f17e23bada4737b377cb0e32540a9590ac60c7e7d",
+      "descriptor_sha256": "3fb9690a2f461706f425553eb49128d7ded219292db951bf4a06023384296e44",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -2627,7 +2627,7 @@
     {
       "group": "ParserExec",
       "name": "Optional_1",
-      "descriptor_sha256": "5d026cb86627a16ba0fc4c528f45f150d779679fdd2c53a1e8b8d5ab507188f1",
+      "descriptor_sha256": "edfc99c8a4be40cb34d7836a64efc70831cc9a4e491eb22ce39d645cc1f935d7",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -2637,7 +2637,7 @@
     {
       "group": "ParserExec",
       "name": "Optional_2",
-      "descriptor_sha256": "d9f01b9bf9e451687729ae6a990a4b39d9663359c095642c360bff5ff10bfb46",
+      "descriptor_sha256": "2ca2dc043fd9f66b5f296dabebed70e38250f9e73bd69a136079638a4ee35306",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -2647,7 +2647,7 @@
     {
       "group": "ParserExec",
       "name": "Optional_3",
-      "descriptor_sha256": "e1c629ed8edb4a1b9076e2a7eb7037ff2038ed0a212137433ed415a2af4cf7a1",
+      "descriptor_sha256": "d2096044e0961f84248edbc1ce8257b81397e545adfe925a8aef18883bb40f57",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -2657,7 +2657,7 @@
     {
       "group": "ParserExec",
       "name": "Optional_4",
-      "descriptor_sha256": "bdbf85cb293e8f949f4d871a17e231c758305ce8e7b8a497337ea1ebaeeb8430",
+      "descriptor_sha256": "7cd3cdc7268f472ec9b84739545b5ca26961ab80f478d6373da767e9e23423f5",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -2667,7 +2667,7 @@
     {
       "group": "ParserExec",
       "name": "OrderingPredicates",
-      "descriptor_sha256": "dfa315bf6ac6af0011e5facb677a4265ad12eb64d9f08216fb9f1b2cc0087744",
+      "descriptor_sha256": "3076f66686dcee8206ac25ced9ac0cb09c3fe7fabff3489fe1ddf8127f9a9de9",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -2677,7 +2677,7 @@
     {
       "group": "ParserExec",
       "name": "ParserProperty",
-      "descriptor_sha256": "b0d19b0a259af87178da804a7e12c0415924bf8c225b205e8c3c8cb0631e7109",
+      "descriptor_sha256": "b3ad3065e8dcbca6ad810a33efef09a8de9f540a0e59a168f60eef56fdeb608e",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -2687,7 +2687,7 @@
     {
       "group": "ParserExec",
       "name": "PredicatedIfIfElse",
-      "descriptor_sha256": "6674d3bdc26928cf900d9096bd8b314c8a573727a555aee63e29aea52d0505b8",
+      "descriptor_sha256": "70dc4e9bb56aeaa52d41b365befe3aaec9e4b1c7a1d162b2fa737dd6c159a9ad",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -2697,7 +2697,7 @@
     {
       "group": "ParserExec",
       "name": "PredictionIssue334",
-      "descriptor_sha256": "545c2149e73f12261a41f7ce66d9b07a302c5ac5d69870170e2c76f453b4e8d4",
+      "descriptor_sha256": "07dff0a15b63df5d36c5911606c315bb4dccfbc5a8de59cebbfbc09a3241f891",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -2731,7 +2731,7 @@
     {
       "group": "ParserExec",
       "name": "ReferenceToATN_1",
-      "descriptor_sha256": "9410a0b527c492049bbd51c473a11e5fc1cc1760671775415a09fcd2a8f777d6",
+      "descriptor_sha256": "da50ef6e1a4c15821c5c74809818aad50c3224aab5a20c080202ee0af9e13ea9",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -2741,7 +2741,7 @@
     {
       "group": "ParserExec",
       "name": "ReferenceToATN_2",
-      "descriptor_sha256": "5e71d6e6e77aeea021409073856e01d36c8ff3cf48ff6bddba034eed3acede35",
+      "descriptor_sha256": "cb9f44268789024e99e06521a1a9e49887f029c651524e7f522cfd623819f138",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -2751,7 +2751,7 @@
     {
       "group": "ParserExec",
       "name": "ReservedWordsEscaping",
-      "descriptor_sha256": "ad903ba20dbfea0279e27ab74784554b2ca610d9fc50304bc29cd6672bd74086",
+      "descriptor_sha256": "0d9d2b7e2c7b719a2c334841cdf6200f34200cb9167bcbf7dd051c4a867f29f9",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -2761,7 +2761,7 @@
     {
       "group": "ParserExec",
       "name": "TokenOffset",
-      "descriptor_sha256": "852397e5b315c1548585e8210904b4843c2e3ebf4f66750ede0f9927ac0a42ea",
+      "descriptor_sha256": "fa945479c455219334ff379f7184b6c9913e3461f51bd59334f813e65b46a751",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -2771,7 +2771,7 @@
     {
       "group": "ParserExec",
       "name": "uStartingCharDoesNotCauseIllegalUnicodeEscape",
-      "descriptor_sha256": "6a6626dbf8da38b70ee98da2a5a3a2d5ca96558bfcbe49b54df676e39da23904",
+      "descriptor_sha256": "17601a2fed88b3f876964a071a4ee1d82e1ae38a4b31b0b70c3e5a34dbe5aea2",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -2781,7 +2781,7 @@
     {
       "group": "ParserExec",
       "name": "Wildcard",
-      "descriptor_sha256": "18fd8b36b9efda5b494217bc016d35f59de44877ba0c3f7b68338071d8442123",
+      "descriptor_sha256": "f1fb407631eff649349ad24da2f391fd95f888db073fd1e708f19bdd8e91657f",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -2801,7 +2801,7 @@
     {
       "group": "ParseTrees",
       "name": "ExtraToken",
-      "descriptor_sha256": "dbc4bc9ff4fbfda66994f41fad8f736fa2e28b0d9de58c0cd0ff204d84ff3e3b",
+      "descriptor_sha256": "fd8eed79bb8b806bb3a2b852fab8dc4f5abe30ce042798e6e4f4775f5a054ea4",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -2811,7 +2811,7 @@
     {
       "group": "ParseTrees",
       "name": "ExtraTokensAndAltLabels",
-      "descriptor_sha256": "b06fdc3596b6a4c746a599050529f1ca5e28729ca29a9d412a78dcdbee554a29",
+      "descriptor_sha256": "fd8f836064a69b0cd4e8b59caaf59b6e9e5a69d293eda5b05f2642ada0f33ee4",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -2821,7 +2821,7 @@
     {
       "group": "ParseTrees",
       "name": "NoViableAlt",
-      "descriptor_sha256": "e1b70484d296e9adcfdad23cd124617919ede58bd5b3b57f14430eca75c6936e",
+      "descriptor_sha256": "9c5300eed6710cc0958f5b4c2e581a6cd9555069ed690727f6a74eaf2b8fded2",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -2831,7 +2831,7 @@
     {
       "group": "ParseTrees",
       "name": "RuleRef",
-      "descriptor_sha256": "63b020b8a909866708ba87c233c5070c84700154d1498c169c27a4ec1708e19b",
+      "descriptor_sha256": "51832822194e85d8bf8c47b30e974e4a7c8f9ee85f70c24df583c5243a4cda3b",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -2841,7 +2841,7 @@
     {
       "group": "ParseTrees",
       "name": "Sync",
-      "descriptor_sha256": "6e18c2d2a7f18d0038b6253e4ff9f26ea7b5400786f0f8c7e0ac51346f37cb96",
+      "descriptor_sha256": "a8ea3c7ca192e2bac66617373cf5f470f4bf61e039744306ed987c37a06505a8",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -2851,7 +2851,7 @@
     {
       "group": "ParseTrees",
       "name": "Token2",
-      "descriptor_sha256": "e79199bede0b1b4a272e287176b648e8b0ebf2cca86eb5027311bf487133d7fa",
+      "descriptor_sha256": "fc94ed85fa05ccf20fe9aea820b59c7abd4c32a4fe70b859eb5194c5c147a508",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -2861,7 +2861,7 @@
     {
       "group": "ParseTrees",
       "name": "TokenAndRuleContextString",
-      "descriptor_sha256": "97306a3ab55f29930c3eb59eebce89caadbf38341a4bb9aaf109ca1071ace9df",
+      "descriptor_sha256": "4d9253ad418505ce506e7e7d9f9df73cf66bf64ca86134e3f1c744b2973254a3",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -2871,7 +2871,7 @@
     {
       "group": "ParseTrees",
       "name": "TwoAltLoop",
-      "descriptor_sha256": "f30a37bd901eef0c9e51e0048b987ac9ca3a39c7d44a75a9b0d4cabc7a79a434",
+      "descriptor_sha256": "536236e73b89e3e8bd69cb32f2a08ac643d70953e5d7e74713b6703710640bc6",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -2881,7 +2881,7 @@
     {
       "group": "ParseTrees",
       "name": "TwoAlts",
-      "descriptor_sha256": "91db0145fda8e9996430334a3a973c253021406931a0280d20f68dcc5feabf71",
+      "descriptor_sha256": "b1087f468b6c87ae81cbd10724c104051575b4cc1231b7690480447a55d83a59",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -2891,7 +2891,7 @@
     {
       "group": "SemPredEvalLexer",
       "name": "DisableRule",
-      "descriptor_sha256": "f80723e31b356511de5ee4a386f69055628f270039d76e49c41f7cf487474a7d",
+      "descriptor_sha256": "a3d5e446c77e34ed6e7b9c361c1d6cfa4d99a026783e0dced31f40c84c8fa332",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [
@@ -2903,7 +2903,7 @@
     {
       "group": "SemPredEvalLexer",
       "name": "EnumNotID",
-      "descriptor_sha256": "e0233b92fcd458e99c01142295c0ecc8663eb716d040b1ba483dcf0fce9c0edf",
+      "descriptor_sha256": "0328637e16dfba2900d86e344cb442ad0f6a6ba668b78f9a245e3425d8323d72",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [
@@ -2915,7 +2915,7 @@
     {
       "group": "SemPredEvalLexer",
       "name": "IDnotEnum",
-      "descriptor_sha256": "ebe26d4566342e1c6ba12205e731166d1b0e406c6eb4d834d1fd16433afa25c5",
+      "descriptor_sha256": "c126b322f59bcb9ec61eeb779e3816fba6b96ae59c459bc737d60855b3944f20",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [
@@ -2927,7 +2927,7 @@
     {
       "group": "SemPredEvalLexer",
       "name": "IDvsEnum",
-      "descriptor_sha256": "0a2436088ca970a93ed7d509f94b065f78a1039b1ce8e32fb1a3046ee9173ce1",
+      "descriptor_sha256": "4673583539a3ab7e766996f9142cd96febe540b7307c64863ff1f944115935e6",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [
@@ -2939,7 +2939,7 @@
     {
       "group": "SemPredEvalLexer",
       "name": "Indent",
-      "descriptor_sha256": "6b062ce8b2e7fd75b8f215e6b7e1a2b2c18f443bb7268b4b3a70be474bdda7d6",
+      "descriptor_sha256": "46993662d9ebe5c2ed177ca446c924c61614427c1bd67e5a299b30940d17395b",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [
@@ -2951,7 +2951,7 @@
     {
       "group": "SemPredEvalLexer",
       "name": "LexerInputPositionSensitivePredicates",
-      "descriptor_sha256": "aa9b0f97cc00d13576c86aca8008f3daeed98b12c7ddfdd6e736c9e1592c0594",
+      "descriptor_sha256": "67428cd9ab73c6341f9e3168b316ebf1a51958a24121efb4569c9839a8fd6588",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [
@@ -2963,7 +2963,7 @@
     {
       "group": "SemPredEvalLexer",
       "name": "PredicatedKeywords",
-      "descriptor_sha256": "b713aa31519afbd2d494cf6839744a682acd51a4db3971de26fcc27340ee1d06",
+      "descriptor_sha256": "f4c6b4b734059aeaeafb10be75efd63032de2ca6b5cbf0c05673e651909e1b2b",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -2973,7 +2973,7 @@
     {
       "group": "SemPredEvalLexer",
       "name": "RuleSempredFunction",
-      "descriptor_sha256": "75b642ee484e46918a4af0f73715bfbe78e8255b70b790972499b86affc367c4",
+      "descriptor_sha256": "f5f836084833a6dfc763c6d3fba5544c8b1dfdbe7bce61096d86ae8626ea4398",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -2983,7 +2983,7 @@
     {
       "group": "SemPredEvalParser",
       "name": "ActionHidesPreds",
-      "descriptor_sha256": "db4e3e024085867f1aa6a73fa42d29d7f5942694dbc57b7bcc18c168b730f4f9",
+      "descriptor_sha256": "2dc72f8529113ca80beb9c62bbc9181ca6fc10b4e58d86734c695ac4c9b3a238",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -2993,7 +2993,7 @@
     {
       "group": "SemPredEvalParser",
       "name": "ActionsHidePredsInGlobalFOLLOW",
-      "descriptor_sha256": "c3b6df9bdf399f34d8f7f11e7f1953ca58db8d622f5a0d93f33041e6da6fb83b",
+      "descriptor_sha256": "d51365311e15e9748fa8d93e323059cf3beb93c33acc9d76a77f7c72406e94d8",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -3003,7 +3003,7 @@
     {
       "group": "SemPredEvalParser",
       "name": "AtomWithClosureInTranslatedLRRule",
-      "descriptor_sha256": "05ec28ec3b727ae440bf834e95173589194f96200a43b4876379be294ac7a7bf",
+      "descriptor_sha256": "6407b09607d17fdd02e9111234d1421630d16afea8403c1cde67cdd2279640bb",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -3013,7 +3013,7 @@
     {
       "group": "SemPredEvalParser",
       "name": "DepedentPredsInGlobalFOLLOW",
-      "descriptor_sha256": "9ad5f3bac324b4ea50fa83065d7ada29a1acbef0f10163d3be83c37fad7bc5fe",
+      "descriptor_sha256": "5f99914572e1c79c18f89447f6a6a51f7539750f0c420dfa3444279e120a8995",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -3023,7 +3023,7 @@
     {
       "group": "SemPredEvalParser",
       "name": "DependentPredNotInOuterCtxShouldBeIgnored",
-      "descriptor_sha256": "d7828df244bfec68cf5d93d49c58c5857b348d56bf98e4e66524505ffe176b54",
+      "descriptor_sha256": "0c43891faddca5c89c4fe8a2cb8476b501d2b83b664256f3e2c5947953d7dd33",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -3033,7 +3033,7 @@
     {
       "group": "SemPredEvalParser",
       "name": "DisabledAlternative",
-      "descriptor_sha256": "c4634606469f28ac858dd187fbbc7febd6f7965910a3070c26cb5f46a89794cc",
+      "descriptor_sha256": "3a0b76b559cb58ecabdb6ff5427395e66dbf93bb6b87738b0d73158a928dc5f2",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -3043,7 +3043,7 @@
     {
       "group": "SemPredEvalParser",
       "name": "IndependentPredNotPassedOuterCtxToAvoidCastException",
-      "descriptor_sha256": "7b048e1bd68ed5398e8d10980bc143b7a1f8429070a5f55a2777970084942d09",
+      "descriptor_sha256": "073cef7ca7c1ba76f4d12bb40a72eeb2fe05b778cf831b2f5c39c3c1b32cd94b",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -3053,7 +3053,7 @@
     {
       "group": "SemPredEvalParser",
       "name": "NoTruePredsThrowsNoViableAlt",
-      "descriptor_sha256": "3b2e62d75f0f5627fd8f5780a0d98acdbe8cabcb28833c9b7ec443024b4dbfbf",
+      "descriptor_sha256": "c1740cd0d36cce719aae195efcfa4e6818f22bb7da6fd480809a867573093ea4",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -3063,7 +3063,7 @@
     {
       "group": "SemPredEvalParser",
       "name": "Order",
-      "descriptor_sha256": "6bc9b10455e1203c3e82427cd759f24686fa83c938d0905af1dfb19cc10b07d5",
+      "descriptor_sha256": "3964fd0454f9de88ae1dca536e618de4e4e9ca87199eb3b473b77475b1bf0f99",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -3083,7 +3083,7 @@
     {
       "group": "SemPredEvalParser",
       "name": "PredFromAltTestedInLoopBack_2",
-      "descriptor_sha256": "d51fe1c114340a00be1dca1901b39eb1ea14d350cc8ad3cf441bfd53c44df2fd",
+      "descriptor_sha256": "1b48fa626ca64140d3e3325c2b39fc028742f0760f08797fd62f09f66725198e",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -3093,7 +3093,7 @@
     {
       "group": "SemPredEvalParser",
       "name": "PredicateDependentOnArg",
-      "descriptor_sha256": "2907a8281f44145d52d39f81e0edd8e7f2da054834c071df9e63aac7caf842fd",
+      "descriptor_sha256": "598f250048fdd505f1ddb7edfeb3c121e3e2d24ec21b9e0ab431aa5d5c93ef59",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -3103,7 +3103,7 @@
     {
       "group": "SemPredEvalParser",
       "name": "PredicateDependentOnArg2",
-      "descriptor_sha256": "5c43d7a007f5bc339b92e35222370a27f42041955762c6b8c8ae7b67db64d64a",
+      "descriptor_sha256": "b229278910a7cd734b34aac19fff07ae7b5e40359caad8ae3bd7616d687e6155",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -3113,7 +3113,7 @@
     {
       "group": "SemPredEvalParser",
       "name": "PredsInGlobalFOLLOW",
-      "descriptor_sha256": "8c66bd4af22c2c4c10092ec4797b9f8bcd4f5757409ca9311bba469f7690810d",
+      "descriptor_sha256": "53ff729548d7b2f92037ce2eaaf7d0903489747dbc537e67c131befd54adf052",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -3123,7 +3123,7 @@
     {
       "group": "SemPredEvalParser",
       "name": "PredTestedEvenWhenUnAmbig_1",
-      "descriptor_sha256": "22cce372b9f5ecdd937770e6703ce9ebf3b1f03ae4aecdad8bfd0d542f60013e",
+      "descriptor_sha256": "96371543ea6eed5a8eedd200dcfa1fc35950943a3f76afdc5faa7ceee4c2c3b7",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -3133,7 +3133,7 @@
     {
       "group": "SemPredEvalParser",
       "name": "PredTestedEvenWhenUnAmbig_2",
-      "descriptor_sha256": "b512ea260c79a81e0a7b89434c1fdf07557a46c16b1363df35fcc3de53ab629c",
+      "descriptor_sha256": "a3bbe02e54b7347307f28eb415fa04fd03b8557a9231ad6e9dad7605ce51e528",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -3143,7 +3143,7 @@
     {
       "group": "SemPredEvalParser",
       "name": "RewindBeforePredEval",
-      "descriptor_sha256": "74517df00504c1ed406c852d2b8a7195dc9ead3b0984de67cbd5643e563a9b8b",
+      "descriptor_sha256": "c9360b3c48cc1a1c3e04b3081eb5810a787c1d7e6e3f6acc4d72b53f59bc5929",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -3153,7 +3153,7 @@
     {
       "group": "SemPredEvalParser",
       "name": "Simple",
-      "descriptor_sha256": "b2bdd95fd624807c8be00dcd284360aea0d053e0bcdf834b37e0960ac71c64ea",
+      "descriptor_sha256": "e59f3b51889b4a98d1257dfeff569fa13df3411b5ad435868e53efff38660b29",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -3163,7 +3163,7 @@
     {
       "group": "SemPredEvalParser",
       "name": "SimpleValidate",
-      "descriptor_sha256": "6332ecdc6561664a28a8c32ee8d7b129896991f082f37a9fb8ed9a074edc7210",
+      "descriptor_sha256": "ef2bb5103c782d8ec5db739973f3ee9dbc3744c5f33b8613884a5e7b78f823d8",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -3173,7 +3173,7 @@
     {
       "group": "SemPredEvalParser",
       "name": "SimpleValidate2",
-      "descriptor_sha256": "94ba0670df8ce74cf22c89025a17f2936837f8ed0547f96c48a30b044d16728d",
+      "descriptor_sha256": "a00cafbb860b1b28ded7a2a8d3a949d9460dd600f1d7fdfc86e1fd3dd0931ecf",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -3183,7 +3183,7 @@
     {
       "group": "SemPredEvalParser",
       "name": "ToLeft",
-      "descriptor_sha256": "cb425aad9f9a4c2f38403b7d3928bf7d20c2a87de38457341236776ba1a0084a",
+      "descriptor_sha256": "7d92efe34c3ca5a8640301f1fd80fbb57c30472b64341a72aa45b38239d9ad4b",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -3193,7 +3193,7 @@
     {
       "group": "SemPredEvalParser",
       "name": "ToLeftWithVaryingPredicate",
-      "descriptor_sha256": "dab5a3836c800e49ec74be5acb843eb2f445b91e20ecfd1dc435afe1ada625dd",
+      "descriptor_sha256": "f72e919df3032ce38b07f7fbd1dfe4f950a421b33f7aa6da4481ce33546c71f0",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -3203,7 +3203,7 @@
     {
       "group": "SemPredEvalParser",
       "name": "TwoUnpredicatedAlts",
-      "descriptor_sha256": "a581190955d1b598c4bcf00d13f28814ef676f8d110623769a06056114172d50",
+      "descriptor_sha256": "83cff96b60af2646fac51220dd1b842f4371bc140b65a1bbec1a7a1b2d623d79",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [
@@ -3215,7 +3215,7 @@
     {
       "group": "SemPredEvalParser",
       "name": "TwoUnpredicatedAltsAndOneOrthogonalAlt",
-      "descriptor_sha256": "adfba0dcd075a81c57b8bffb588bf662c4538b8a0376d44a4c7b91e89bff6a00",
+      "descriptor_sha256": "e81b78dd918a9d3d9c8e587ff2219409d55ffa290b5e62965989ab6209788d24",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [
@@ -3227,7 +3227,7 @@
     {
       "group": "SemPredEvalParser",
       "name": "UnpredicatedPathsInAlt",
-      "descriptor_sha256": "7a2c8d0c401b997a17a17b45a11fd479cb5147ddb29f44accb7b194272fc6dad",
+      "descriptor_sha256": "a581814f336c71b4e4efaae2f72851bdef8037003a9a12f3b6ce75c550cab184",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -3237,7 +3237,7 @@
     {
       "group": "SemPredEvalParser",
       "name": "ValidateInDFA",
-      "descriptor_sha256": "036c5eda56a897a5316ad442cce464485ba82ab1e832b279559a3289c77b611c",
+      "descriptor_sha256": "96fc38a66affb340df61c38a759d298c40f745ac0199c7cb8fa1581430b0929b",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -3247,7 +3247,7 @@
     {
       "group": "Sets",
       "name": "CharSetLiteral",
-      "descriptor_sha256": "8c8815b602fe7aabe1774c35f94150be46ca755d43694d3ce42c8e9fec797fea",
+      "descriptor_sha256": "37a31269d294ecc72bac8f29bb33c18c90500929b93243c8909e1e7a6a6daee3",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -3257,7 +3257,7 @@
     {
       "group": "Sets",
       "name": "ComplementSet",
-      "descriptor_sha256": "b9f0d3dc5f87b5f2bf61438c46111768195aaf3896d32ee902ceb7d0ce1af76d",
+      "descriptor_sha256": "8999d3dc72e5b779171215fad4803220d0a28c5d74fd1ba1386c8eb4b0c289e5",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -3267,7 +3267,7 @@
     {
       "group": "Sets",
       "name": "LexerOptionalSet",
-      "descriptor_sha256": "17478885249d1665945987def2b913e8f883e38d032c360247753bef39588898",
+      "descriptor_sha256": "cd52cad7e57986f56fe312f80d95c227c0d9d5e7d1acca96934655ddd9450bd0",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -3277,7 +3277,7 @@
     {
       "group": "Sets",
       "name": "LexerPlusSet",
-      "descriptor_sha256": "b90cfd2070af66b9280c59052e9053782da748e5c80cf81973c8bf11e3406c16",
+      "descriptor_sha256": "37f5345f9147efc9c6eb6f49cbf45bee527af0d616f4a33f9c0b8fc713eb9c97",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -3287,7 +3287,7 @@
     {
       "group": "Sets",
       "name": "LexerStarSet",
-      "descriptor_sha256": "2d4b707f736ebda18ad575b8010c2b894de99f73c12aab37de9d604efa7f54bc",
+      "descriptor_sha256": "2d6bfea492fee96621a7aa1a0207417c37921dc529e017a3e8038b069d980992",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -3297,7 +3297,7 @@
     {
       "group": "Sets",
       "name": "NotChar",
-      "descriptor_sha256": "70abad1146861682f876aec654ddb19cd3b9fdc6982aca5f69643e20ebda25da",
+      "descriptor_sha256": "f62249b9bd33cb6b4317412bbaa8e1ac79b924197e767a873df475381993c037",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -3307,7 +3307,7 @@
     {
       "group": "Sets",
       "name": "NotCharSet",
-      "descriptor_sha256": "8a7518663ad473261eb5faf52ffbe0d231080f2375b81a5b0b990e85bbfcddb1",
+      "descriptor_sha256": "5361e03a72e2c9f88b108723b4a2a7a198d87f920a6c075a83c9697a18cc9595",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -3317,7 +3317,7 @@
     {
       "group": "Sets",
       "name": "NotCharSetWithRuleRef3",
-      "descriptor_sha256": "ecbb4a0f126a5b3cd82ea7eb193ca270e9d95d19a943098186495df3562058d8",
+      "descriptor_sha256": "196a8aa93fab9700b12a0060074cee9ce9e3995dd919265c8178da23b8d8374c",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -3327,7 +3327,7 @@
     {
       "group": "Sets",
       "name": "OptionalLexerSingleElement",
-      "descriptor_sha256": "94260f571ed5c8841a77b2bc02d483d7faa6aed3e97822a413ae752af04b6149",
+      "descriptor_sha256": "b172b2a659de598789eac8aa2cff31496cac54ab256959776ca4d4808ecc4935",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -3337,7 +3337,7 @@
     {
       "group": "Sets",
       "name": "OptionalSet",
-      "descriptor_sha256": "d6a0a17806c3387f4651166b84e8533d8d3a33cbf759b6eeeac4af9c50a43cb6",
+      "descriptor_sha256": "8e69d4c7d36c319760d08d1ed9e56e8c3ec024d98a678c3f30fbfd270233415c",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -3347,7 +3347,7 @@
     {
       "group": "Sets",
       "name": "OptionalSingleElement",
-      "descriptor_sha256": "533ce3e5e9743347dec352039a585cf6b584057a17431da1d81f650730cf63d5",
+      "descriptor_sha256": "cf1b9223cf5e279813ae47a5fa3a007432589c8e039e67bba3a23586525d3f83",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -3357,7 +3357,7 @@
     {
       "group": "Sets",
       "name": "ParserNotSet",
-      "descriptor_sha256": "b997bff1bd10b1e5298aceb6a51de4fdc60a7f517441801579518aedd7992a83",
+      "descriptor_sha256": "e53e228bae845adde85baa04955e6742059ee989e5a03356dac06904496e4356",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -3367,7 +3367,7 @@
     {
       "group": "Sets",
       "name": "ParserNotToken",
-      "descriptor_sha256": "f46d3c1052c8f28976bfb8b7daa48d6e53abc7af9f2ee6b1f5eea2a698d03ced",
+      "descriptor_sha256": "547589c0fb90393661f74efa23925195689381b0222758e74851e8fb32b41610",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -3377,7 +3377,7 @@
     {
       "group": "Sets",
       "name": "ParserNotTokenWithLabel",
-      "descriptor_sha256": "52133bb17c3f15c64f336258c70247226027aefce35a2aac33d0a501f90045d9",
+      "descriptor_sha256": "f920d5e325819ac11c84ac256ddff5c72dad03bac84ebe5d41f3ee5a95a4c1ab",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -3387,7 +3387,7 @@
     {
       "group": "Sets",
       "name": "ParserSet",
-      "descriptor_sha256": "d1e1d7b06389a4adeaadf7f6e574a205f62d67a3b6dc5f05dc679bb7aeeed890",
+      "descriptor_sha256": "ea4810e9964c0a0c0404d9e7967c3a8563ce1eb2080fba838366f2ea1b023a85",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -3397,7 +3397,7 @@
     {
       "group": "Sets",
       "name": "PlusLexerSingleElement",
-      "descriptor_sha256": "23c5576b21547347cb3cb7302173d64292a4f5a286981850d6596c2167e0c96d",
+      "descriptor_sha256": "c4305362f5025cdd5dd31342ed21f691238c54c07bbd4a7686b4fc651c3eb161",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -3407,7 +3407,7 @@
     {
       "group": "Sets",
       "name": "PlusSet",
-      "descriptor_sha256": "b68d96e6f7324879929c7bedb377851efa861864d80e3dab317be8e9a568ad87",
+      "descriptor_sha256": "a9e5558676f9022917f11136ff08238595db4752a49402fb096e035ce3b3f7ca",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -3417,7 +3417,7 @@
     {
       "group": "Sets",
       "name": "RuleAsSet",
-      "descriptor_sha256": "21e4d911425041c0a16f230bfb0beca0e6a9e918d6668783fe7e26c7d1ccda1e",
+      "descriptor_sha256": "c495a1c060b1e1fabfff74820b42f492eb6b14d20da45c31c35e78adc9549c67",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -3427,7 +3427,7 @@
     {
       "group": "Sets",
       "name": "SeqDoesNotBecomeSet",
-      "descriptor_sha256": "77cb3ee21388f5f7c50975194a6cf9ed8cf0805704a09c1b25a694ae17247310",
+      "descriptor_sha256": "6719a4a5555f4a427fa02e0dd6c56730fb55fe69d13e2cca40ba5c2f922f4c0e",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -3437,7 +3437,7 @@
     {
       "group": "Sets",
       "name": "StarLexerSingleElement_1",
-      "descriptor_sha256": "d2715d6520eff475523fc24600d5d45920ad221b39d4df3c793f9767d922aef1",
+      "descriptor_sha256": "b3c320e0d453d20fcad22acc547edc18d094974cd335ff5acb028fcdb77a9aca",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -3447,7 +3447,7 @@
     {
       "group": "Sets",
       "name": "StarLexerSingleElement_2",
-      "descriptor_sha256": "a737ce13b60da24403e4a15a7f9bee49bec4f336f28fea02248f43bf5eae117d",
+      "descriptor_sha256": "39e979ca2d87a5c36d8e2d8f47f996366f16601a373db87a72cc3abe9d27de39",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -3457,7 +3457,7 @@
     {
       "group": "Sets",
       "name": "StarSet",
-      "descriptor_sha256": "2556625a97abfe14788b774a737b82b05ef87621030b47edcefa1852e69c70de",
+      "descriptor_sha256": "380764827acffbeb7d3307bfb739e207a160c083400b45272330b00d3edf8fdf",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -3467,7 +3467,7 @@
     {
       "group": "Sets",
       "name": "UnicodeEscapedBMPRangeSet",
-      "descriptor_sha256": "b2a9f8f138192d4e1f363cc1d41072b4fafb39f825b6dec42f5a0417f8e9c2c0",
+      "descriptor_sha256": "07c230205cb32b2db5c893d846ec59e78e9c1cd985fc9f489b89a3f32c54877d",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -3477,7 +3477,7 @@
     {
       "group": "Sets",
       "name": "UnicodeEscapedBMPSet",
-      "descriptor_sha256": "f34f238f28526663991c6c17caf8f2856440c590c44f061a80525740210dfb41",
+      "descriptor_sha256": "3b7a9d5001810928e64a231436cc346a5aec00339643556b32901f8415f26fd8",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -3487,7 +3487,7 @@
     {
       "group": "Sets",
       "name": "UnicodeEscapedSMPRangeSet",
-      "descriptor_sha256": "730ed5b8792c5ceba2139c864b29f4f0e0308a74dfcc7e06d67c9e6e5baceb06",
+      "descriptor_sha256": "751daf7c0a67739f6499f0c7dd056b565f8ef09ee3ca220b74861e3ef0b4112a",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -3497,7 +3497,7 @@
     {
       "group": "Sets",
       "name": "UnicodeEscapedSMPRangeSetMismatch",
-      "descriptor_sha256": "0e665f7453a918ef050de16ca791b3b64b5d3cf0c88b73deda390af230bc1701",
+      "descriptor_sha256": "5cd63e50ffc42afce4e736ff40530ba972271c1ef4bc40618bcb3aa88c8c572c",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -3507,7 +3507,7 @@
     {
       "group": "Sets",
       "name": "UnicodeEscapedSMPSet",
-      "descriptor_sha256": "20c200e917f459a7df2f9a71ce48e5157321f4c7523edf442de51508403d2576",
+      "descriptor_sha256": "ce0b2b7f0e08c94d3783b8f42a8f2359358988eec13f0883a253879bcf49a27b",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -3517,7 +3517,7 @@
     {
       "group": "Sets",
       "name": "UnicodeNegatedBMPSetIncludesSMPCodePoints",
-      "descriptor_sha256": "2957bc00820e2b3e949e1a6e72ab0707db0281c81822d8b56c48fec70411c4a6",
+      "descriptor_sha256": "ffc033e729cbd0e24a8e2033d5c163447b08e1c59414e9da9202713b1653ff85",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -3527,7 +3527,7 @@
     {
       "group": "Sets",
       "name": "UnicodeNegatedSMPSetIncludesBMPCodePoints",
-      "descriptor_sha256": "e712c891590caa7dd65e946d20f2d7a5f18dd02fb7d6b2393597b70a778a9bc3",
+      "descriptor_sha256": "6ffbbc6104a1d5d2f80e843d8cfce622ac00f90cb66e4c975c7303db2894c531",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -3537,7 +3537,7 @@
     {
       "group": "Sets",
       "name": "UnicodeUnescapedBMPRangeSet",
-      "descriptor_sha256": "57f3dda69fd3d1eefc122c717c635b8fff324cefe4dcdc50fc3039201e5c17af",
+      "descriptor_sha256": "592e6914129e257d1efebdf582cb0558abc34cb009e9c48e1f351ebff15cfbec",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],
@@ -3547,7 +3547,77 @@
     {
       "group": "Sets",
       "name": "UnicodeUnescapedBMPSet",
-      "descriptor_sha256": "9fc5a68d8c5a39a040b7eca4655118d96c8da8d185c7175d54d1e83924528b5c",
+      "descriptor_sha256": "733b3b651891e59eee9c1511c9b0a0ec4ef1acb15e49bfeda38eb82f763587a7",
+      "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
+      "original_stdout_verified": true,
+      "flags": [],
+      "build_tree": true,
+      "prediction_mode": "LL"
+    },
+    {
+      "group": "Performance",
+      "name": "DropLoopEntryBranchInLRRule_1",
+      "descriptor_sha256": "9fd6b428c949fd8edca313d2beda769b446ef8a7e63a13f40020506b05f58dc3",
+      "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
+      "original_stdout_verified": true,
+      "flags": [],
+      "build_tree": true,
+      "prediction_mode": "LL"
+    },
+    {
+      "group": "Performance",
+      "name": "DropLoopEntryBranchInLRRule_2",
+      "descriptor_sha256": "9211d07b7f332c1936188190f7d233197b54112dd8b19f829683a025bef8db51",
+      "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
+      "original_stdout_verified": true,
+      "flags": [],
+      "build_tree": true,
+      "prediction_mode": "LL"
+    },
+    {
+      "group": "Performance",
+      "name": "DropLoopEntryBranchInLRRule_3",
+      "descriptor_sha256": "fec983ef46dbbfccf221f9a526c2f0db9fb7e23cdf8801619b299c0f72c650b5",
+      "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
+      "original_stdout_verified": true,
+      "flags": [],
+      "build_tree": true,
+      "prediction_mode": "LL"
+    },
+    {
+      "group": "Performance",
+      "name": "DropLoopEntryBranchInLRRule_4",
+      "descriptor_sha256": "92d43c9b6ba182b0ae1b5ae82d54354becd295009db84db89bf6130f832e76b4",
+      "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
+      "original_stdout_verified": true,
+      "flags": [],
+      "build_tree": true,
+      "prediction_mode": "LL"
+    },
+    {
+      "group": "Performance",
+      "name": "DropLoopEntryBranchInLRRule_5",
+      "descriptor_sha256": "35de340a7f1019c4198e9a96cb898625514eb20319f386aa10a82edcd7333190",
+      "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
+      "original_stdout_verified": true,
+      "flags": [],
+      "build_tree": true,
+      "prediction_mode": "LL"
+    },
+    {
+      "group": "Performance",
+      "name": "ExpressionGrammar_1",
+      "descriptor_sha256": "6447e39a54111f417be111d98e4a470a33f9e732c663cf8b45ec8407c1b8c5ed",
+      "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
+      "original_stdout_verified": true,
+      "flags": [],
+      "build_tree": true,
+      "prediction_mode": "LL"
+    },
+    {
+      "group": "Performance",
+      "name": "ExpressionGrammar_2",
+      "descriptor_sha256": "b7db7c6bd92790da396079bcf35539b099071e66f7a90a108624a7b8fec462dc",
       "mode": "Original stdout, Java tokens, trees, diagnostics, prediction events, actions and attribute frames",
       "original_stdout_verified": true,
       "flags": [],

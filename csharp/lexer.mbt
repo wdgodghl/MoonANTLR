@@ -5,6 +5,7 @@
 priv struct StringState {
   strings : Array[Bool]
   braces : Array[Int32]
+  mut level : Int32
   mut verbatim : Bool
 }
 
@@ -14,8 +15,14 @@ fn lex(
   source : String,
   recover : Bool,
   trace : Array[Json]?,
+  probe~ : BoundaryObservation? = None,
 ) -> @runtime.LexResult raise @runtime.RuntimeError {
-  let state : StringState = { strings: [], braces: [], verbatim: false, }
+  let state : StringState = {
+    strings: [],
+    braces: [],
+    level: 0,
+    verbatim: false,
+  }
   let names = @syntax.lexer_rule_names()
   let cursor = @runtime.deserialize(@syntax.lexer_data()).lexer_cursor(
     source,
@@ -29,64 +36,108 @@ fn lex(
       }
     },
     lexer_action=(event, input) => {
-      match names[event.rule] {
-        "INTERPOLATED_REGULAR_STRING_START"
-        | "INTERPOLATED_VERBATIUM_STRING_START" => {
-          state.verbatim = names[event.rule] ==
-            "INTERPOLATED_VERBATIUM_STRING_START"
-          state.strings.push(state.verbatim)
-        }
-        "OPEN_BRACE" =>
-          if !state.strings.is_empty() {
-            if state.braces.pop() is Some(count) {
-              state.braces.push(count + 1)
-            } else {
-              raise @runtime.LexicalError(
-                1,
-                event.offset,
-                "missing interpolation brace",
-              )
-            }
+      let failure = try {
+        match names[event.rule] {
+          "INTERPOLATED_REGULAR_STRING_START"
+          | "INTERPOLATED_VERBATIUM_STRING_START" => {
+            state.level += 1
+            state.verbatim = names[event.rule] ==
+              "INTERPOLATED_VERBATIUM_STRING_START"
+            state.strings.push(state.verbatim)
           }
-        "CLOSE_BRACE" =>
-          if !state.strings.is_empty() {
-            let count = state.braces.pop().unwrap_or(0) - 1
-            if count == 0 {
-              event.emission = @runtime.Skip
-              event.pop_mode()
-            } else if count > 0 {
-              state.braces.push(count)
-            } else {
-              raise @runtime.LexicalError(
-                1,
-                event.offset,
-                "missing interpolation brace",
-              )
-            }
-          }
-        "COLON" =>
-          if !state.strings.is_empty() {
-            let chars = input.to_array()
-            let mut index = event.offset
-            let mut format = true
-            while index < chars.length() && chars[index] != '}' {
-              if chars[index] == ':' || chars[index] == ')' {
-                format = false
-                break
+          "OPEN_BRACE" =>
+            if state.level > 0 {
+              if state.braces.pop() is Some(count) {
+                state.braces.push(count + 1)
+              } else {
+                raise @runtime.InvalidArgument("NoSuchElementException")
               }
-              index += 1
             }
-            if format {
-              event.set_mode(2)
+          "CLOSE_BRACE" =>
+            if state.level > 0 {
+              let previous = match state.braces.pop() {
+                Some(value) => value
+                None => raise @runtime.InvalidArgument("NoSuchElementException")
+              }
+              let count = previous - 1
+              state.braces.push(count)
+              if count == 0 {
+                ignore(state.braces.pop())
+                event.emission = @runtime.Skip
+                event.pop_mode()
+              }
             }
+          "COLON" =>
+            if state.level > 0 {
+              let chars = input.to_array()
+              let mut index = event.offset
+              let mut format = true
+              // The original helper narrows LA(ind) to Java's 16-bit char for
+              // this comparison, while ':' and ')' below compare the full int.
+              while index < chars.length() &&
+                    chars[index].to_int() % 65536 != 125 {
+                if chars[index] == ':' || chars[index] == ')' {
+                  format = false
+                  break
+                }
+                index += 1
+              }
+              if index >= chars.length() && format {
+                raise @runtime.InvalidArgument("ArrayIndexOutOfBoundsException")
+              }
+              if format {
+                event.set_mode(2)
+              }
+            }
+          "OPEN_BRACE_INSIDE" => state.braces.push(1)
+          "DOUBLE_QUOTE_INSIDE" => {
+            state.level -= 1
+            if state.strings.pop() is None {
+              raise @runtime.InvalidArgument("NoSuchElementException")
+            }
+            state.verbatim = state.strings.last().unwrap_or(false)
           }
-        "OPEN_BRACE_INSIDE" => state.braces.push(1)
-        "DOUBLE_QUOTE_INSIDE" => {
-          ignore(state.strings.pop())
-          state.verbatim = state.strings.last().unwrap_or(false)
+          "CLOSE_BRACE_INSIDE" =>
+            if state.braces.pop() is None {
+              raise @runtime.InvalidArgument("NoSuchElementException")
+            }
+          _ => ()
         }
-        "CLOSE_BRACE_INSIDE" => ignore(state.braces.pop())
-        _ => ()
+        None
+      } catch {
+        error => Some(error)
+      }
+      if probe is Some(observation) {
+        let helper_name = match names[event.rule] {
+          "INTERPOLATED_REGULAR_STRING_START" =>
+            "OnInterpolatedRegularStringStart"
+          "INTERPOLATED_VERBATIUM_STRING_START" =>
+            "OnInterpolatedVerbatiumStringStart"
+          "OPEN_BRACE" => "OnOpenBrace"
+          "CLOSE_BRACE" => "OnCloseBrace"
+          "COLON" => "OnColon"
+          "OPEN_BRACE_INSIDE" => "OpenBraceInside"
+          "DOUBLE_QUOTE_INSIDE" => "OnDoubleQuoteInside"
+          "CLOSE_BRACE_INSIDE" => "OnCloseBraceInside"
+          _ => "unknown"
+        }
+        observation.lexer.push({
+          "method": Json::string(helper_name),
+          "offset": boundary_number(event.offset),
+          "strings": Json::array(state.strings.map(Json::boolean)),
+          "braces": Json::array(state.braces.map(boundary_number)),
+          "verbatim": Json::boolean(state.verbatim),
+          "level": boundary_number(state.level),
+          "mode": boundary_number(event.mode),
+          "modes": Json::array(event.mode_stack.map(boundary_number)),
+          "error": match failure {
+            Some(error) => Json::string(boundary_error(error))
+            None => Json::null()
+          },
+        })
+      }
+      if failure is Some(error) {
+        raise error
       }
       if trace is Some(events) {
         let helper_name = match names[event.rule] {
@@ -117,12 +168,43 @@ fn lex(
     },
   )
   let tokens : Array[@runtime.Token] = []
-  while true {
-    let token = cursor.next_token()
-    tokens.push(token)
-    if token.kind == -1 {
-      break
+  let failure = try {
+    while true {
+      let token = cursor.next_token()
+      tokens.push(token)
+      if probe is Some(observation) {
+        observation.tokens.push(token)
+      }
+      if token.kind == -1 {
+        break
+      }
     }
+    None
+  } catch {
+    error => Some(error)
+  }
+  if probe is Some(observation) {
+    let (offset, line, column) = cursor.position()
+    let (mode, modes) = cursor.mode_state()
+    observation.lexer_state = {
+      "offset": boundary_number(offset),
+      "line": boundary_number(line),
+      "column": boundary_number(column),
+      "mode": boundary_number(mode),
+      "modes": Json::array(modes.map(boundary_number)),
+      "strings": Json::array(state.strings.map(Json::boolean)),
+      "braces": Json::array(state.braces.map(boundary_number)),
+      "verbatim": Json::boolean(state.verbatim),
+      "level": boundary_number(state.level),
+    }
+    for error in cursor.diagnostics() {
+      if error is @runtime.LexicalError(line, column, _) {
+        boundary_diagnostic(observation, "lexer", line, column)
+      }
+    }
+  }
+  if failure is Some(error) {
+    raise error
   }
   { tokens, errors: cursor.diagnostics(), }
 }

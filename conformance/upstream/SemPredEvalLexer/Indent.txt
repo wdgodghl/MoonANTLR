@@ -34,3 +34,4 @@ s0-'d'->:s1=>1
 
 [flags]
 showDFA
+

@@ -63,6 +63,7 @@ priv struct ReturnContext {
   state : Int32
   precedence : Int32
   parent : Int32
+  members : Array[Int32]
 }
 
 ///|
@@ -91,6 +92,8 @@ priv struct Predictor {
   budget : Budget
   returns : Array[ReturnContext]
   contexts : Map[(Int32, Int32, Int32), Int32]
+  context_merges : Map[(Int32, Int32, Bool), Int32]
+  context_unions : Map[String, Int32]
   states : Array[DfaState]
   interned : Map[String, Int32]
   starts : Map[(Int32, Int32, Int32, Bool, Bool), Int32]
@@ -104,6 +107,7 @@ priv struct Predictor {
   mut mode : PredictionMode
   events : Array[PredictionEvent]
   adaptive_dfas : Map[Int32, AdaptiveDfa]
+  adaptive_reaches : Map[(Int32, Int32, Int32, String), Array[AdaptiveConfig]]
   precedence_returns : Map[(Int32, Int32), Bool]
   mut adaptive_rule : Int32
 }
@@ -131,8 +135,10 @@ fn Predictor::new(atn : Atn, budget : Budget) -> Predictor {
     check: None,
     atn,
     budget,
-    returns: [{ state: -1, precedence: 0, parent: 0, }],
+    returns: [{ state: -1, precedence: 0, parent: 0, members: [], }],
     contexts: Map([]),
+    context_merges: Map([]),
+    context_unions: Map([]),
     states: [],
     interned: Map([]),
     starts: Map([]),
@@ -144,6 +150,7 @@ fn Predictor::new(atn : Atn, budget : Budget) -> Predictor {
     mode: LL,
     events: [],
     adaptive_dfas: Map([]),
+    adaptive_reaches: Map([]),
   }
 }
 
@@ -159,7 +166,7 @@ fn Predictor::push(
     return id
   }
   let id = self.returns.length()
-  self.returns.push({ state, precedence, parent, })
+  self.returns.push({ state, precedence, parent, members: [], })
   self.contexts[key] = id
   id
 }

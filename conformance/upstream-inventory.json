@@ -1,0 +1,1793 @@
+{
+  "upstream": "antlr/antlr4",
+  "ref": "4.13.2",
+  "tree_sha": "cc82115a4e7f53d71d9d905caa2c2dfa4da58899",
+  "truncated": false,
+  "descriptors": [
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/CompositeLexers/LexerDelegatorInvokesDelegateRule.txt",
+      "git_blob_sha1": "2113c646f63b009df573217ca78bbfbb3a891ba8",
+      "size": 287
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/CompositeLexers/LexerDelegatorRuleOverridesDelegate.txt",
+      "git_blob_sha1": "74d6098a7ca41408f84214ca575851658157b1f0",
+      "size": 295
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/CompositeParsers/BringInLiteralsFromDelegate.txt",
+      "git_blob_sha1": "fa198f3065c58e5e93e9fe7a4790185539fd34d5",
+      "size": 199
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/CompositeParsers/CombinedImportsCombined.txt",
+      "git_blob_sha1": "80a446ac32a64c2db522825b9ab0c576b1855fed",
+      "size": 248
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/CompositeParsers/DelegatesSeeSameTokenType.txt",
+      "git_blob_sha1": "5e01124c22a9794dcf167db9f8d4a2ddb5b07b07",
+      "size": 835
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/CompositeParsers/DelegatorAccessesDelegateMembers.txt",
+      "git_blob_sha1": "d2dafa4117deab8468721b826fd304b6db611ef8",
+      "size": 287
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/CompositeParsers/DelegatorInvokesDelegateRule.txt",
+      "git_blob_sha1": "5b4ad9c2a135d37fb8e5b6508731865f7a02cae6",
+      "size": 247
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/CompositeParsers/DelegatorInvokesDelegateRuleWithArgs.txt",
+      "git_blob_sha1": "96fa718070b3407e541e86bf7e4148d2bb0da0f9",
+      "size": 317
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/CompositeParsers/DelegatorInvokesDelegateRuleWithReturnStruct.txt",
+      "git_blob_sha1": "339a3f4740b08209941e74242c45925fadeeb050",
+      "size": 267
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/CompositeParsers/DelegatorInvokesFirstVersionOfDelegateRule.txt",
+      "git_blob_sha1": "a0bab0812dedc1d3e6bef3266aba4aab69c0bef6",
+      "size": 339
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/CompositeParsers/DelegatorRuleOverridesDelegate.txt",
+      "git_blob_sha1": "d25532f56eb16305357e166951cd1c2d16eed4fd",
+      "size": 205
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/CompositeParsers/DelegatorRuleOverridesDelegates.txt",
+      "git_blob_sha1": "af5da57869dfdb775001139af9ec96993587e8ef",
+      "size": 318
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/CompositeParsers/DelegatorRuleOverridesLookaheadInDelegate.txt",
+      "git_blob_sha1": "36725be26dc34f76913069f46d2681e8006cb359",
+      "size": 393
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/CompositeParsers/ImportLexerWithOnlyFragmentRules.txt",
+      "git_blob_sha1": "fc1d47f2f201b29229683cc8f7f7026a0f61f863",
+      "size": 485
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/CompositeParsers/ImportedGrammarWithEmptyOptions.txt",
+      "git_blob_sha1": "00c1065461b12b7cefdecb23944d519e5cc25b05",
+      "size": 175
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/CompositeParsers/ImportedRuleWithAction.txt",
+      "git_blob_sha1": "2fff02481722ee2b898ecf9dc61d74fe0f74aa33",
+      "size": 203
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/CompositeParsers/KeywordVSIDOrder.txt",
+      "git_blob_sha1": "80794c81fdaac9c7459adfbc59d280c26f92f0f8",
+      "size": 277
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/FullContextParsing/AmbigYieldsCtxSensitiveDFA.txt",
+      "git_blob_sha1": "d9ab1244498d4b93910cd7c7295b2af2c40c9fa1",
+      "size": 292
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/FullContextParsing/AmbiguityNoLoop.txt",
+      "git_blob_sha1": "b2c0304a41e227e4342749f90cb13852b0c63984",
+      "size": 543
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/FullContextParsing/CtxSensitiveDFATwoDiffInput.txt",
+      "git_blob_sha1": "b07cc5e717a78d5496a0913197a5217837360e24",
+      "size": 547
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/FullContextParsing/CtxSensitiveDFA_1.txt",
+      "git_blob_sha1": "7f4b51755fdb6f26fc14b78b054978a026b2cb1f",
+      "size": 416
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/FullContextParsing/CtxSensitiveDFA_2.txt",
+      "git_blob_sha1": "f2cfc226b9b558425a3d930758181b136a916862",
+      "size": 419
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/FullContextParsing/ExprAmbiguity_1.txt",
+      "git_blob_sha1": "291be3b0c23db2d96a6bada72897a25fe0449847",
+      "size": 501
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/FullContextParsing/ExprAmbiguity_2.txt",
+      "git_blob_sha1": "fd26dfa50baca74b9b1781128786b6525f150a05",
+      "size": 639
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/FullContextParsing/FullContextIF_THEN_ELSEParse_1.txt",
+      "git_blob_sha1": "ee5a5ff28af533fd94b25046411e64c50df10131",
+      "size": 341
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/FullContextParsing/FullContextIF_THEN_ELSEParse_2.txt",
+      "git_blob_sha1": "741ab3be3a514c659c204b0356fc66868e480d96",
+      "size": 487
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/FullContextParsing/FullContextIF_THEN_ELSEParse_3.txt",
+      "git_blob_sha1": "481a446624eb785c735aa7c74877c8a18ff445df",
+      "size": 525
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/FullContextParsing/FullContextIF_THEN_ELSEParse_4.txt",
+      "git_blob_sha1": "53278e4fc34b00ae5f94584fd7a54b63899ec4b1",
+      "size": 636
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/FullContextParsing/FullContextIF_THEN_ELSEParse_5.txt",
+      "git_blob_sha1": "7a140928fa8b1fdacff8ca11bee1ae14e762a774",
+      "size": 674
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/FullContextParsing/FullContextIF_THEN_ELSEParse_6.txt",
+      "git_blob_sha1": "7a140928fa8b1fdacff8ca11bee1ae14e762a774",
+      "size": 674
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/FullContextParsing/LoopsSimulateTailRecursion.txt",
+      "git_blob_sha1": "d708221f72be38caf9d2d49eca38d51bddd35b51",
+      "size": 746
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/FullContextParsing/SLLSeesEOFInLLGrammar.txt",
+      "git_blob_sha1": "0908de123d9b2d1c8ed1f457b0f55a0ff5ba098c",
+      "size": 401
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/LeftRecursion/AmbigLR_1.txt",
+      "git_blob_sha1": "8dd1e63929fc80126d73a2f916647eaebfd2eb97",
+      "size": 674
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/LeftRecursion/AmbigLR_2.txt",
+      "git_blob_sha1": "a017592e4aa5ea544b42ac460727af270fef1f73",
+      "size": 678
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/LeftRecursion/AmbigLR_3.txt",
+      "git_blob_sha1": "4fc53bfe85812b61770948c18e03ed53faf8a715",
+      "size": 678
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/LeftRecursion/AmbigLR_4.txt",
+      "git_blob_sha1": "30ee4ed3891377312f0f489c368f2086cb523c29",
+      "size": 678
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/LeftRecursion/AmbigLR_5.txt",
+      "git_blob_sha1": "98fba28371ae6b27e11f8640b525f8d4d8132521",
+      "size": 680
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/LeftRecursion/Declarations_1.txt",
+      "git_blob_sha1": "ff41bcf1adf78421d87443321e91903930967dd5",
+      "size": 478
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/LeftRecursion/Declarations_10.txt",
+      "git_blob_sha1": "de50a048c6af7cb5a0c11ef857748735c70f1e03",
+      "size": 532
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/LeftRecursion/Declarations_2.txt",
+      "git_blob_sha1": "c1baa1504fdd365d24df4f80e96025568149e779",
+      "size": 494
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/LeftRecursion/Declarations_3.txt",
+      "git_blob_sha1": "3b6d324616833b5e19645d8fec43713b4ef4a48b",
+      "size": 510
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/LeftRecursion/Declarations_4.txt",
+      "git_blob_sha1": "1f642b4d393d13a49ee777718b018f2b126c1551",
+      "size": 504
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/LeftRecursion/Declarations_5.txt",
+      "git_blob_sha1": "a64c3234ec135d2581a4d2f6e857a2566c044b7d",
+      "size": 497
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/LeftRecursion/Declarations_6.txt",
+      "git_blob_sha1": "afd017fce5e40183b0d4dde098cb65337c16d2e9",
+      "size": 497
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/LeftRecursion/Declarations_7.txt",
+      "git_blob_sha1": "d62df170198d5d2820e4681dee59bb4c23d18e56",
+      "size": 516
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/LeftRecursion/Declarations_8.txt",
+      "git_blob_sha1": "b76e2fe79bbf57535cbff4c2c00ced07bf59798d",
+      "size": 516
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/LeftRecursion/Declarations_9.txt",
+      "git_blob_sha1": "9f9a8e40ad42b9c0799495dec6ad6cde745ad1d2",
+      "size": 513
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/LeftRecursion/DirectCallToLeftRecursiveRule_1.txt",
+      "git_blob_sha1": "9ccf4c3108529332a434d5c42534a88beac05c07",
+      "size": 318
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/LeftRecursion/DirectCallToLeftRecursiveRule_2.txt",
+      "git_blob_sha1": "2dccce63526eaf126efe0b2365129df26e8d7a0a",
+      "size": 326
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/LeftRecursion/DirectCallToLeftRecursiveRule_3.txt",
+      "git_blob_sha1": "bc67fab7e8922db4c90d920005e5097eb3a05de5",
+      "size": 334
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/LeftRecursion/Expressions_1.txt",
+      "git_blob_sha1": "c65e2a0265fbd2f4815ba9d78c5fdb8c0be3e4aa",
+      "size": 328
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/LeftRecursion/Expressions_2.txt",
+      "git_blob_sha1": "61490cf815e5d706d498b4e9efa223e1b0b491e0",
+      "size": 328
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/LeftRecursion/Expressions_3.txt",
+      "git_blob_sha1": "355cf4ffc32617d09bc851fc0d0c242bd51edf8a",
+      "size": 342
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/LeftRecursion/Expressions_4.txt",
+      "git_blob_sha1": "82823bc80212220d95c6a73e57221a5d2ca47eac",
+      "size": 338
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/LeftRecursion/Expressions_5.txt",
+      "git_blob_sha1": "2fecad1eacdcb79af0bb0aecb1eec0d397607230",
+      "size": 344
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/LeftRecursion/Expressions_6.txt",
+      "git_blob_sha1": "f36e03d1f6daf0ef06e27886388aa09fd90248cb",
+      "size": 335
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/LeftRecursion/Expressions_7.txt",
+      "git_blob_sha1": "69c9a28d60c46c244bbec3ab5fe3b1d85a010556",
+      "size": 349
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/LeftRecursion/JavaExpressions_1.txt",
+      "git_blob_sha1": "f770f3cbfbfbafd5610e88b1e3afa74239146353",
+      "size": 1270
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/LeftRecursion/JavaExpressions_10.txt",
+      "git_blob_sha1": "05bf8eb6fcc4c49f0fa376175cef27b322db4898",
+      "size": 1312
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/LeftRecursion/JavaExpressions_11.txt",
+      "git_blob_sha1": "d6ff972f3f9382b794a1aca06d8ea7c70e678530",
+      "size": 1316
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/LeftRecursion/JavaExpressions_12.txt",
+      "git_blob_sha1": "4fd312b0fd18aa7bc762b03652463299a501690a",
+      "size": 1340
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/LeftRecursion/JavaExpressions_2.txt",
+      "git_blob_sha1": "ae082d450efe448ab15cacfd30bc9c3a4dcc72be",
+      "size": 1280
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/LeftRecursion/JavaExpressions_3.txt",
+      "git_blob_sha1": "da0aba1d89eed6be800fe9052efa045383a175fd",
+      "size": 1258
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/LeftRecursion/JavaExpressions_4.txt",
+      "git_blob_sha1": "f0b826c0d572e9745fbcaf07a8f8c7b2fdfa4b66",
+      "size": 1260
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/LeftRecursion/JavaExpressions_5.txt",
+      "git_blob_sha1": "c6b0b80d6e0756f3bd9582ddf9beca3a59513ca0",
+      "size": 1270
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/LeftRecursion/JavaExpressions_6.txt",
+      "git_blob_sha1": "bff606532293091aeea4ab7b6acbc126cf4a18e6",
+      "size": 1270
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/LeftRecursion/JavaExpressions_7.txt",
+      "git_blob_sha1": "4728aa4b50e37477fcda7028923b8cbc55208921",
+      "size": 1266
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/LeftRecursion/JavaExpressions_8.txt",
+      "git_blob_sha1": "0a5860edee67a0eaf2bfd53a86b58ea96dbe5dc6",
+      "size": 1277
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/LeftRecursion/JavaExpressions_9.txt",
+      "git_blob_sha1": "1d85d91e86aa40fb726e298d47e0bd75c7992d84",
+      "size": 1286
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/LeftRecursion/LabelsOnOpSubrule_1.txt",
+      "git_blob_sha1": "d7fe95127c036c8c707768a89c360aa1c069d264",
+      "size": 242
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/LeftRecursion/LabelsOnOpSubrule_2.txt",
+      "git_blob_sha1": "0ca7d3fd9c199d8780c3c760ebb3d7aa7a3e75b7",
+      "size": 270
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/LeftRecursion/LabelsOnOpSubrule_3.txt",
+      "git_blob_sha1": "20238f95a58db2fa55537d8348a5997632e44ed1",
+      "size": 280
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/LeftRecursion/MultipleActionsPredicatesOptions_1.txt",
+      "git_blob_sha1": "c67586699b3c47858ffd111fa48c0a2e4dffe10b",
+      "size": 465
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/LeftRecursion/MultipleActionsPredicatesOptions_2.txt",
+      "git_blob_sha1": "61fabe9d85afda5b4af816c0be65ef6bb083fc1c",
+      "size": 493
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/LeftRecursion/MultipleActionsPredicatesOptions_3.txt",
+      "git_blob_sha1": "689a65f174de8d9a29f611268579aff34f76ca86",
+      "size": 503
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/LeftRecursion/MultipleActions_1.txt",
+      "git_blob_sha1": "671b11ffda0a5faa60364fdfc960073fe922fa97",
+      "size": 394
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/LeftRecursion/MultipleActions_2.txt",
+      "git_blob_sha1": "752d000ccc87eff75ac948c1e1765697d51d687d",
+      "size": 422
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/LeftRecursion/MultipleActions_3.txt",
+      "git_blob_sha1": "6fc361bce3d1d92c686adbb45a1687e9cec2bd43",
+      "size": 432
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/LeftRecursion/MultipleAlternativesWithCommonLabel_1.txt",
+      "git_blob_sha1": "629311487f784d987b6e23241399e7794c786fc9",
+      "size": 1245
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/LeftRecursion/MultipleAlternativesWithCommonLabel_2.txt",
+      "git_blob_sha1": "31ee95f7470e3081d595653db95062b7714d35d7",
+      "size": 1247
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/LeftRecursion/MultipleAlternativesWithCommonLabel_3.txt",
+      "git_blob_sha1": "3e2de3e588d9780e76c885b1e200e612c236d9f2",
+      "size": 1249
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/LeftRecursion/MultipleAlternativesWithCommonLabel_4.txt",
+      "git_blob_sha1": "d3a57265200f7ec38f9a08783c801601dc49ea2b",
+      "size": 1250
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/LeftRecursion/MultipleAlternativesWithCommonLabel_5.txt",
+      "git_blob_sha1": "4a313df433e4dcc518bf38bf08159adb468046f5",
+      "size": 1252
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/LeftRecursion/PrecedenceFilterConsidersContext.txt",
+      "git_blob_sha1": "67d1bdde3334a43aa373703255902d8fbacc59ae",
+      "size": 416
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/LeftRecursion/PrefixAndOtherAlt_1.txt",
+      "git_blob_sha1": "30a38f64479cd83caac03612a399510a653a211b",
+      "size": 309
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/LeftRecursion/PrefixAndOtherAlt_2.txt",
+      "git_blob_sha1": "8002cdabb9f0627ed214b39bced6a0a61d15a932",
+      "size": 349
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/LeftRecursion/PrefixOpWithActionAndLabel_1.txt",
+      "git_blob_sha1": "1395ce30603a4ff1ad5ea38e1a9946611a84d1b8",
+      "size": 518
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/LeftRecursion/PrefixOpWithActionAndLabel_2.txt",
+      "git_blob_sha1": "54e8d888ff29bd0e07a3ef926adc116a98a30db1",
+      "size": 524
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/LeftRecursion/PrefixOpWithActionAndLabel_3.txt",
+      "git_blob_sha1": "034019f7bc8ac1f0747ebec7e2cacc060f0dd88e",
+      "size": 530
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/LeftRecursion/ReturnValueAndActionsAndLabels_1.txt",
+      "git_blob_sha1": "9cf6bb44ee5b88836184cf3c4535948f3ee876a2",
+      "size": 447
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/LeftRecursion/ReturnValueAndActionsAndLabels_2.txt",
+      "git_blob_sha1": "ba490abc13cea1e67725d4738bd679e5645342ec",
+      "size": 449
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/LeftRecursion/ReturnValueAndActionsAndLabels_3.txt",
+      "git_blob_sha1": "10b39b825b53260fddd078589cc3353145df4e7e",
+      "size": 451
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/LeftRecursion/ReturnValueAndActionsAndLabels_4.txt",
+      "git_blob_sha1": "0d7f923820ccb7b1b06c16e6ee1acb76e98d7f47",
+      "size": 452
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/LeftRecursion/ReturnValueAndActionsList1_1.txt",
+      "git_blob_sha1": "1cfb886d7dae11eede18c09d1eb2db59af0255c4",
+      "size": 640
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/LeftRecursion/ReturnValueAndActionsList1_2.txt",
+      "git_blob_sha1": "06dc777133f4fc0c753b7d111053be4728e6a166",
+      "size": 655
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/LeftRecursion/ReturnValueAndActionsList1_3.txt",
+      "git_blob_sha1": "55fc5f9d47364559819d3715b63bd98fe73304cf",
+      "size": 620
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/LeftRecursion/ReturnValueAndActionsList1_4.txt",
+      "git_blob_sha1": "ac7eddea641e09666f0c50f14af32b692e1a5504",
+      "size": 708
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/LeftRecursion/ReturnValueAndActionsList2_1.txt",
+      "git_blob_sha1": "83ca371af92b75fbc67f79fa34651ecf9d2f1b44",
+      "size": 659
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/LeftRecursion/ReturnValueAndActionsList2_2.txt",
+      "git_blob_sha1": "e72fc249df642ab6f7a67ab758cae0c6ef27b69a",
+      "size": 681
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/LeftRecursion/ReturnValueAndActionsList2_3.txt",
+      "git_blob_sha1": "0f60f72ea493624b80c2af4113a5687243a54ca6",
+      "size": 639
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/LeftRecursion/ReturnValueAndActionsList2_4.txt",
+      "git_blob_sha1": "235577bbc71a50a587bbdbc55b7f6d1876c7710c",
+      "size": 741
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/LeftRecursion/ReturnValueAndActions_1.txt",
+      "git_blob_sha1": "2bf914ac7d9c8176ff7904252e20247dc1dbfd15",
+      "size": 321
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/LeftRecursion/ReturnValueAndActions_2.txt",
+      "git_blob_sha1": "268582148ac20a67112f1a2aab8d59f3ad6ad6e4",
+      "size": 323
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/LeftRecursion/ReturnValueAndActions_3.txt",
+      "git_blob_sha1": "67b00890d73405c5483ebb5ad39dcf4787056321",
+      "size": 325
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/LeftRecursion/ReturnValueAndActions_4.txt",
+      "git_blob_sha1": "9f9fb785e01fd198f6c34d404c6d74ce8ef2d169",
+      "size": 327
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/LeftRecursion/SemPred.txt",
+      "git_blob_sha1": "f932b83d85cb510e5e4c2dade291881cad05558d",
+      "size": 227
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/LeftRecursion/SemPredFailOption.txt",
+      "git_blob_sha1": "5d3008e85598ff957dbb5d5cf1318226d9d0308f",
+      "size": 296
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/LeftRecursion/Simple_1.txt",
+      "git_blob_sha1": "16aa2d233d6fa855aea8d7f9fa9d0aebb4bd8287",
+      "size": 199
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/LeftRecursion/Simple_2.txt",
+      "git_blob_sha1": "bf9ec64e901046759a12a4c1f4b08fe0cb15729d",
+      "size": 207
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/LeftRecursion/Simple_3.txt",
+      "git_blob_sha1": "3f95b714d956b9c115cb6a6bfbf30ef699983e3b",
+      "size": 215
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/LeftRecursion/TernaryExprExplicitAssociativity_1.txt",
+      "git_blob_sha1": "d2e0701e9a41293c1635b716786205a448aec929",
+      "size": 515
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/LeftRecursion/TernaryExprExplicitAssociativity_2.txt",
+      "git_blob_sha1": "58d81f3c2f77170d26cf887bf555c2bdcb27e6df",
+      "size": 529
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/LeftRecursion/TernaryExprExplicitAssociativity_3.txt",
+      "git_blob_sha1": "bdb50285a4efdb13830e8efdf347f87d9d04537f",
+      "size": 529
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/LeftRecursion/TernaryExprExplicitAssociativity_4.txt",
+      "git_blob_sha1": "390e1261790318167eebced6bc7c329f7a3af12d",
+      "size": 539
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/LeftRecursion/TernaryExprExplicitAssociativity_5.txt",
+      "git_blob_sha1": "b9fe9d5aeb45e81eac6d311a7a07df9389b939ba",
+      "size": 543
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/LeftRecursion/TernaryExprExplicitAssociativity_6.txt",
+      "git_blob_sha1": "a6ccc3e3ed0b25caaef058ec5a0426a802a8dda1",
+      "size": 553
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/LeftRecursion/TernaryExprExplicitAssociativity_7.txt",
+      "git_blob_sha1": "d1c0d168507873d1f4ab006d06636c2ea717c8ac",
+      "size": 553
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/LeftRecursion/TernaryExprExplicitAssociativity_8.txt",
+      "git_blob_sha1": "37e9e3d82404baae4b8f3f79894d432e7567d2e0",
+      "size": 566
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/LeftRecursion/TernaryExprExplicitAssociativity_9.txt",
+      "git_blob_sha1": "3f6796a856c44ac7cc24fd49c8c8f011127ba7a0",
+      "size": 564
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/LeftRecursion/TernaryExpr_1.txt",
+      "git_blob_sha1": "2a6f3017a1a6ee3123c9d8363c1e1ff6ae7cbe6d",
+      "size": 339
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/LeftRecursion/TernaryExpr_2.txt",
+      "git_blob_sha1": "7922cdb982012b987829e266fde7cf915bed0d9c",
+      "size": 353
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/LeftRecursion/TernaryExpr_3.txt",
+      "git_blob_sha1": "484e8baee3340a6b1c6fc2ab45680183be8acc15",
+      "size": 353
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/LeftRecursion/TernaryExpr_4.txt",
+      "git_blob_sha1": "0bc4b86d15ee5fc1ad23504133a8ebef0b2646dc",
+      "size": 363
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/LeftRecursion/TernaryExpr_5.txt",
+      "git_blob_sha1": "1912cc1c2df92b723a85007312a7eb8b63a1ad0c",
+      "size": 367
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/LeftRecursion/TernaryExpr_6.txt",
+      "git_blob_sha1": "a4af8ecbd5ab5fa24c37ed340a415a1dba567cdf",
+      "size": 377
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/LeftRecursion/TernaryExpr_7.txt",
+      "git_blob_sha1": "673f87858a5d0952369a8c15ecc18ba344a342be",
+      "size": 377
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/LeftRecursion/TernaryExpr_8.txt",
+      "git_blob_sha1": "84fe9d2b84d984eb918e5cd0879f1437694dc51f",
+      "size": 390
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/LeftRecursion/TernaryExpr_9.txt",
+      "git_blob_sha1": "661bdefd90a41c631d6f5836f43ed02c9bf4b60e",
+      "size": 388
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/LeftRecursion/WhitespaceInfluence_1.txt",
+      "git_blob_sha1": "afbd927b973837bc42a273a988528ed1d241de87",
+      "size": 2105
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/LeftRecursion/WhitespaceInfluence_2.txt",
+      "git_blob_sha1": "345ae30982e25447391ce6db007ab73d6c06de24",
+      "size": 2106
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/LexerErrors/DFAToATNThatFailsBackToDFA.txt",
+      "git_blob_sha1": "ad24098e292b74fd6bf6444fe285eae7bc46358c",
+      "size": 218
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/LexerErrors/DFAToATNThatMatchesThenFailsInATN.txt",
+      "git_blob_sha1": "817f7d4cdcf7a7a192da341bbfa68ed06c376bc2",
+      "size": 233
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/LexerErrors/EnforcedGreedyNestedBraces_1.txt",
+      "git_blob_sha1": "d5edc22ed07e6158e34f24bb2cf9d0227fa4d5ba",
+      "size": 183
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/LexerErrors/EnforcedGreedyNestedBraces_2.txt",
+      "git_blob_sha1": "aa251242af2943cc5e99eb8292c4f779c92d1b35",
+      "size": 223
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/LexerErrors/ErrorInMiddle.txt",
+      "git_blob_sha1": "e70c91b1a1baae40b1ea51d306f65caea2f6a9bc",
+      "size": 170
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/LexerErrors/InvalidCharAtStart.txt",
+      "git_blob_sha1": "b8291b8191f0542674e07211d0272cbdc6b423f8",
+      "size": 168
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/LexerErrors/InvalidCharAtStartAfterDFACache.txt",
+      "git_blob_sha1": "ae21517319bf9047c575e7a2afa4934a1cbc30c8",
+      "size": 185
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/LexerErrors/InvalidCharInToken.txt",
+      "git_blob_sha1": "3e0b509f0730380afcbc33af3acc8ba666008d8a",
+      "size": 170
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/LexerErrors/InvalidCharInTokenAfterDFACache.txt",
+      "git_blob_sha1": "9d014e8d9db3f53a8af7330942c1b8498d4d461f",
+      "size": 187
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/LexerErrors/LexerExecDFA.txt",
+      "git_blob_sha1": "16aa4fdbd270d5e04757b3a8778c5e4fc6f73f35",
+      "size": 427
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/LexerErrors/StringsEmbeddedInActions_1.txt",
+      "git_blob_sha1": "1c2b65214b50eace27757b2f6023e1d84fbd9a73",
+      "size": 221
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/LexerErrors/StringsEmbeddedInActions_2.txt",
+      "git_blob_sha1": "2ce40474724b867442cee961d3e7b122d0660b59",
+      "size": 263
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/LexerExec/ActionPlacement.txt",
+      "git_blob_sha1": "8ec87f8f5af51e629710d58ff14e79b77bbb8c45",
+      "size": 384
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/LexerExec/CharSet.txt",
+      "git_blob_sha1": "d4ba73ee7ce885a34c1d50af4d5ee8932b4fd814",
+      "size": 213
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/LexerExec/CharSetInSet.txt",
+      "git_blob_sha1": "84c2bd9fa1fc9c1af826fb706e85ec05a7a99fd2",
+      "size": 210
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/LexerExec/CharSetNot.txt",
+      "git_blob_sha1": "a68132b4c7b252da7c7263e7b34bd8ecbf3ac229",
+      "size": 191
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/LexerExec/CharSetPlus.txt",
+      "git_blob_sha1": "24f4585a674ad65384dd0c8d84a357c7ba6786d6",
+      "size": 214
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/LexerExec/CharSetRange.txt",
+      "git_blob_sha1": "b65a50ce605433445aca2e89ff155c3af4ab8e55",
+      "size": 331
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/LexerExec/CharSetWithEscapedChar.txt",
+      "git_blob_sha1": "3ed621601fa4276dee8f5f285f69067667b480e3",
+      "size": 234
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/LexerExec/CharSetWithMissingEscapeChar.txt",
+      "git_blob_sha1": "48ef9bc3f7036de2ea4f380ac69ffbc7bc0a625e",
+      "size": 177
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/LexerExec/CharSetWithQuote1.txt",
+      "git_blob_sha1": "82e1f42a6a425b9fd4a188e1dae91bfcc89e05d5",
+      "size": 175
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/LexerExec/CharSetWithQuote2.txt",
+      "git_blob_sha1": "9af4d641d22c39d303ce3fd945ca2b26b584a7fa",
+      "size": 180
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/LexerExec/EOFByItself.txt",
+      "git_blob_sha1": "08232bd435d6fdc7f3d998469d86d1382a2e76cb",
+      "size": 137
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/LexerExec/EOFSuffixInFirstRule_1.txt",
+      "git_blob_sha1": "8ad081813edc26d3648f2a5bb19491e1861989ba",
+      "size": 128
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/LexerExec/EOFSuffixInFirstRule_2.txt",
+      "git_blob_sha1": "cc9383f7e533269c2ee6f2a8279918e46cee90bc",
+      "size": 142
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/LexerExec/EscapeTargetStringLiteral.txt",
+      "git_blob_sha1": "33e7de1c43a5d96f454edcc22fef8357facd908d",
+      "size": 307
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/LexerExec/EscapedCharacters.txt",
+      "git_blob_sha1": "5f62cc8edea5580f42a28f4a087906ee6385501d",
+      "size": 164
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/LexerExec/GreedyClosure.txt",
+      "git_blob_sha1": "960b66ca626a5c57400583125c05288842ce2577",
+      "size": 184
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/LexerExec/GreedyConfigs.txt",
+      "git_blob_sha1": "300d97bbcc4a33d98e0bc9bd5a10227d9e8f845a",
+      "size": 188
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/LexerExec/GreedyOptional.txt",
+      "git_blob_sha1": "5ece832975f89c1acb78e4a84b1e60cefe5680da",
+      "size": 184
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/LexerExec/GreedyPositiveClosure.txt",
+      "git_blob_sha1": "f031174d838d614c6c87a8058562645b23a6ec01",
+      "size": 182
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/LexerExec/HexVsID.txt",
+      "git_blob_sha1": "024bd4c0431fc995f8dcac05916ead918f1488b4",
+      "size": 639
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/LexerExec/KeywordID.txt",
+      "git_blob_sha1": "d5dba55a83f16cb3d9600ce4807299885c0f012c",
+      "size": 338
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/LexerExec/NonGreedyClosure.txt",
+      "git_blob_sha1": "11a30c874f309041a44f9aa1df87d9861451c0d5",
+      "size": 205
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/LexerExec/NonGreedyConfigs.txt",
+      "git_blob_sha1": "316c5e9c251a449cdfefc82c9ccc325fd7b5fabb",
+      "size": 234
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/LexerExec/NonGreedyOptional.txt",
+      "git_blob_sha1": "21dd16b944fe7e5e0b017d2567eddbcd09d81326",
+      "size": 205
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/LexerExec/NonGreedyPositiveClosure.txt",
+      "git_blob_sha1": "670dc33e7f5dbe1715e8751d9c599e0ee4cd50f3",
+      "size": 203
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/LexerExec/NonGreedyTermination1.txt",
+      "git_blob_sha1": "1791cdaca26eb95bb883a1e5b69bc2397c8e7a13",
+      "size": 177
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/LexerExec/NonGreedyTermination2.txt",
+      "git_blob_sha1": "23aa2ad78c552358a7613ff140f32dc9eb0e784f",
+      "size": 153
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/LexerExec/Parentheses.txt",
+      "git_blob_sha1": "be6a7f00ac933f3bdee74783001bc2d26bf05562",
+      "size": 459
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/LexerExec/PositionAdjustingLexer.txt",
+      "git_blob_sha1": "f6fa740232fae0e0c5972b6d45d1fb164e243e89",
+      "size": 846
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/LexerExec/QuoteTranslation.txt",
+      "git_blob_sha1": "7053bfe34b255568d8c7149511068160c17fb3b9",
+      "size": 151
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/LexerExec/RecursiveLexerRuleRefWithWildcardPlus_1.txt",
+      "git_blob_sha1": "e617727d6a4dc1ff4f473ca75f55fc6389a3b9f6",
+      "size": 300
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/LexerExec/RecursiveLexerRuleRefWithWildcardPlus_2.txt",
+      "git_blob_sha1": "cdcab0efd62e26f13b451bcaf8ecdd2ba28b4064",
+      "size": 400
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/LexerExec/RecursiveLexerRuleRefWithWildcardStar_1.txt",
+      "git_blob_sha1": "c3dfca374f864ccbb15021ff2b9bd5eaac1e7425",
+      "size": 300
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/LexerExec/RecursiveLexerRuleRefWithWildcardStar_2.txt",
+      "git_blob_sha1": "7e218562f59c6f129641f417193f243abdf6766e",
+      "size": 400
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/LexerExec/RefToRuleDoesNotSetTokenNorEmitAnother.txt",
+      "git_blob_sha1": "ce8e67392fb469996551d6afc36087d4b8bb64e6",
+      "size": 216
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/LexerExec/ReservedWordsEscaping.txt",
+      "git_blob_sha1": "785f1644e32225d26d63e64b6caed4f29eb71546",
+      "size": 273
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/LexerExec/ReservedWordsEscaping_NULL.txt",
+      "git_blob_sha1": "cd09169580b49184bb5b2574ee7aaeede8507d9d",
+      "size": 221
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/LexerExec/Slashes.txt",
+      "git_blob_sha1": "c11711b96cbf367002929faf60fceddc41b454c7",
+      "size": 268
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/LexerExec/StackoverflowDueToNotEscapedHyphen.txt",
+      "git_blob_sha1": "56f7e5e1a00db84ea787aeaa703646e23f1cf18c",
+      "size": 188
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/LexerExec/TokenType0xFFFF.txt",
+      "git_blob_sha1": "9018111fe78a529bef09446c95686641df5413e9",
+      "size": 150
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/LexerExec/UnicodeCharSet.txt",
+      "git_blob_sha1": "f697767d92ede518f8bba117ebb9f119eccb11a7",
+      "size": 247
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/LexerExec/ZeroLengthToken.txt",
+      "git_blob_sha1": "f83d14a4e6cc155da109f8795a8d6ad9ec92a784",
+      "size": 585
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/Listeners/Basic.txt",
+      "git_blob_sha1": "e1e8eae2216def916bd24cda5a8fa8859782f3e7",
+      "size": 350
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/Listeners/LR.txt",
+      "git_blob_sha1": "9f6467db99dc1561ee4d74570361cbbfc456a1f1",
+      "size": 408
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/Listeners/LRWithLabels.txt",
+      "git_blob_sha1": "4f6acc08e2185f8d3cbe1dbd11fb27a1a2577a9c",
+      "size": 445
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/Listeners/RuleGetters_1.txt",
+      "git_blob_sha1": "693bb5c745f5d83c3201b8f25f0c69e45d948ebc",
+      "size": 417
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/Listeners/RuleGetters_2.txt",
+      "git_blob_sha1": "88770876bf52ab7e375c683c448afd3789060877",
+      "size": 411
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/Listeners/TokenGetters_1.txt",
+      "git_blob_sha1": "98e161f2f0ee1e89bc06d6d5f1fd6eeca2bd2a65",
+      "size": 363
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/Listeners/TokenGetters_2.txt",
+      "git_blob_sha1": "5816aa3c35cf8687ccf0e5177bc42b4ae2f1a3b7",
+      "size": 375
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/ParseTrees/AltNum.txt",
+      "git_blob_sha1": "324a1bf51fc81a1bf0526540e9c36e9719f3dbab",
+      "size": 329
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/ParseTrees/ExtraToken.txt",
+      "git_blob_sha1": "172d14a692770b557227166d22bbdf27492a48ac",
+      "size": 265
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/ParseTrees/ExtraTokensAndAltLabels.txt",
+      "git_blob_sha1": "75a49d333393c1e98a6a70d2c006680d3074b6ac",
+      "size": 432
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/ParseTrees/NoViableAlt.txt",
+      "git_blob_sha1": "24932bcab4f87933ff84920130245ec02bfd6e66",
+      "size": 268
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/ParseTrees/RuleRef.txt",
+      "git_blob_sha1": "880749f7b16093623395d9a6e08f369a717c3dfc",
+      "size": 203
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/ParseTrees/Sync.txt",
+      "git_blob_sha1": "e64edff22616a77dd712df2b34b6c52e45d6d3fa",
+      "size": 283
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/ParseTrees/Token2.txt",
+      "git_blob_sha1": "53eb9fa3caa6073c0ed6b306162c3464c1c51584",
+      "size": 189
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/ParseTrees/TokenAndRuleContextString.txt",
+      "git_blob_sha1": "6f2a7068e8803a56d0b8d899cbf47a302b512820",
+      "size": 249
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/ParseTrees/TwoAltLoop.txt",
+      "git_blob_sha1": "0c71e3942094e4a798a15e2a7ca342ac50c94cbf",
+      "size": 213
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/ParseTrees/TwoAlts.txt",
+      "git_blob_sha1": "a91cf76ba27e31a9aa07d3e36568712fdb9a8468",
+      "size": 188
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/ParserErrors/ConjuringUpToken.txt",
+      "git_blob_sha1": "ec932d59b0d5ad3630da14a08a479b522c8ddf4a",
+      "size": 230
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/ParserErrors/ConjuringUpTokenFromSet.txt",
+      "git_blob_sha1": "59e92862046a7ccc64f48756146ddf59b4e9b83d",
+      "size": 243
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/ParserErrors/ContextListGetters.txt",
+      "git_blob_sha1": "1db5baad5687ecb2cc816561195cb4580bd7be1d",
+      "size": 334
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/ParserErrors/DuplicatedLeftRecursiveCall_1.txt",
+      "git_blob_sha1": "c1ec872a5b4f2089f94389d3acc969982f339396",
+      "size": 116
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/ParserErrors/DuplicatedLeftRecursiveCall_2.txt",
+      "git_blob_sha1": "a6b4a7a4f77859ce0e26fec16e082308e0ae7c7f",
+      "size": 117
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/ParserErrors/DuplicatedLeftRecursiveCall_3.txt",
+      "git_blob_sha1": "46738d3e24a2a25303d3ec9c087aa9f537de8195",
+      "size": 118
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/ParserErrors/DuplicatedLeftRecursiveCall_4.txt",
+      "git_blob_sha1": "e5b8bddc5c5b89ce87568cf09b1f68f79927b70d",
+      "size": 119
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/ParserErrors/ExtraneousInput.txt",
+      "git_blob_sha1": "3d76cf6d5ec9d0d77416ece879306660f4d1c19a",
+      "size": 256
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/ParserErrors/InvalidATNStateRemoval.txt",
+      "git_blob_sha1": "f843359231fd24b5a61186046a20e9cf320b3327",
+      "size": 513
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/ParserErrors/InvalidEmptyInput.txt",
+      "git_blob_sha1": "4a149b2d3b9a18b17ab215a1e7e4e042147cf226",
+      "size": 279
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/ParserErrors/LL1ErrorInfo.txt",
+      "git_blob_sha1": "958cabc892e978935b9523558b3177d32675f6f6",
+      "size": 380
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/ParserErrors/LL2.txt",
+      "git_blob_sha1": "a75c2c93227beb90622292fdb3ea2b8b14964b4a",
+      "size": 158
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/ParserErrors/LL3.txt",
+      "git_blob_sha1": "0d41bb0ce1af3f3f753ef4c23cbcd031aa6ceaf6",
+      "size": 169
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/ParserErrors/LLStar.txt",
+      "git_blob_sha1": "65ebf91fea5858e529f893ef5379af138e04f7ca",
+      "size": 164
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/ParserErrors/MultiTokenDeletionBeforeLoop.txt",
+      "git_blob_sha1": "18791af00b6f69c445870b95d93ee1c1700bc80b",
+      "size": 150
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/ParserErrors/MultiTokenDeletionBeforeLoop2.txt",
+      "git_blob_sha1": "85cded2dfe5e9c9d25d0461092b252d2e3b7b658",
+      "size": 171
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/ParserErrors/MultiTokenDeletionDuringLoop.txt",
+      "git_blob_sha1": "faba53c978a96da4136e9692bc0e787cf30362e4",
+      "size": 198
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/ParserErrors/MultiTokenDeletionDuringLoop2.txt",
+      "git_blob_sha1": "cf08e3c996598f0e0986f891406303956830dbc8",
+      "size": 224
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/ParserErrors/NoViableAltAvoidance.txt",
+      "git_blob_sha1": "3347ec820ca8822ee8f084c52aa813ae6b1b4569",
+      "size": 194
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/ParserErrors/SingleSetInsertion.txt",
+      "git_blob_sha1": "ce1b18a09f5b17a9120526c3d1d3290f6e4f77d8",
+      "size": 136
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/ParserErrors/SingleSetInsertionConsumption.txt",
+      "git_blob_sha1": "8c93a644e32cd74d962ee195be3b8fdf4dc2ead5",
+      "size": 285
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/ParserErrors/SingleTokenDeletion.txt",
+      "git_blob_sha1": "8ec847bf61e2cdf0adfa9c5237ad68742924cd2b",
+      "size": 136
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/ParserErrors/SingleTokenDeletionBeforeAlt.txt",
+      "git_blob_sha1": "900ac4d8b9cd40c1d992dd7ae017e4539451bad9",
+      "size": 156
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/ParserErrors/SingleTokenDeletionBeforeLoop.txt",
+      "git_blob_sha1": "5d6b7958bb87a883011f105743f5e06928c15649",
+      "size": 185
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/ParserErrors/SingleTokenDeletionBeforeLoop2.txt",
+      "git_blob_sha1": "aef82004926ce3e71f7d0ec76aacd58cee9b2a32",
+      "size": 206
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/ParserErrors/SingleTokenDeletionBeforePredict.txt",
+      "git_blob_sha1": "826697e877673544c56c8701eff28eac60e73ebe",
+      "size": 162
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/ParserErrors/SingleTokenDeletionConsumption.txt",
+      "git_blob_sha1": "c9f1b4a1db6df4bf847035e4d2b6c42c0ba8e824",
+      "size": 303
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/ParserErrors/SingleTokenDeletionDuringLoop.txt",
+      "git_blob_sha1": "c0d99d5aa29f7bd841a932c4a6fb89bfa8b78880",
+      "size": 151
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/ParserErrors/SingleTokenDeletionDuringLoop2.txt",
+      "git_blob_sha1": "aad9f7052432c7d906a522ec10933585a82147ed",
+      "size": 172
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/ParserErrors/SingleTokenDeletionExpectingSet.txt",
+      "git_blob_sha1": "6715ab68c86b43485f71192118176cd97c588e43",
+      "size": 149
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/ParserErrors/SingleTokenInsertion.txt",
+      "git_blob_sha1": "4e40faf8d3569f2acfa9185df8eb29f2060772c8",
+      "size": 123
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/ParserErrors/TokenMismatch.txt",
+      "git_blob_sha1": "24693592474c1e8466e6724bc7494d944b62ed12",
+      "size": 135
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/ParserErrors/TokenMismatch2.txt",
+      "git_blob_sha1": "7163ec7cef6a5e815f6174417db72271d3bb2bee",
+      "size": 317
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/ParserErrors/TokenMismatch3.txt",
+      "git_blob_sha1": "afe6fdfe72ba50086f1e0e6e7c6b6fd73d97ffc8",
+      "size": 431
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/ParserExec/APlus.txt",
+      "git_blob_sha1": "58941a2780c8abb149608c3775ad7e29a42e5c6c",
+      "size": 157
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/ParserExec/AStar_1.txt",
+      "git_blob_sha1": "5a398756c34419ff4db8f7cb98a82096ad590419",
+      "size": 149
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/ParserExec/AStar_2.txt",
+      "git_blob_sha1": "a6f37965684c66b3472d339e2d4394988f2d18e3",
+      "size": 157
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/ParserExec/AorAPlus.txt",
+      "git_blob_sha1": "1b5ceddc25fdb29f5d1b704c85efa2c4979e62c5",
+      "size": 162
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/ParserExec/AorAStar_1.txt",
+      "git_blob_sha1": "4f325d695fce5edcbb54dfe757915cb4d6f18fb9",
+      "size": 154
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/ParserExec/AorAStar_2.txt",
+      "git_blob_sha1": "24d74cb079267fb87d53a29281456680278b4576",
+      "size": 162
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/ParserExec/AorB.txt",
+      "git_blob_sha1": "f32b5e6ccd4c644394e89a9a1fb61b5a7ebf412f",
+      "size": 212
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/ParserExec/AorBPlus.txt",
+      "git_blob_sha1": "3837de3b49098edd74d5981cc58ef6247e6625d9",
+      "size": 188
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/ParserExec/AorBStar_1.txt",
+      "git_blob_sha1": "3fc94004c608f376f372e7c20fd08f4c50d6132c",
+      "size": 178
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/ParserExec/AorBStar_2.txt",
+      "git_blob_sha1": "4d854cb69122edf31a2a196d1671886a862b43c3",
+      "size": 188
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/ParserExec/Basic.txt",
+      "git_blob_sha1": "3683a22f4cd05193d7c980f15ee9bb744e982adb",
+      "size": 181
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/ParserExec/BuildParseTree_FALSE.txt",
+      "git_blob_sha1": "8253b1055eb3efeee615a2ee1787938d81a1b0d2",
+      "size": 233
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/ParserExec/BuildParseTree_TRUE.txt",
+      "git_blob_sha1": "45c48d6991603496be2e24f119e62e053d80cd04",
+      "size": 220
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/ParserExec/IfIfElseGreedyBinding1.txt",
+      "git_blob_sha1": "b29138d048b4243c895ed00776e59dc3933a8895",
+      "size": 305
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/ParserExec/IfIfElseGreedyBinding2.txt",
+      "git_blob_sha1": "3d5b342fbb14510e2559d56a203e4c7752e15367",
+      "size": 305
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/ParserExec/IfIfElseNonGreedyBinding1.txt",
+      "git_blob_sha1": "da1583410c7703ff683e9e293adf7d67df2efb33",
+      "size": 299
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/ParserExec/IfIfElseNonGreedyBinding2.txt",
+      "git_blob_sha1": "ca8d7826a566b9a011bbeb3cba40311205482ef1",
+      "size": 298
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/ParserExec/Keyword_1.txt",
+      "git_blob_sha1": "8495e96775382e8a0a1b459279bdf5325139ced5",
+      "size": 214
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/ParserExec/Keyword_2.txt",
+      "git_blob_sha1": "a753c96544b8c09a39004dbf92f6967bbbc93273",
+      "size": 218
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/ParserExec/Keyword_3.txt",
+      "git_blob_sha1": "22e528b7bf185bfcc1056200f8dbe90864b9ff1f",
+      "size": 216
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/ParserExec/Keyword_4.txt",
+      "git_blob_sha1": "86566f8d4ddb919ff66670a069f829b4f0198d4c",
+      "size": 228
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/ParserExec/Keyword_5.txt",
+      "git_blob_sha1": "47ac4517055363358d532427aa929d7c4356c5a2",
+      "size": 236
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/ParserExec/Keyword_6.txt",
+      "git_blob_sha1": "0ec82792ef81f3ff40166e6383089972b5b555ce",
+      "size": 214
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/ParserExec/LL1OptionalBlock_1.txt",
+      "git_blob_sha1": "e33efa3abafcb52209a9a501ac3dbb9052a089ec",
+      "size": 175
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/ParserExec/LL1OptionalBlock_2.txt",
+      "git_blob_sha1": "319abe22d4c473c451c3cdceb0fed2048e4762f6",
+      "size": 177
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/ParserExec/LabelAliasingAcrossLabeledAlternatives.txt",
+      "git_blob_sha1": "88145142c454383def600ddfd3e124ba2f4262e1",
+      "size": 416
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/ParserExec/Labels.txt",
+      "git_blob_sha1": "3b4a534a4349c803a8bcd6bcea0b060eef231ced",
+      "size": 173
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/ParserExec/ListLabelForClosureContext.txt",
+      "git_blob_sha1": "ea0fc109f4e77b55c3a3ec115c21ed1339547416",
+      "size": 665
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/ParserExec/ListLabelsOnRuleRefStartOfAlt.txt",
+      "git_blob_sha1": "a2e436daf2caa34808eb9cee5637bb6cc4b59d60",
+      "size": 475
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/ParserExec/ListLabelsOnSet.txt",
+      "git_blob_sha1": "cf4d8dbced0e3855177a8e7abb601a13c52fe1b9",
+      "size": 329
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/ParserExec/MultipleEOFHandling.txt",
+      "git_blob_sha1": "3d400f415ae7af730ee2c0bce990da61eb084620",
+      "size": 273
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/ParserExec/OpenDeviceStatement_Case1.txt",
+      "git_blob_sha1": "f7d7f92713293f5382640f5d8e4a92a0bb8b8cc6",
+      "size": 405
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/ParserExec/OpenDeviceStatement_Case2.txt",
+      "git_blob_sha1": "ee46983ec92bb2ac0da0d9eee50e2a9cf3b46db1",
+      "size": 407
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/ParserExec/OpenDeviceStatement_Case3.txt",
+      "git_blob_sha1": "bb64b1097301438c4ce438e88752f11141c245ee",
+      "size": 408
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/ParserExec/Optional_1.txt",
+      "git_blob_sha1": "15bc560a4c8373886cc9209de9186069606627ec",
+      "size": 258
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/ParserExec/Optional_2.txt",
+      "git_blob_sha1": "e12700202a95ae6ee7cdf54c0072547acbf5d7e6",
+      "size": 261
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/ParserExec/Optional_3.txt",
+      "git_blob_sha1": "f6f1a2e691b2fe2ef9123f4644324fd5db26bf18",
+      "size": 268
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/ParserExec/Optional_4.txt",
+      "git_blob_sha1": "257940d939a6d07778feabace58307e4c267723d",
+      "size": 271
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/ParserExec/OrderingPredicates.txt",
+      "git_blob_sha1": "bc238266b7175c8dd8a953e09a9b9d818eddfeb0",
+      "size": 277
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/ParserExec/ParserProperty.txt",
+      "git_blob_sha1": "6dcc3975dd77038a8d48ab21bf8b148d262d8a86",
+      "size": 376
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/ParserExec/PredicatedIfIfElse.txt",
+      "git_blob_sha1": "b131fbe9deebe44a94e7d42b5b597db7cb23e51c",
+      "size": 386
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/ParserExec/PredictionIssue334.txt",
+      "git_blob_sha1": "4ec1088bc691ed1c9a8db9c6dfeee51f14e8f981",
+      "size": 459
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/ParserExec/PredictionMode_LL.txt",
+      "git_blob_sha1": "88b81e79a6ea55b5e70527b60a1123b1316ce0ba",
+      "size": 262
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/ParserExec/PredictionMode_SLL.txt",
+      "git_blob_sha1": "d9ce8fd426037721931a539d6634428580626028",
+      "size": 279
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/ParserExec/ReferenceToATN_1.txt",
+      "git_blob_sha1": "db1855b1eebba20a0f62620ae6c66e1ea0e55f68",
+      "size": 317
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/ParserExec/ReferenceToATN_2.txt",
+      "git_blob_sha1": "9e12a9ea3c4e50d7c00c18f0ea440a111335b836",
+      "size": 327
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/ParserExec/ReservedWordsEscaping.txt",
+      "git_blob_sha1": "08c3fc16ce3755dd31d5e5278a99af6364d2676e",
+      "size": 638
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/ParserExec/TokenOffset.txt",
+      "git_blob_sha1": "e80800b59404f1731349e5aa6e1538fd537b4a3f",
+      "size": 669
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/ParserExec/Wildcard.txt",
+      "git_blob_sha1": "f84bbd8a644426c9cbdfe0a742b66737eb3ef259",
+      "size": 292
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/ParserExec/uStartingCharDoesNotCauseIllegalUnicodeEscape.txt",
+      "git_blob_sha1": "e62c617b11d4d5abe9a510778d7c8109834210b3",
+      "size": 170
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/Performance/DropLoopEntryBranchInLRRule_1.txt",
+      "git_blob_sha1": "25866b809eb1ad5f8347adf348a909dabd37a6aa",
+      "size": 879
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/Performance/DropLoopEntryBranchInLRRule_2.txt",
+      "git_blob_sha1": "473fa047624d00b2242641c7b661bc1171dd6501",
+      "size": 831
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/Performance/DropLoopEntryBranchInLRRule_3.txt",
+      "git_blob_sha1": "00812caad08923277efb80b072d952d89b591ef3",
+      "size": 1863
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/Performance/DropLoopEntryBranchInLRRule_4.txt",
+      "git_blob_sha1": "a6f4b3d966e710f64645c466eda1a5b06fb01405",
+      "size": 1336
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/Performance/DropLoopEntryBranchInLRRule_5.txt",
+      "git_blob_sha1": "e066f1dbfaba39ed79064612370375cdc1d34fb0",
+      "size": 872
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/Performance/ExpressionGrammar_1.txt",
+      "git_blob_sha1": "9c1ea39d6629b0b515b3a9f4b1e8ccff7d0d91f5",
+      "size": 2108
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/Performance/ExpressionGrammar_2.txt",
+      "git_blob_sha1": "2d2056fceb6f8308be264836c138f32bd3187479",
+      "size": 17795
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/SemPredEvalLexer/DisableRule.txt",
+      "git_blob_sha1": "52a358b371c8d75bdb31de589b217206f390c0ff",
+      "size": 404
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/SemPredEvalLexer/EnumNotID.txt",
+      "git_blob_sha1": "7be85967d118965a6e8b8d6bda527136d17a3f4f",
+      "size": 291
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/SemPredEvalLexer/IDnotEnum.txt",
+      "git_blob_sha1": "dd0e87131909b86c76bc2f03bfd5906af132d56c",
+      "size": 280
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/SemPredEvalLexer/IDvsEnum.txt",
+      "git_blob_sha1": "91a825e6ef1a13e488ffa394dd8e333b5c272396",
+      "size": 387
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/SemPredEvalLexer/Indent.txt",
+      "git_blob_sha1": "dfa5077fed695838ee2230131642aa0de7f7e128",
+      "size": 512
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/SemPredEvalLexer/LexerInputPositionSensitivePredicates.txt",
+      "git_blob_sha1": "5b68133691ac619a8b3eeaf662b1e1c23211d2c6",
+      "size": 414
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/SemPredEvalLexer/PredicatedKeywords.txt",
+      "git_blob_sha1": "9e0eba556bb7bee7216f685c7b43e1f325ee3283",
+      "size": 326
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/SemPredEvalLexer/RuleSempredFunction.txt",
+      "git_blob_sha1": "a86f9077fd54be2b87ca2f2f61d6e5536c68e2e4",
+      "size": 237
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/SemPredEvalParser/ActionHidesPreds.txt",
+      "git_blob_sha1": "d3ec0088916ffda2cec093f54591a79b5bda1c84",
+      "size": 372
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/SemPredEvalParser/ActionsHidePredsInGlobalFOLLOW.txt",
+      "git_blob_sha1": "151f3829881a98816d594e0b2053d2185170e661",
+      "size": 561
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/SemPredEvalParser/AtomWithClosureInTranslatedLRRule.txt",
+      "git_blob_sha1": "408cf8a3ca7f9c9bfbddb1f850a57d44e4e9948d",
+      "size": 305
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/SemPredEvalParser/DepedentPredsInGlobalFOLLOW.txt",
+      "git_blob_sha1": "4694a11182813e456c2b41f4616c661233458e6f",
+      "size": 529
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/SemPredEvalParser/DependentPredNotInOuterCtxShouldBeIgnored.txt",
+      "git_blob_sha1": "56a7e216b49d4c7fa5c1bfde18583ccc9d624183",
+      "size": 404
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/SemPredEvalParser/DisabledAlternative.txt",
+      "git_blob_sha1": "9325f07d9fd66b520618af2674de756654da4cff",
+      "size": 320
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/SemPredEvalParser/IndependentPredNotPassedOuterCtxToAvoidCastException.txt",
+      "git_blob_sha1": "607e990030b68af8d6209dee9515cef410503429",
+      "size": 266
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/SemPredEvalParser/NoTruePredsThrowsNoViableAlt.txt",
+      "git_blob_sha1": "0105c71521798b2d612e394e2d0ab488be558007",
+      "size": 297
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/SemPredEvalParser/Order.txt",
+      "git_blob_sha1": "fba98c8ffd158be7d3979e3e17882c2007755d69",
+      "size": 376
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/SemPredEvalParser/PredFromAltTestedInLoopBack_1.txt",
+      "git_blob_sha1": "ca2fa6b9a1900662afebbbe108e087971661ad17",
+      "size": 569
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/SemPredEvalParser/PredFromAltTestedInLoopBack_2.txt",
+      "git_blob_sha1": "ec2e6265918c36666e26cbdb1de69453bd44684c",
+      "size": 435
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/SemPredEvalParser/PredTestedEvenWhenUnAmbig_1.txt",
+      "git_blob_sha1": "72974d2b9f82ae44961570f99e5fe84c8aa20f5a",
+      "size": 339
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/SemPredEvalParser/PredTestedEvenWhenUnAmbig_2.txt",
+      "git_blob_sha1": "f6a4d5c9b965e252e707245e83123673f4cb06ba",
+      "size": 380
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/SemPredEvalParser/PredicateDependentOnArg.txt",
+      "git_blob_sha1": "168bdbf924ebbb1bb5b401cd893c04b8ede7e23e",
+      "size": 611
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/SemPredEvalParser/PredicateDependentOnArg2.txt",
+      "git_blob_sha1": "b8fa75d73525ffa2b32c9a1e5e70e2f2e61d7eb0",
+      "size": 788
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/SemPredEvalParser/PredsInGlobalFOLLOW.txt",
+      "git_blob_sha1": "bf16fe382672df3d6fe7e08c5d9136bfef55f71d",
+      "size": 454
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/SemPredEvalParser/RewindBeforePredEval.txt",
+      "git_blob_sha1": "436583f395e07d71140b9a9c6ef26351382692dd",
+      "size": 288
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/SemPredEvalParser/Simple.txt",
+      "git_blob_sha1": "4301cdeee6c2ef2c429804fec22021af1d31970b",
+      "size": 339
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/SemPredEvalParser/SimpleValidate.txt",
+      "git_blob_sha1": "99d7702984e25811402614f12f3e782f63504980",
+      "size": 284
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/SemPredEvalParser/SimpleValidate2.txt",
+      "git_blob_sha1": "46c678a0dbba511e3ff37f8b671c826762c7edc4",
+      "size": 313
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/SemPredEvalParser/ToLeft.txt",
+      "git_blob_sha1": "5d7dba78c9aad0547508246ec5f7aa01ec2af25a",
+      "size": 257
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/SemPredEvalParser/ToLeftWithVaryingPredicate.txt",
+      "git_blob_sha1": "2746c2535eb86974784b5ae16e56cb00c9e609c0",
+      "size": 695
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/SemPredEvalParser/TwoUnpredicatedAlts.txt",
+      "git_blob_sha1": "a45cd9a31934d4c06e7cf14c687726a51dcce30b",
+      "size": 612
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/SemPredEvalParser/TwoUnpredicatedAltsAndOneOrthogonalAlt.txt",
+      "git_blob_sha1": "88f0d73435073b0ce2f1e04b89034c6a9ae4d63a",
+      "size": 675
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/SemPredEvalParser/UnpredicatedPathsInAlt.txt",
+      "git_blob_sha1": "f788d880c2ee2064c3fe28f83e7acfaebb8f2255",
+      "size": 263
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/SemPredEvalParser/ValidateInDFA.txt",
+      "git_blob_sha1": "eefaa1fb90aacf0d4c088c89899b47d078014bee",
+      "size": 493
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/Sets/CharSetLiteral.txt",
+      "git_blob_sha1": "fc7febd648e7d7aa7ff86adf5bd0ddba96bae4bb",
+      "size": 157
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/Sets/ComplementSet.txt",
+      "git_blob_sha1": "5b3e10c544fab6cf0132082ce2439c724714623a",
+      "size": 188
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/Sets/LexerOptionalSet.txt",
+      "git_blob_sha1": "fb2c9f317beaebb3d65bdbe03aad6f628e785be2",
+      "size": 135
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/Sets/LexerPlusSet.txt",
+      "git_blob_sha1": "351b380c396a8d426d07c8bddcf5b9bd6bdf2d67",
+      "size": 141
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/Sets/LexerStarSet.txt",
+      "git_blob_sha1": "1eccbcb059eaeb678e9f7baed63ba273d48147a0",
+      "size": 141
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/Sets/NotChar.txt",
+      "git_blob_sha1": "fa23e88d27311b891e7b7e374922b7b2077c1c0b",
+      "size": 120
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/Sets/NotCharSet.txt",
+      "git_blob_sha1": "fc39a5b19ca931656d990a133560cb827fd50d10",
+      "size": 126
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/Sets/NotCharSetWithRuleRef3.txt",
+      "git_blob_sha1": "9963097d02d45eb6ce57de80c52f74d852998793",
+      "size": 192
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/Sets/OptionalLexerSingleElement.txt",
+      "git_blob_sha1": "c51c17277c32d46fa0c6c41077a0fb6781ab423e",
+      "size": 129
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/Sets/OptionalSet.txt",
+      "git_blob_sha1": "f13145e6affd651470e6c7649ca4f233d98d9305",
+      "size": 127
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/Sets/OptionalSingleElement.txt",
+      "git_blob_sha1": "1daa7bcaff828f79648c15544a2fa5ba1cdfed3e",
+      "size": 129
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/Sets/ParserNotSet.txt",
+      "git_blob_sha1": "194cbfb3a16a9b37430a8ac385d6530b64b8f484",
+      "size": 125
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/Sets/ParserNotToken.txt",
+      "git_blob_sha1": "55e41be4aa738458530eee3a3a5f24a4c3698c55",
+      "size": 121
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/Sets/ParserNotTokenWithLabel.txt",
+      "git_blob_sha1": "d1f72927365ab12d54e7a3dd1885666e23e7be3a",
+      "size": 119
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/Sets/ParserSet.txt",
+      "git_blob_sha1": "14d4e750307c67eaa7a6b7154e5def52acf7a72a",
+      "size": 119
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/Sets/PlusLexerSingleElement.txt",
+      "git_blob_sha1": "3227f5b5c61b833465aee2dd6ec5ad3c163be5e4",
+      "size": 135
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/Sets/PlusSet.txt",
+      "git_blob_sha1": "7a082936e87544ad4400f40c047f7450f5234e1c",
+      "size": 133
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/Sets/RuleAsSet.txt",
+      "git_blob_sha1": "fdfd6d36c16292a481d80a361bd8d6013e5912fd",
+      "size": 132
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/Sets/SeqDoesNotBecomeSet.txt",
+      "git_blob_sha1": "63dfdbc10177d9354d8d63b0b3072b1bcf1d67cd",
+      "size": 171
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/Sets/StarLexerSingleElement_1.txt",
+      "git_blob_sha1": "57a4f847aab1078e2b9132d98faa984e579009ba",
+      "size": 135
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/Sets/StarLexerSingleElement_2.txt",
+      "git_blob_sha1": "fa54688c38a3ab23c8b26ae444860e2788084245",
+      "size": 127
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/Sets/StarSet.txt",
+      "git_blob_sha1": "5656509c05904b6738f0fe8604b8fe5d7b662a17",
+      "size": 133
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/Sets/UnicodeEscapedBMPRangeSet.txt",
+      "git_blob_sha1": "f8a591be09ce790f36520b2f1a2ad4ece7799498",
+      "size": 278
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/Sets/UnicodeEscapedBMPSet.txt",
+      "git_blob_sha1": "8f057e46dcdc526f436a36cef1d4623520108420",
+      "size": 283
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/Sets/UnicodeEscapedSMPRangeSet.txt",
+      "git_blob_sha1": "ab51d94c6fd696a2f9346dae685f57a9c358e8d6",
+      "size": 288
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/Sets/UnicodeEscapedSMPRangeSetMismatch.txt",
+      "git_blob_sha1": "33e6f0a5a52b2c179d43d5220e0f350fdf9eb780",
+      "size": 370
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/Sets/UnicodeEscapedSMPSet.txt",
+      "git_blob_sha1": "a00b690c0b3486f3cc2714d4067f8ee313496ced",
+      "size": 327
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/Sets/UnicodeNegatedBMPSetIncludesSMPCodePoints.txt",
+      "git_blob_sha1": "5b1f8ba9196ed90d0eeebc7a933428187b7b1043",
+      "size": 179
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/Sets/UnicodeNegatedSMPSetIncludesBMPCodePoints.txt",
+      "git_blob_sha1": "fc8990a04fe0bc0fe5b9d755fec45a5a1411aaac",
+      "size": 172
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/Sets/UnicodeUnescapedBMPRangeSet.txt",
+      "git_blob_sha1": "e8745b35c88baf4e017f0dc6832befe2af38703b",
+      "size": 283
+    },
+    {
+      "path": "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/Sets/UnicodeUnescapedBMPSet.txt",
+      "git_blob_sha1": "4d919419f2e7bc910cfb027031dc4071ea6470d2",
+      "size": 285
+    }
+  ]
+}

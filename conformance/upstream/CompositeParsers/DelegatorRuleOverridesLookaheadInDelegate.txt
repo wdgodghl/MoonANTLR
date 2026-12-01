@@ -26,3 +26,4 @@ float x = 3;
 [output]
 """JavaDecl: floatx=3;
 """
+

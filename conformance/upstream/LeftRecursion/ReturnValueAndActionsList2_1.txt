@@ -30,3 +30,4 @@ a*b
 [output]
 """(s (expr (expr a) * (expr b)) <EOF>)
 """
+

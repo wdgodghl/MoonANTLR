@@ -22,3 +22,4 @@ a=b=c
 [output]
 """(s (e (e a) = (e (e b) = (e c))) <EOF>)
 """
+

@@ -25,3 +25,4 @@ s0-'e'->:s1=>2
 
 [flags]
 showDFA
+

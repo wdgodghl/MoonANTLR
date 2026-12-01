@@ -1,12 +1,11 @@
 # ANTLR 4.13.2 upstream functional corpus
 
-`upstream/` preserves the 350 static functional runtime descriptors in all 13
+`upstream/` preserves all 357 static runtime descriptors in 14
 functional descriptor categories from
 [ANTLR 4.13.2](https://github.com/antlr/antlr4/tree/4.13.2/runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors).
 `Java.test.stg` is the matching upstream Java target template from
 `runtime-testsuite/resources/org/antlr/v4/test/runtime/templates/Java.test.stg`.
-The BSD-3-Clause license is retained in `upstream/LICENSE`. Performance
-benchmarks and runtime-internal unit tests are outside this descriptor corpus.
+The BSD-3-Clause license is retained in `upstream/LICENSE`. The Performance category is included as seven semantic regressions; no hardware timing equivalence is claimed. Runtime-internal Java unit tests are outside this descriptor corpus.
 
 | Category | Cases |
 | --- | ---: |
@@ -23,6 +22,7 @@ benchmarks and runtime-internal unit tests are outside this descriptor corpus.
 | SemPredEvalLexer | 8 |
 | SemPredEvalParser | 26 |
 | Sets | 31 |
+| Performance | 7 |
 
 Reproduce with JDK 17, Python 3.10+ and the checksum-verified official JAR:
 
@@ -47,7 +47,7 @@ Assertions compare all Token metadata, full error-node trees, diagnostic
 positions, error Token intervals, the remaining Token, action order/offsets,
 every declared attribute in every rule frame and observable Parser member
 state. Generated Visitor/Listener behavior also has dedicated API tests.
-All 350 cases compare original stdout, including Token formatting, rule text,
+All 357 cases compare original stdout, including Token formatting, rule text,
 tree formatting, listener getters, predicate observations and Parser/Lexer DFA
 serialization. Reference stdout/stderr must also match the pinned descriptors.
 Original `predictionMode=SLL`, `predictionMode=LL` and
@@ -66,3 +66,5 @@ Generation errors are collected and cause a nonzero exit; cases are not silently
 skipped. The CI reference job regenerates and rejects changes to committed
 artifacts. The runtime matrix compiles and runs these tests on wasm, wasm-gc,
 JavaScript and native. Development-only `--reuse` is never used by CI.
+
+`upstream-inventory.json` pins the complete official tree and all 357 original Git blob IDs. Originals are retained byte-for-byte; descriptor reader whitespace handling is the upstream algorithm. No descriptor is excluded, including Performance entries with skip declarations for other target languages. The original 350 test names remain unchanged. `tools/acceptance.py inventory` fails on missing or modified originals, missing migrations or unknown differences.

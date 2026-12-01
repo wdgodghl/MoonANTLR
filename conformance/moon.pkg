@@ -352,4 +352,11 @@ import {
   "wdgodghl/moonantlr/generated/upstream/sets_unicodenegatedsmpsetincludesbmpcodepoints" @u347,
   "wdgodghl/moonantlr/generated/upstream/sets_unicodeunescapedbmprangeset" @u348,
   "wdgodghl/moonantlr/generated/upstream/sets_unicodeunescapedbmpset" @u349,
+  "wdgodghl/moonantlr/generated/upstream/performance_droploopentrybranchinlrrule_1" @u350,
+  "wdgodghl/moonantlr/generated/upstream/performance_droploopentrybranchinlrrule_2" @u351,
+  "wdgodghl/moonantlr/generated/upstream/performance_droploopentrybranchinlrrule_3" @u352,
+  "wdgodghl/moonantlr/generated/upstream/performance_droploopentrybranchinlrrule_4" @u353,
+  "wdgodghl/moonantlr/generated/upstream/performance_droploopentrybranchinlrrule_5" @u354,
+  "wdgodghl/moonantlr/generated/upstream/performance_expressiongrammar_1" @u355,
+  "wdgodghl/moonantlr/generated/upstream/performance_expressiongrammar_2" @u356,
 } for "test"

@@ -19,3 +19,4 @@ start
 [errors]
 """line 1:0 mismatched input '<EOF>' expecting ID
 """
+

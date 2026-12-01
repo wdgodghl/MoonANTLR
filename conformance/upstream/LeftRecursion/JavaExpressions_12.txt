@@ -69,3 +69,4 @@ new T[((n-1) * x) + 1]
 [output]
 """(s (e new (typespec T) [ (e (e ( (e (e ( (e (e n) - (e 1)) )) * (e x)) )) + (e 1)) ]) <EOF>)
 """
+

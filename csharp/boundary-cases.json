@@ -1,0 +1,354 @@
+{
+  "antlr": "4.13.2",
+  "grammar_commit": "7bb150f62f54e587f18e323b71fa0309bdec5056",
+  "cases": [
+    {
+      "id": "unclosed-strings-01",
+      "group": "unclosed-strings",
+      "rule": "tokens",
+      "source": "$\"unterminated"
+    },
+    {
+      "id": "unclosed-strings-02",
+      "group": "unclosed-strings",
+      "rule": "tokens",
+      "source": "$@\"unterminated\nnext line"
+    },
+    {
+      "id": "unclosed-strings-03",
+      "group": "unclosed-strings",
+      "rule": "tokens",
+      "source": "$\"value={1"
+    },
+    {
+      "id": "unclosed-strings-04",
+      "group": "unclosed-strings",
+      "rule": "tokens",
+      "source": "$@\"value={1\nnext"
+    },
+    {
+      "id": "unclosed-strings-05",
+      "group": "unclosed-strings",
+      "rule": "tokens",
+      "source": "$\"value={1}\""
+    },
+    {
+      "id": "brace-balance-01",
+      "group": "brace-balance",
+      "rule": "tokens",
+      "source": "$\"{}\""
+    },
+    {
+      "id": "brace-balance-02",
+      "group": "brace-balance",
+      "rule": "tokens",
+      "source": "$\"{1}}\""
+    },
+    {
+      "id": "brace-balance-03",
+      "group": "brace-balance",
+      "rule": "tokens",
+      "source": "$\"{new object {}}\""
+    },
+    {
+      "id": "brace-balance-04",
+      "group": "brace-balance",
+      "rule": "tokens",
+      "source": "$\"{new object { }\""
+    },
+    {
+      "id": "brace-balance-05",
+      "group": "brace-balance",
+      "rule": "tokens",
+      "source": "$\"{1:00}}\""
+    },
+    {
+      "id": "brace-balance-06",
+      "group": "brace-balance",
+      "rule": "tokens",
+      "source": "$\"{1:00}}}\""
+    },
+    {
+      "id": "nested-format-01",
+      "group": "nested-format",
+      "rule": "tokens",
+      "source": "$\"outer={ $\"inner={1}\" }\""
+    },
+    {
+      "id": "nested-format-02",
+      "group": "nested-format",
+      "rule": "tokens",
+      "source": "$@\"outer={ $\"inner={1}\" }\nend\""
+    },
+    {
+      "id": "nested-format-03",
+      "group": "nested-format",
+      "rule": "tokens",
+      "source": "$\"outer={ $@\"inner={ $\"deep={2}\" }\" }\""
+    },
+    {
+      "id": "nested-format-04",
+      "group": "nested-format",
+      "rule": "tokens",
+      "source": "$\"{1:00\""
+    },
+    {
+      "id": "nested-format-05",
+      "group": "nested-format",
+      "rule": "tokens",
+      "source": "$\"{1:abc"
+    },
+    {
+      "id": "nested-format-06",
+      "group": "nested-format",
+      "rule": "tokens",
+      "source": "$\"{1:(}\""
+    },
+    {
+      "id": "nested-format-07",
+      "group": "nested-format",
+      "rule": "tokens",
+      "source": "$\"{1:foo:bar}\""
+    },
+    {
+      "id": "nested-format-08",
+      "group": "nested-format",
+      "rule": "tokens",
+      "source": "$\"{1:foo)bar}\""
+    },
+    {
+      "id": "multiline-diagnostics-01",
+      "group": "multiline-diagnostics",
+      "rule": "tokens",
+      "source": "\n\n$\"a{1:00}}\""
+    },
+    {
+      "id": "multiline-diagnostics-02",
+      "group": "multiline-diagnostics",
+      "rule": "tokens",
+      "source": "\n$@\"a\nb{1:00}}\""
+    },
+    {
+      "id": "multiline-diagnostics-03",
+      "group": "multiline-diagnostics",
+      "rule": "tokens",
+      "source": "\n$\"a\n\\q{1}\""
+    },
+    {
+      "id": "multiline-diagnostics-04",
+      "group": "multiline-diagnostics",
+      "rule": "tokens",
+      "source": "\nclass C { 💥 int x;\n 💥 }"
+    },
+    {
+      "id": "multiline-diagnostics-05",
+      "group": "multiline-diagnostics",
+      "rule": "directives",
+      "source": "\n\n$\"{1:unterminated"
+    },
+    {
+      "id": "invalid-directive-nesting-01",
+      "group": "invalid-directive-nesting",
+      "rule": "directives",
+      "source": "#endif\n"
+    },
+    {
+      "id": "invalid-directive-nesting-02",
+      "group": "invalid-directive-nesting",
+      "rule": "directives",
+      "source": "#else\n"
+    },
+    {
+      "id": "invalid-directive-nesting-03",
+      "group": "invalid-directive-nesting",
+      "rule": "directives",
+      "source": "#elif true\n"
+    },
+    {
+      "id": "invalid-directive-nesting-04",
+      "group": "invalid-directive-nesting",
+      "rule": "directives",
+      "source": "#endif\n#else\n"
+    },
+    {
+      "id": "invalid-directive-nesting-05",
+      "group": "invalid-directive-nesting",
+      "rule": "directives",
+      "source": "#endif\n#elif true\n"
+    },
+    {
+      "id": "invalid-directive-nesting-06",
+      "group": "invalid-directive-nesting",
+      "rule": "directives",
+      "source": "#endif\n#endif\n"
+    },
+    {
+      "id": "invalid-directive-nesting-07",
+      "group": "invalid-directive-nesting",
+      "rule": "directives",
+      "source": "#if false\n#else\n#else\n#endif\n"
+    },
+    {
+      "id": "invalid-directive-nesting-08",
+      "group": "invalid-directive-nesting",
+      "rule": "directives",
+      "source": "#if true\n"
+    },
+    {
+      "id": "invalid-directive-nesting-09",
+      "group": "invalid-directive-nesting",
+      "rule": "directives",
+      "source": "#if false\n#if true\n#endif\n"
+    },
+    {
+      "id": "invalid-directive-nesting-10",
+      "group": "invalid-directive-nesting",
+      "rule": "directives",
+      "source": "#if true\n#endif\n#endif\n"
+    },
+    {
+      "id": "incomplete-expressions-01",
+      "group": "incomplete-expressions",
+      "rule": "directives",
+      "source": "#if \n#endif\n"
+    },
+    {
+      "id": "incomplete-expressions-02",
+      "group": "incomplete-expressions",
+      "rule": "directives",
+      "source": "#if !\n#endif\n"
+    },
+    {
+      "id": "incomplete-expressions-03",
+      "group": "incomplete-expressions",
+      "rule": "directives",
+      "source": "#if (\n#endif\n"
+    },
+    {
+      "id": "incomplete-expressions-04",
+      "group": "incomplete-expressions",
+      "rule": "directives",
+      "source": "#if true &&\n#endif\n"
+    },
+    {
+      "id": "incomplete-expressions-05",
+      "group": "incomplete-expressions",
+      "rule": "directives",
+      "source": "#if false &&\n#endif\n"
+    },
+    {
+      "id": "incomplete-expressions-06",
+      "group": "incomplete-expressions",
+      "rule": "directives",
+      "source": "#if true ||\n#endif\n"
+    },
+    {
+      "id": "incomplete-expressions-07",
+      "group": "incomplete-expressions",
+      "rule": "directives",
+      "source": "#if false ||\n#endif\n"
+    },
+    {
+      "id": "incomplete-expressions-08",
+      "group": "incomplete-expressions",
+      "rule": "directives",
+      "source": "#if true ==\n#endif\n"
+    },
+    {
+      "id": "incomplete-expressions-09",
+      "group": "incomplete-expressions",
+      "rule": "directives",
+      "source": "#if true !=\n#endif\n"
+    },
+    {
+      "id": "incomplete-expressions-10",
+      "group": "incomplete-expressions",
+      "rule": "directives",
+      "source": "#if (true\n#endif\n"
+    },
+    {
+      "id": "incomplete-expressions-11",
+      "group": "incomplete-expressions",
+      "rule": "directives",
+      "source": "#define\n#if DEBUG\n#endif\n"
+    },
+    {
+      "id": "incomplete-expressions-12",
+      "group": "incomplete-expressions",
+      "rule": "directives",
+      "source": "#undef\n#if DEBUG\n#endif\n"
+    },
+    {
+      "id": "incomplete-expressions-13",
+      "group": "incomplete-expressions",
+      "rule": "directives",
+      "source": "#if false\n#elif \n#endif\n"
+    },
+    {
+      "id": "recovered-actions-01",
+      "group": "recovered-actions",
+      "rule": "directives",
+      "source": "#if (DEBUG && true)\n#else\n#endif\n"
+    },
+    {
+      "id": "recovered-actions-02",
+      "group": "recovered-actions",
+      "rule": "directives",
+      "source": "#if (DEBUG && )\n#else\n#endif\n"
+    },
+    {
+      "id": "recovered-actions-03",
+      "group": "recovered-actions",
+      "rule": "directives",
+      "source": "#if true true\n#else\n#endif\n"
+    },
+    {
+      "id": "recovered-actions-04",
+      "group": "recovered-actions",
+      "rule": "directives",
+      "source": "#define X extra\n#if X\n#endif\n"
+    },
+    {
+      "id": "syntax-recovery-01",
+      "group": "syntax-recovery",
+      "rule": "expression",
+      "source": "$\"{ }\""
+    },
+    {
+      "id": "syntax-recovery-02",
+      "group": "syntax-recovery",
+      "rule": "expression",
+      "source": "$\"{1+}\""
+    },
+    {
+      "id": "syntax-recovery-03",
+      "group": "syntax-recovery",
+      "rule": "compilation_unit",
+      "source": "class C { void F(){ int x=; int y=2; } }"
+    },
+    {
+      "id": "syntax-recovery-04",
+      "group": "syntax-recovery",
+      "rule": "compilation_unit",
+      "source": "\nclass C {\n💥 int x; int y; }"
+    },
+    {
+      "id": "nested-format-09",
+      "group": "nested-format",
+      "rule": "tokens",
+      "source": "$\"{1:𐁽\""
+    },
+    {
+      "id": "isolation-01",
+      "group": "isolation",
+      "rule": "directives",
+      "source": "#if X\n#else\n#endif\n"
+    },
+    {
+      "id": "isolation-02",
+      "group": "isolation",
+      "rule": "tokens",
+      "source": "$\"fresh={1}\""
+    }
+  ]
+}

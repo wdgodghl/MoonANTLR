@@ -80,7 +80,7 @@ pub fn RuleFrame::int_value(
   name : String,
 ) -> Int32? raise RuntimeError {
   match self.values.get(name) {
-    None => None
+    None | Some(Null) => None
     Some(Number(value, ..)) =>
       if value >= -2147483648.0 &&
         value <= 2147483647.0 &&
@@ -99,7 +99,7 @@ pub fn RuleFrame::bool_value(
   name : String,
 ) -> Bool? raise RuntimeError {
   match self.values.get(name) {
-    None => None
+    None | Some(Null) => None
     Some(True) => Some(true)
     Some(False) => Some(false)
     _ => raise InvalidArgument("boolean attribute expected: " + name)
@@ -112,7 +112,7 @@ pub fn RuleFrame::string_value(
   name : String,
 ) -> String? raise RuntimeError {
   match self.values.get(name) {
-    None => None
+    None | Some(Null) => None
     Some(String(value)) => Some(value)
     _ => raise InvalidArgument("string attribute expected: " + name)
   }
@@ -124,7 +124,7 @@ pub fn RuleFrame::double_value(
   name : String,
 ) -> Double? raise RuntimeError {
   match self.values.get(name) {
-    None => None
+    None | Some(Null) => None
     Some(Number(value, ..)) => Some(value)
     _ => raise InvalidArgument("numeric attribute expected: " + name)
   }

@@ -9,6 +9,8 @@ import {
 // Values
 pub fn directives(String) -> Array[Bool] raise @moonantlr.RuntimeError
 
+pub fn observe_boundary(String, rule? : String) -> @json.Json
+
 pub fn parse(String, rule? : String, work_limit? : Int32) -> @moonantlr.ParseResult raise @moonantlr.RuntimeError
 
 pub fn parse_recovering(String, rule? : String, work_limit? : Int32) -> @moonantlr.DefaultParseResult raise @moonantlr.RuntimeError

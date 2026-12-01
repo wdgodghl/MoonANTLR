@@ -61,3 +61,4 @@ prog
 
 [input]
 Test(1, 3)
+

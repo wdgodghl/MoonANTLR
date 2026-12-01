@@ -13,3 +13,4 @@ start
 
 [input]
 xx
+

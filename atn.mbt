@@ -73,6 +73,7 @@ pub fn deserialize(data : Array[Int32]) -> Atn raise RuntimeError {
   }
   let states : Array[State] = []
   let links : Array[(Int32, Int32)] = []
+  let block_ends : Map[Int32, Int32] = Map([])
   let nstates = rd.count()
   for _ in 0..<nstates {
     let state_kind = rd.read()
@@ -81,7 +82,11 @@ pub fn deserialize(data : Array[Int32]) -> Atn raise RuntimeError {
     }
     let rule = if state_kind == 0 { -1 } else { rd.read() }
     if state_kind == 12 || state_kind == 3 || state_kind == 4 || state_kind == 5 {
-      links.push((state_kind, rd.read()))
+      let target = rd.read()
+      links.push((state_kind, target))
+      if state_kind != 12 {
+        block_ends[states.length()] = target
+      }
     }
     states.push({
       kind: state_kind,
@@ -107,6 +112,7 @@ pub fn deserialize(data : Array[Int32]) -> Atn raise RuntimeError {
     adaptive_decisions: [],
     adaptive_metadata: false,
     adaptive_sites: Map([]),
+    block_ends,
   }
   let nnon_greedy = rd.count()
   for (source_kind, target) in links {

@@ -19,8 +19,8 @@ Public entry points are `tokenize(source)`, `directives(source)`,
 Preprocessing filters inactive tokens and keeps original positions. State is
 fresh for each source. The original default DEBUG symbol is preserved.
 
-Run `moon run examples/csharp` for a complete example. Regenerate the 37
-Java input cases and 17 recovery comparisons with
+Run `moon run examples/csharp` for a complete example. Regenerate the 39
+Java input cases and 19 recovery comparisons with
 `python tools/csharp_oracle.py --jar /path/to/antlr-4.13.2-complete.jar`.
 They compare Token types, text, positions and channels, directive return values
 and parser trees. Invalid predicate examples compare rejection.
@@ -30,9 +30,22 @@ license text in LICENSE. They derive from the grammar and Java helpers credited
 to Christian Wulf, Ivan Kochurkin and Positive Technologies in the original
 grammar headers. Core MoonANTLR code remains under BSD-3-Clause.
 
-This is a tested migration of the fixed upstream grammar, with bounded execution.
-It does not establish compatibility for every C# program or for all ANTLR
-grammars. The runtime's full upstream prediction and recovery corpus
-remains separate conformance work. Malformed preprocessor nesting and
-malformed interpolation state may fail with RuntimeError rather than producing
-the same diagnostic as the Java host.
+The fixed Java grammar/helper sources are verified by original Git blob hashes in
+`source-inventory.json`. An additional 58 malformed/boundary comparisons preserve
+partial tokens, original token indices, failed/successful action state, modes,
+condition stacks, nullable attributes, full trees, diagnostic positions and
+termination types. `observe_boundary(source, rule="directives")` preserves the
+nullable Java Boolean result and recovered state. Existing `directives` and
+`preprocess` remain strict non-null Boolean convenience APIs; a Java null result
+cannot be represented by their return type and raises a typed error.
+
+The original Java `OnColon` scans past EOF until integer overflow produces
+ArrayIndexOutOfBoundsException. MoonBit detects the inevitable read-only failure
+at EOF, preserving the same observable state and exception category. No stream
+guard, modified grammar or fabricated reference result is used. Other host
+stack/null failures likewise terminate instead of aborting the whole process.
+
+This is a bounded, tested migration of the fixed grammar. It does not prove
+compatibility for every C# program or arbitrary host code. Resource budgets,
+manual host-language migration, and diagnostic wording differences remain
+explicit limitations; see `docs/CSHARP_MIGRATION.md` and the final receipts.

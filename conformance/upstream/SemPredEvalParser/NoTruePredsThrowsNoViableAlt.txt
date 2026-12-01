@@ -20,3 +20,4 @@ y 3 x 4
 [errors]
 """line 1:0 no viable alternative at input 'y'
 """
+

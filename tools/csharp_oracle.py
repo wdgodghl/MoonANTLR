@@ -130,6 +130,8 @@ def main():
         "lexer_action_helpers": 8, "preprocessor_action_helpers": 22,
     }, indent=2) + "\n", encoding="utf-8", newline="\n")
     print("CSharp Java cases:", len(rows))
+    from csharp_boundary import regenerate
+    regenerate(jar, args.java, args.javac)
 
 
 if __name__ == "__main__":

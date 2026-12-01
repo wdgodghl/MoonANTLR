@@ -16,3 +16,4 @@ stat
 
 [input]
 if if x else x
+

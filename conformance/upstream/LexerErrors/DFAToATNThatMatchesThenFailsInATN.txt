@@ -18,3 +18,4 @@ ababcx
 [errors]
 """line 1:5 token recognition error at: 'x'
 """
+

@@ -451,6 +451,18 @@ pub fn LexerCursor::diagnostics(self : LexerCursor) -> Array[RuntimeError] {
 }
 
 ///|
+/// Current consumed Unicode-scalar position, including after an action failure.
+pub fn LexerCursor::position(self : LexerCursor) -> (Int32, Int32, Int32) {
+  (self.pos, self.line, self.column)
+}
+
+///|
+/// Copy the current mode stack for diagnostics without exposing mutable state.
+pub fn LexerCursor::mode_state(self : LexerCursor) -> (Int32, Array[Int32]) {
+  (self.mode, self.modes.copy())
+}
+
+///|
 /// Repeated EOF requests return the same Token without executing actions again.
 pub fn LexerCursor::next_token(self : LexerCursor) -> Token raise RuntimeError {
   if self.eof is Some(token) {
@@ -574,7 +586,12 @@ fn LexerCursor::advance(self : LexerCursor) -> Token raise RuntimeError {
               mode: self.mode,
               mode_stack: self.modes.copy(),
             }
-            execute(event, self.source)
+            let failure = try {
+              execute(event, self.source)
+              None
+            } catch {
+              error => Some(error)
+            }
             emission = event.emission
             self.channel = event.channel
             self.text = event.text
@@ -589,6 +606,21 @@ fn LexerCursor::advance(self : LexerCursor) -> Token raise RuntimeError {
             self.modes.clear()
             for value in event.mode_stack {
               self.modes.push(value)
+            }
+            if failure is Some(error) {
+              // Java LexerActionExecutor restores the consumed input index in
+              // its finally block even when a host action throws. Keep both
+              // committed host mutations and the accurate end position.
+              for i in self.pos..<accepted.pos {
+                if self.chars[i] == '\n' {
+                  self.line += 1
+                  self.column = 0
+                } else {
+                  self.column += 1
+                }
+              }
+              self.pos = accepted.pos
+              raise error
             }
           }
         2 => self.mode = argument

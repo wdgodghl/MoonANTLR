@@ -31,3 +31,4 @@ line 1:14 reportContextSensitivity d=2 (e), input='34abc'
 
 [flags]
 showDiagnosticErrors
+

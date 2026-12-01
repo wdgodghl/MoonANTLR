@@ -26,3 +26,4 @@ a
 [output]
 """(s (e a) <EOF>)
 """
+

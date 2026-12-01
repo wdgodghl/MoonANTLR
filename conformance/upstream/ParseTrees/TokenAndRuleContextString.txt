@@ -26,3 +26,4 @@ x
 [output]
 [a, s]
 (a x)
+

@@ -29,3 +29,4 @@ line 1:19 reportContextSensitivity d=1 (stat), input='else'
 
 [flags]
 showDiagnosticErrors
+

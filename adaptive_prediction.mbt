@@ -254,6 +254,54 @@ fn Predictor::adaptive_test(
 }
 
 ///|
+// ParserATNSimulator.canDropLoopEntryEdgeInLeftRecursiveRule (ANTLR 4.13.2).
+// Each interned context here represents one concrete stack path; the union of
+// eligible paths can omit the same redundant recursive loop-entry branch.
+fn Predictor::adaptive_drop_loop_entry(
+  self : Predictor,
+  cfg : AdaptiveConfig,
+) -> Bool {
+  if cfg.context == 0 || !self.atn.is_precedence_decision(cfg.state) {
+    return false
+  }
+  let state = self.atn.states[cfg.state]
+  let members = self.context_members(cfg.context)
+  if members.contains(0) {
+    return false
+  }
+  let block_end = match self.atn.block_ends.get(state.edges[0].target) {
+    Some(value) => value
+    None => return false
+  }
+  for return_id in members {
+    let returned = self.atn.states[self.returns[return_id].state]
+    if returned.rule != state.rule || returned.edges.length() != 1 {
+      return false
+    }
+    let edge = returned.edges[0]
+    if ![1, 3, 4, 6, 10].contains(edge.kind) {
+      return false
+    }
+    let target = if edge.kind == 3 { edge.a } else { edge.target }
+    if (returned.kind == 8 && target == cfg.state) ||
+      self.returns[return_id].state == block_end ||
+      target == block_end {
+      continue
+    }
+    let follow = self.atn.states[target]
+    if follow.kind == 8 && follow.edges.length() == 1 {
+      let next = follow.edges[0]
+      if [1, 3, 4, 6, 10].contains(next.kind) &&
+        (if next.kind == 3 { next.a } else { next.target }) == cfg.state {
+        continue
+      }
+    }
+    return false
+  }
+  true
+}
+
+///|
 fn Predictor::adaptive_closure(
   self : Predictor,
   seeds : Array[AdaptiveConfig],
@@ -261,40 +309,52 @@ fn Predictor::adaptive_closure(
   precedence : Int32,
   eof : Bool,
 ) -> Array[AdaptiveConfig] raise RuntimeError {
-  let work = seeds.copy()
+  let work : Array[AdaptiveConfig] = []
   let seen : Map[String, Bool] = Map([])
+  // Deduplicate before enqueuing, like Java's closureBusy set. Charging and
+  // visiting repeated pending configurations made complex prefix expressions
+  // exhaust the normal budget despite having a bounded unique closure.
+  let schedule = (cfg : AdaptiveConfig) => {
+    let key = cfg.key()
+    if !seen.contains(key) {
+      seen[key] = true
+      work.push(cfg)
+    }
+  }
+  for cfg in seeds {
+    schedule(cfg)
+  }
   let result : Array[AdaptiveConfig] = []
   while work.pop() is Some(cfg) {
     self.budget.tick()
-    if seen.contains(cfg.key()) {
-      continue
-    }
-    seen[cfg.key()] = true
     let state = self.atn.states[cfg.state]
     if state.kind == 7 {
-      if cfg.context != 0 {
-        let ret = self.returns[cfg.context]
-        work.push({
-          ..cfg,
-          state: ret.state,
-          context: ret.parent,
-          depth: (cfg.depth - 1).max(-1),
-        })
-      } else if full || self.follows[state.rule].is_empty() {
-        result.push(cfg)
-      } else {
-        for follow in self.follows[state.rule] {
-          work.push({
+      for context in self.context_members(cfg.context) {
+        if context != 0 {
+          let ret = self.returns[context]
+          schedule({
             ..cfg,
-            state: follow,
-            outside: true,
-            depth: -1,
-            filter_suppressed: cfg.filter_suppressed ||
-            (
-              state.rule == self.adaptive_rule &&
-              self.precedence_returns.contains((state.rule, follow))
-            ),
+            state: ret.state,
+            context: ret.parent,
+            depth: (cfg.depth - 1).max(-1),
           })
+        } else if full || self.follows[state.rule].is_empty() {
+          result.push({ ..cfg, context: 0, })
+        } else {
+          for follow in self.follows[state.rule] {
+            schedule({
+              ..cfg,
+              state: follow,
+              context: 0,
+              outside: true,
+              depth: -1,
+              filter_suppressed: cfg.filter_suppressed ||
+              (
+                state.rule == self.adaptive_rule &&
+                self.precedence_returns.contains((state.rule, follow))
+              ),
+            })
+          }
         }
       }
       continue
@@ -309,12 +369,15 @@ fn Predictor::adaptive_closure(
       }) {
       result.push(cfg)
     }
-    for edge in state.edges {
+    for index, edge in state.edges {
+      if index == 0 && self.adaptive_drop_loop_entry(cfg) {
+        continue
+      }
       match edge.kind {
-        1 => work.push({ ..cfg, state: edge.target, })
-        6 => work.push({ ..cfg, state: edge.target, collect: false, })
+        1 => schedule({ ..cfg, state: edge.target, })
+        6 => schedule({ ..cfg, state: edge.target, collect: false, })
         3 =>
-          work.push({
+          schedule({
             ..cfg,
             state: edge.a,
             context: self.push(edge.target, precedence, cfg.context),
@@ -332,32 +395,32 @@ fn Predictor::adaptive_closure(
               (edge.a, edge.b, edge.c != 0)
             }
             if edge.kind == 10 && cfg.depth != 0 {
-              work.push({ ..cfg, state: edge.target, })
+              schedule({ ..cfg, state: edge.target, })
               continue
             }
             if full {
               if self.adaptive_test([predicate], precedence) {
-                work.push({ ..cfg, state: edge.target, })
+                schedule({ ..cfg, state: edge.target, })
               }
             } else {
               let predicates = cfg.predicates.copy()
               if !predicates.contains(predicate) {
                 predicates.push(predicate)
               }
-              work.push({ ..cfg, state: edge.target, predicates, })
+              schedule({ ..cfg, state: edge.target, predicates, })
             }
           } else {
-            work.push({ ..cfg, state: edge.target, })
+            schedule({ ..cfg, state: edge.target, })
           }
         2 | 5 | 7 | 8 | 9 =>
           if eof && self.atn.matches(edge, -1) {
-            work.push({ ..cfg, state: edge.target, })
+            schedule({ ..cfg, state: edge.target, })
           }
         _ => raise Unsupported("adaptive prediction transition")
       }
     }
   }
-  result
+  self.adaptive_merge(result, full)
 }
 
 ///|
@@ -441,6 +504,36 @@ fn Predictor::adaptive_reach(
   full : Bool,
   precedence : Int32,
 ) -> Array[AdaptiveConfig] raise RuntimeError {
+  // SLL reach sets carry symbolic predicates, never their truth values. Their
+  // transition graph is reusable; contextual predicates are still evaluated
+  // at each decision. Full-context simulation must keep evaluating live hooks.
+  if full {
+    return self.adaptive_reach_uncached(configs, token, full, precedence)
+  }
+  let key = (
+    self.adaptive_rule,
+    precedence,
+    token,
+    configs.map(cfg => cfg.key()).join(";"),
+  )
+  if self.adaptive_reaches.get(key) is Some(reach) {
+    self.budget.tick()
+    self.hits += 1
+    return reach
+  }
+  let reach = self.adaptive_reach_uncached(configs, token, full, precedence)
+  self.adaptive_reaches[key] = reach
+  reach
+}
+
+///|
+fn Predictor::adaptive_reach_uncached(
+  self : Predictor,
+  configs : Array[AdaptiveConfig],
+  token : Int32,
+  full : Bool,
+  precedence : Int32,
+) -> Array[AdaptiveConfig] raise RuntimeError {
   let skipped : Array[AdaptiveConfig] = []
   let intermediate : Array[AdaptiveConfig] = []
   for cfg in configs {
@@ -467,7 +560,12 @@ fn Predictor::adaptive_reach(
     adaptive_alternatives(intermediate).length() == 1 {
     intermediate
   } else {
-    self.adaptive_closure(intermediate, full, precedence, token == -1)
+    self.adaptive_closure(
+      self.adaptive_merge(intermediate, full),
+      full,
+      precedence,
+      token == -1,
+    )
   }
   if token == -1 {
     reach = reach.filter(cfg => self.atn.states[cfg.state].kind == 7)

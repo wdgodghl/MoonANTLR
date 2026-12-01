@@ -1,0 +1,77 @@
+// Generated using `moon info`, DON'T EDIT IT
+package "wdgodghl/moonantlr/generated/upstream/performance_droploopentrybranchinlrrule_4"
+
+import {
+  "wdgodghl/moonantlr",
+}
+
+// Values
+pub fn adaptive_decision_sites() -> Array[(Int32, Int32)]
+
+pub fn grammar() -> @moonantlr.Grammar raise @moonantlr.RuntimeError
+
+pub fn lexer_data() -> Array[Int32]
+
+pub fn parser_data() -> Array[Int32]
+
+// Errors
+
+// Types and methods
+pub struct ExprExprContext {
+  node : @moonantlr.RuleContext
+}
+pub fn ExprExprContext::alternative(Self) -> String?
+pub fn ExprExprContext::from_raw(@moonantlr.RuleContext) -> Self?
+pub fn ExprExprContext::get_expr(Self) -> Array[Self]
+pub fn ExprExprContext::get_token_ID(Self) -> Array[@moonantlr.Token]
+pub fn ExprExprContext::get_token_literal_10(Self) -> Array[@moonantlr.Token]
+pub fn ExprExprContext::get_token_literal_3(Self) -> Array[@moonantlr.Token]
+pub fn ExprExprContext::get_token_literal_4(Self) -> Array[@moonantlr.Token]
+pub fn ExprExprContext::get_token_literal_5(Self) -> Array[@moonantlr.Token]
+pub fn ExprExprContext::get_token_literal_6(Self) -> Array[@moonantlr.Token]
+pub fn ExprExprContext::get_token_literal_7(Self) -> Array[@moonantlr.Token]
+pub fn ExprExprContext::get_token_literal_8(Self) -> Array[@moonantlr.Token]
+pub fn ExprExprContext::get_token_literal_9(Self) -> Array[@moonantlr.Token]
+pub fn ExprExprContext::raw(Self) -> @moonantlr.RuleContext
+
+pub struct ExprLexer {
+  atn : @moonantlr.Atn
+}
+pub fn ExprLexer::new() -> Self raise @moonantlr.RuntimeError
+pub fn ExprLexer::tokenize(Self, String) -> Array[@moonantlr.Token] raise @moonantlr.RuntimeError
+
+pub(all) struct ExprListener {
+  antlr_dispatch : Bool
+  terminal : (@moonantlr.Token) -> Unit
+  error : (@moonantlr.Token) -> Unit
+  enter : (@moonantlr.RuleContext) -> Unit
+  exit : (@moonantlr.RuleContext) -> Unit
+  enter_stat : (ExprStatContext) -> Unit
+  exit_stat : (ExprStatContext) -> Unit
+  enter_expr : (ExprExprContext) -> Unit
+  exit_expr : (ExprExprContext) -> Unit
+}
+pub fn ExprListener::new(antlr_dispatch? : Bool) -> Self
+pub fn ExprListener::walk(Self, @moonantlr.RuleContext) -> Unit
+
+pub struct ExprParser {
+  grammar : @moonantlr.Grammar
+}
+pub fn ExprParser::new() -> Self raise @moonantlr.RuntimeError
+pub fn ExprParser::parse_expr(Self, String) -> ExprExprContext raise @moonantlr.RuntimeError
+pub fn ExprParser::parse_stat(Self, String) -> ExprStatContext raise @moonantlr.RuntimeError
+
+pub struct ExprStatContext {
+  node : @moonantlr.RuleContext
+}
+pub fn ExprStatContext::alternative(Self) -> String?
+pub fn ExprStatContext::from_raw(@moonantlr.RuleContext) -> Self?
+pub fn ExprStatContext::get_expr(Self) -> Array[ExprExprContext]
+pub fn ExprStatContext::get_stat(Self) -> Array[Self]
+pub fn ExprStatContext::get_token_literal_1(Self) -> Array[@moonantlr.Token]
+pub fn ExprStatContext::get_token_literal_2(Self) -> Array[@moonantlr.Token]
+pub fn ExprStatContext::raw(Self) -> @moonantlr.RuleContext
+
+// Type aliases
+
+// Traits

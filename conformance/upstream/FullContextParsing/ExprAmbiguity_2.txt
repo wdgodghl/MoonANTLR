@@ -34,3 +34,4 @@ line 1:5 reportAmbiguity d=1 (expr): ambigAlts={1, 2}, input='*c'
 
 [flags]
 showDiagnosticErrors
+

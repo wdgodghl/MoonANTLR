@@ -19,3 +19,4 @@ s
 
 [input]
 if x if x a else b
+

@@ -6,5 +6,6 @@ import {
 
 import {
   "moonbitlang/core/debug",
+  "moonbitlang/core/json",
   "wdgodghl/moonantlr" @runtime,
 } for "test"

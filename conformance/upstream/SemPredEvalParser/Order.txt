@@ -22,3 +22,4 @@ x y
 [output]
 alt 1
 alt 1
+

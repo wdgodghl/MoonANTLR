@@ -1,0 +1,36 @@
+name: Published package acceptance
+
+on:
+  workflow_dispatch:
+    inputs:
+      version:
+        description: Immutable Mooncakes version matching this commit
+        required: true
+        default: "0.2.2"
+
+permissions:
+  contents: read
+
+jobs:
+  registry:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install pinned MoonBit toolchain
+        run: |
+          curl -fsSL https://cli.moonbitlang.com/install/unix.sh | bash -s -- 1.0.0-rc1+3c0520448
+          echo "$HOME/.moon/bin" >> "$GITHUB_PATH"
+      - name: Install from Mooncakes in an external temporary project
+        env:
+          RELEASE_VERSION: ${{ inputs.version }}
+        run: python3 tools/check_registry_release.py --version "$RELEASE_VERSION" --output .local/registry-acceptance/result.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: published-package-acceptance
+          path: .local/registry-acceptance/
+          retention-days: 90
+          include-hidden-files: true

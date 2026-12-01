@@ -26,3 +26,4 @@ a[][]
 [output]
 """(s (declarator (declarator (declarator a) [ ]) [ ]) <EOF>)
 """
+

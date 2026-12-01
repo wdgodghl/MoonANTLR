@@ -3,10 +3,10 @@
 本清单对应申报书的具体功能及验收条件。嵌入的 Java/C# 正文按申报方案迁移为
 MoonBit 绑定，不宣称自动翻译任意宿主程序。
 
-验收版本为 `0.2.1`，工具链固定为 `moonc 1.0.0-rc1+3c0520448`。
+验收版本为 `0.2.2`，工具链固定为 `moonc 1.0.0-rc1+3c0520448`。
 `tools/check_toolchain.py` 在 CI 中拒绝低于 `1.0.0-rc1` 的编译器。
-本地四个编译目标各通过 2748 项测试，并通过示例、CLI 与浏览器编辑器检查。
-安装与发布版本可通过 `moon view wdgodghl/moonantlr@0.2.1` 核对。
+测试清单包含 2819 项；每个目标的实际执行数量、失败数、工具链与 Git 提交由 CI 的 `final-acceptance` 工件记录。示例、CLI 与浏览器编辑器继续由 CI 执行。
+安装与发布版本可通过 `moon view wdgodghl/moonantlr@0.2.2` 核对。
 
 | 申报内容 | 实现与验证入口 |
 | --- | --- |
@@ -25,8 +25,8 @@ MoonBit 绑定，不宣称自动翻译任意宿主程序。
 | 关闭解析树构建 | `build_tree=false` 不产生子树与错误节点；独立保留标签及源区间；两端实际应用 `notBuildParseTree` |
 | 生命周期及异常 | 保留 init、after、finally、catch 源码；34 个独立 Java 对照检查初始化失败、动作失败、处理器失败、嵌套退出、异常替换与恢复树 |
 | 动态控制与上下文观察 | `ParserControl` 支持动作中切换预测、树构建和 Bail 策略；14 个独立 Java 用例检查中止、动态树、规则 start/stop 及空规则边界 |
-| 原始宿主输出 | 350 个描述用例全部比较原始 stdout；Token 字符串、属性、文本、树、监听器、谓词观察、Parser/Lexer DFA 从实际运行状态计算；未知动作使生成失败 |
-| 上游分类及四目标 | 13 类 350 个固定描述用例；CI 分别检查、构建、测试 wasm、wasm-gc、JS、native；参考任务从原始语法重新生成并拒绝差异 |
+| 原始宿主输出 | 357 个描述用例全部比较原始 stdout；Token 字符串、属性、文本、树、监听器、谓词观察、Parser/Lexer DFA 从实际运行状态计算；未知动作使生成失败 |
+| 上游分类及四目标 | 原 13 类 350 项加 Performance 7 项，共 14 类 357 个固定描述用例；CI 分别检查、构建、测试 wasm、wasm-gc、JS、native；参考任务从原始语法重新生成并拒绝差异 |
 | 扩展兼容性差分 | 1226 个独立 Java 对照，涵盖三种预测模式、Lexer 边界、组合谓词与参数；语法哈希、种子与复现见 `COMPATIBILITY_DIFFERENTIAL.md` |
 | 来源与许可证 | `THIRD_PARTY_NOTICES.md`、BSD-3-Clause/EPL-1.0 许可及语法声明；C# 派生部分保留 EPL-1.0 |
 | 生成与发布的声明保留 | 原生插件及桥接入口保留源语法头部声明和同目录许可文件；CI 对实际 Mooncakes ZIP 检查完整许可、C# 版权头，并验证缺失或截断声明会失败 |
@@ -38,8 +38,10 @@ SLL、LL 与关闭树构建均设置两端运行时，不能用默认配置的�
 
 `showDFA`、`showDiagnosticErrors` 均实际执行：前者比较词法 DFA 转储，后者比较完整预测事件
 和诊断。语法中的 `dumpDFA` 动作比较 Parser DFA 转储。全部原始 stdout 逐字比较，Java
-参考 stdout/stderr 也必须与固定描述文件一致。此语料不包含性能基准或所有 Java runtime
+参考 stdout/stderr 也必须与固定描述文件一致。语料包含 Performance 类回归输入，不声明硬件耗时等价，也不包含所有 Java runtime
 内部单元测试，也不构成对任意未知语法和宿主代码的形式化等价证明。
 
 复现命令及固定工具版本见 `VERIFICATION.md` 和 CI。生成工具验证官方 JAR 哈希；用例
 排序跨平台一致；临时参考产物不进入仓库。
+
+C# 异常专项比较 58 个固定输入的 Token、原始索引、完整动作顺序、成功及失败动作状态、条件栈、属性帧、树、诊断位置和终止类型。复现及九条验收证据见 `FINAL_ACCEPTANCE.md`。

@@ -69,3 +69,4 @@ new A().b
 [output]
 """(s (e (e new (typespec A) ( )) . b) <EOF>)
 """
+

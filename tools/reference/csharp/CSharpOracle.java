@@ -26,7 +26,7 @@ public class CSharpOracle {
         return out.append('"').toString();
     }
 
-    private static String tree(ParseTree node, Parser parser) {
+    static String tree(ParseTree node, Parser parser) {
         if (node instanceof ErrorNode) return "(error " + quote(node.getText(),true) + ")";
         if (node instanceof TerminalNode) {
             Token t = ((TerminalNode) node).getSymbol();

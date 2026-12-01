@@ -20,3 +20,4 @@ y 3 x 4
 [output]
 alt 2
 alt 1
+

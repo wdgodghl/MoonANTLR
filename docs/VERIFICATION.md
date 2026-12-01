@@ -20,7 +20,7 @@ moon run cmd/main
 ```
 
 The acceptance baseline uses moonc 1.0.0-rc1+3c0520448. All declared runtime logic is MoonBit and has
-no external package dependency beyond the standard library.
+a registry dependency on `moonbitlang/x@0.5.7`; execution does not call Java or Python.
 
 ## Independent Java reference
 
@@ -117,13 +117,13 @@ tests, then rejects any difference from the committed outputs.
 
 ## Official functional descriptors
 
-The 350 static functional descriptors in all 13 ANTLR 4.13.2 categories are
+All 357 static descriptors in the 14 ANTLR 4.13.2 categories (the original 350 plus seven Performance regressions) are
 preserved and executed against both targets. See
 [corpus provenance and exact assertions](../conformance/README.md).
 `tools/upstream_oracle.py` also compares every declared attribute in every rule
 frame and observable Parser member state; action offsets come from an
 instrumented Java reference. The migration reports every generation failure.
-Original stdout is compared for all 350 descriptors, including Parser/Lexer DFA,
+Original stdout is compared for all 357 descriptors, including Parser/Lexer DFA,
 listener getters, rule text, Token formatting and predicate observations. Unknown
 host actions fail generation. Internal Java runtime API tests are outside this
 functional corpus. The 13 lifecycle/label cases additionally check init/after/finally and
@@ -144,3 +144,26 @@ comes from actual closure sets and visited edges. Lexer predicate-dependent edge
 are not cached, and actions in referenced Lexer rules are not committed.
 `tools/control_oracle.py` adds 14 independent Java cases for Bail cancellation,
 mid-rule tree-building changes and start/stop boundaries of empty rules.
+
+
+## Final acceptance receipts
+
+Pin `moonc 1.0.0-rc1+3c0520448`, JDK 17 and Python 3.10+. From a clean checkout:
+
+```sh
+python tools/acceptance.py inventory
+python tools/acceptance.py target --target wasm --output .local/acceptance/wasm.json
+python tools/acceptance.py target --target wasm-gc --output .local/acceptance/wasm-gc.json
+python tools/acceptance.py target --target js --output .local/acceptance/js.json
+python tools/acceptance.py target --target native --output .local/acceptance/native.json
+python tools/acceptance.py reference --jar /path/to/antlr-4.13.2-complete.jar --output .local/acceptance/reference.json
+python tools/acceptance.py gate --reports .local/acceptance --output .local/acceptance/final.json
+python tools/check_acceptance_gate.py --reports .local/acceptance
+python tools/check_registry_release.py --version 0.2.2 --output .local/registry-acceptance/result.json
+```
+
+The reference recipe is `tools/reference_commands.json`. Its 32 commands regenerate all grammars and Java observations; acceptance prohibits `--reuse` and filters. A failed command or changed generated output fails the run. CI also verifies the inventory against the complete official Git tree.
+
+The registry command creates an external temporary module, uses only an exact Mooncakes dependency, and runs the six `acceptance/registry_test.mbt` public-interface/application tests on each target. It takes the real registry-downloaded ZIP from Moon's cache, checks the live release SHA-256, compares every installed file, invokes `check_distribution.py --archive`, and checks source consistency with the acceptance commit. Only UTF-8 source CRLF/LF differences are normalized and individually listed; binaries remain byte-exact. Missing authorization/version/downloads are failures, not local-package substitutes.
+
+CI uploads per-target reports, full test inventories, command logs/hashes, fresh reference results and the final fail-closed summary as `final-acceptance`. The separate `Published package acceptance` workflow uploads `published-package-acceptance`, including the actual downloaded ZIP. Artifacts expire after 90 days; all commands above remain reproducible from public sources.
