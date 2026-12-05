@@ -2,6 +2,7 @@
 package "wdgodghl/moonantlr/generated/predicate"
 
 import {
+  "moonbitlang/core/json",
   "wdgodghl/moonantlr",
 }
 
@@ -77,6 +78,7 @@ pub fn PredicateParser::new() -> Self raise @moonantlr.RuntimeError
 pub fn PredicateParser::parse_document(Self, String, predicate? : (Int32, Int32, @moonantlr.Token) -> Bool) -> PredicateDocumentContext raise @moonantlr.RuntimeError
 pub fn PredicateParser::parse_enabled(Self, String, predicate? : (Int32, Int32, @moonantlr.Token) -> Bool) -> PredicateEnabledContext raise @moonantlr.RuntimeError
 pub fn PredicateParser::parse_fallback(Self, String, predicate? : (Int32, Int32, @moonantlr.Token) -> Bool) -> PredicateFallbackContext raise @moonantlr.RuntimeError
+pub fn PredicateParser::recognize(Self, String, start_rule? : Int32, work_limit? : Int32, semantics? : @moonantlr.RuleSemantics, arguments? : Map[String, @json.Json], shared? : Map[String, @json.Json], prediction_mode? : @moonantlr.PredictionMode, report_prediction? : Bool, build_tree? : Bool, diagnostic? : (@moonantlr.Diagnostic) -> Unit, predicate? : (Int32, Int32, @moonantlr.Token) -> Bool) -> @moonantlr.DefaultParseResult raise @moonantlr.RuntimeError
 
 pub(all) struct PredicateVisitor[T] {
   terminal : (@moonantlr.Token) -> T

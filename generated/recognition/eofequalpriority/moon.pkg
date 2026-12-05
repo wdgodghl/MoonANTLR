@@ -1,0 +1,7 @@
+import {
+  "wdgodghl/moonantlr" @runtime,
+}
+
+import {
+  "moonbitlang/core/debug",
+} for "wbtest"

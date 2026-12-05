@@ -66300,3 +66300,58 @@ test "differential labelled dispatch 007" {
     "(document (entry \"x\" \"=\" (expression (expression \"1\") \"^\" (expression (expression \"2\") \"^\" (expression \"3\")))) \";\" (entry \"y\" \"=\" (expression (expression \"4\") \"/\" (expression \"2\"))) \";\" <EOF>)",
   )
 }
+
+///|
+test "differential labelled dispatch 008" {
+  let parsed = @typed.grammar().parse_default("x=1; y==2;")
+  assert_eq(
+    parsed.tree.to_sexpr(),
+    "(document (entry \"x\" \"=\" (expression \"1\")) \";\" (entry \"y\" \"=\" (expression (error \"=\") \"2\")) \";\" <EOF>)",
+  )
+  assert_eq(parsed.context.get_text(), "x=1;y==2;<EOF>")
+  @debug.assert_eq(typed_java_dispatch(parsed.context), [
+    "enterEveryRule:document", "enterDocument:document", "enterEveryRule:entry",
+    "enterEntry:entry", "visitTerminal:x", "visitTerminal:=", "enterEveryRule:expression",
+    "enterNumber:expression", "visitTerminal:1", "exitNumber:expression", "exitEveryRule:expression",
+    "exitEntry:entry", "exitEveryRule:entry", "visitTerminal:;", "enterEveryRule:entry",
+    "enterEntry:entry", "visitTerminal:y", "visitTerminal:=", "enterEveryRule:expression",
+    "enterNumber:expression", "visitErrorNode:=", "visitTerminal:2", "exitNumber:expression",
+    "exitEveryRule:expression", "exitEntry:entry", "exitEveryRule:entry", "visitTerminal:;",
+    "visitTerminal:<EOF>", "exitDocument:document", "exitEveryRule:document",
+  ])
+  let events : Array[String] = []
+  let listener = {
+    ..@typed.TypedListener::new(),
+    enter: node => events.push("enter:" + node.name),
+    exit: node => events.push("exit:" + node.name),
+    terminal: token => events.push("token:" + token.text),
+    error: token => events.push("error:" + token.text),
+  }
+  listener.walk(parsed.context)
+  @debug.assert_eq(events, [
+    "enter:document", "enter:entry", "token:x", "token:=", "enter:expression", "token:1",
+    "exit:expression", "exit:entry", "token:;", "enter:entry", "token:y", "token:=",
+    "enter:expression", "error:=", "token:2", "exit:expression", "exit:entry", "token:;",
+    "token:<EOF>", "exit:document",
+  ])
+  let visitor = @typed.TypedVisitor::new(
+    terminal=token => {
+      if token.kind == -1 {
+        "<EOF>"
+      } else {
+        token.text.escape()
+      }
+    },
+    error=token => "(error " + token.text.escape() + ")",
+    rule=(node, children) => {
+      "(" +
+      node.name +
+      (if children.is_empty() { "" } else { " " + children.join(" ") }) +
+      ")"
+    },
+  )
+  assert_eq(
+    visitor.visit(parsed.context),
+    "(document (entry \"x\" \"=\" (expression \"1\")) \";\" (entry \"y\" \"=\" (expression (error \"=\") \"2\")) \";\" <EOF>)",
+  )
+}

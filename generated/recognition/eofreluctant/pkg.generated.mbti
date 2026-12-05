@@ -1,0 +1,68 @@
+// Generated using `moon info`, DON'T EDIT IT
+package "wdgodghl/moonantlr/generated/recognition/eofreluctant"
+
+import {
+  "moonbitlang/core/json",
+  "wdgodghl/moonantlr",
+}
+
+// Values
+pub fn adaptive_decision_sites() -> Array[(Int32, Int32)]
+
+pub fn grammar() -> @moonantlr.Grammar raise @moonantlr.RuntimeError
+
+pub fn lexer_data() -> Array[Int32]
+
+pub fn parser_data() -> Array[Int32]
+
+// Errors
+
+// Types and methods
+pub struct EofReluctantLexer {
+  atn : @moonantlr.Atn
+}
+pub fn EofReluctantLexer::new() -> Self raise @moonantlr.RuntimeError
+pub fn EofReluctantLexer::tokenize(Self, String) -> Array[@moonantlr.Token] raise @moonantlr.RuntimeError
+
+pub(all) struct EofReluctantListener {
+  antlr_dispatch : Bool
+  terminal : (@moonantlr.Token) -> Unit
+  error : (@moonantlr.Token) -> Unit
+  enter : (@moonantlr.RuleContext) -> Unit
+  exit : (@moonantlr.RuleContext) -> Unit
+  enter_start : (EofReluctantStartContext) -> Unit
+  exit_start : (EofReluctantStartContext) -> Unit
+}
+pub fn EofReluctantListener::new(antlr_dispatch? : Bool) -> Self
+pub fn EofReluctantListener::walk(Self, @moonantlr.RuleContext) -> Unit
+
+pub struct EofReluctantParser {
+  grammar : @moonantlr.Grammar
+}
+pub fn EofReluctantParser::new() -> Self raise @moonantlr.RuntimeError
+pub fn EofReluctantParser::parse_start(Self, String) -> EofReluctantStartContext raise @moonantlr.RuntimeError
+pub fn EofReluctantParser::recognize(Self, String, start_rule? : Int32, work_limit? : Int32, semantics? : @moonantlr.RuleSemantics, arguments? : Map[String, @json.Json], shared? : Map[String, @json.Json], prediction_mode? : @moonantlr.PredictionMode, report_prediction? : Bool, build_tree? : Bool, diagnostic? : (@moonantlr.Diagnostic) -> Unit) -> @moonantlr.DefaultParseResult raise @moonantlr.RuntimeError
+
+pub struct EofReluctantStartContext {
+  node : @moonantlr.RuleContext
+}
+pub fn EofReluctantStartContext::alternative(Self) -> String?
+pub fn EofReluctantStartContext::from_raw(@moonantlr.RuleContext) -> Self?
+pub fn EofReluctantStartContext::get_start(Self) -> Array[Self]
+pub fn EofReluctantStartContext::get_token_EOF(Self) -> Array[@moonantlr.Token]
+pub fn EofReluctantStartContext::get_token_ITEM(Self) -> Array[@moonantlr.Token]
+pub fn EofReluctantStartContext::get_token_LAST(Self) -> Array[@moonantlr.Token]
+pub fn EofReluctantStartContext::get_token_NL(Self) -> Array[@moonantlr.Token]
+pub fn EofReluctantStartContext::raw(Self) -> @moonantlr.RuleContext
+
+pub(all) struct EofReluctantVisitor[T] {
+  terminal : (@moonantlr.Token) -> T
+  error : (@moonantlr.Token) -> T
+  visit_start : (EofReluctantStartContext, Array[T]) -> T
+}
+pub fn[T] EofReluctantVisitor::new(terminal~ : (@moonantlr.Token) -> T, rule~ : (@moonantlr.RuleContext, Array[T]) -> T, error? : (@moonantlr.Token) -> T) -> Self[T]
+pub fn[T] EofReluctantVisitor::visit(Self[T], @moonantlr.RuleContext) -> T
+
+// Type aliases
+
+// Traits

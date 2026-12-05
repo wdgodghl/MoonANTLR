@@ -82,6 +82,14 @@ public final class Oracle {
             boolean accepted = errors[0] == 0 && (args.length > 1 || parser.getCurrentToken().getType() == Token.EOF);
             StringBuilder out = new StringBuilder("{\"accepted\":").append(accepted).append(",\"tree\":").append(quote(tree(parsed, parser), false)).append(",\"tokens\":[");
             Token next = parser.getCurrentToken();
+            String lexerTrace = "";
+            String traceField = System.getProperty("moonantlr.lexerTraceField");
+            if (traceField != null) {
+                java.util.List<String> values = new java.util.ArrayList<>();
+                for (Object value : (Iterable<?>) lexer.getClass().getField(traceField).get(lexer))
+                    values.add(quote(value.toString(), false));
+                lexerTrace = ",\"lexerTrace\":[" + String.join(",", values) + "]";
+            }
             if (args.length > 2 && args[2].equals("default")) {
                 Object offsets = grammar.equals("ParseActions") ? parser.getClass().getField("offsets").get(parser) : "[]";
                 String attributeSpec=System.getProperty("moonantlr.attributes");
@@ -113,7 +121,7 @@ public final class Oracle {
                     + ",\"dispatchEvents\":["+String.join(",",dispatch)+"]"
                     + ",\"parserErrors\":[" + String.join(",", allErrors)
                     + "],\"events\":[" + String.join(",", events) + "],\"errorTokens\":[" + String.join(",", errorTokens) + "],\"offsets\":" + offsets + attributes + ",\"nextKind\":" + next.getType() + ",\"nextText\":" + quote(next.getText(), false)
-                    + ",\"predictionEvents\":["+String.join(",",trace.events)+"],\"stdout\":"+quote(captured.toString(StandardCharsets.UTF_8).replace("\r\n","\n"),false)+",\"stderr\":"+quote(String.join("",messages),false)+"}");
+                    + ",\"predictionEvents\":["+String.join(",",trace.events)+"],\"stdout\":"+quote(captured.toString(StandardCharsets.UTF_8).replace("\r\n","\n"),false)+",\"stderr\":"+quote(String.join("",messages),false)+lexerTrace+"}");
                 continue;
             }
             boolean first = true;
@@ -155,7 +163,7 @@ public final class Oracle {
                 System.out.println(out);
                 continue;
             }
-            System.out.println(out.append("],\"nextKind\":").append(next.getType()).append(",\"nextText\":").append(quote(next.getText(), false)).append('}').toString());
+            System.out.println(out.append("],\"nextKind\":").append(next.getType()).append(",\"nextText\":").append(quote(next.getText(), false)).append(lexerTrace).append('}').toString());
         }
     }
 

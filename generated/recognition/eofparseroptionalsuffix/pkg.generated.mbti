@@ -1,0 +1,68 @@
+// Generated using `moon info`, DON'T EDIT IT
+package "wdgodghl/moonantlr/generated/recognition/eofparseroptionalsuffix"
+
+import {
+  "moonbitlang/core/json",
+  "wdgodghl/moonantlr",
+}
+
+// Values
+pub fn adaptive_decision_sites() -> Array[(Int32, Int32)]
+
+pub fn grammar() -> @moonantlr.Grammar raise @moonantlr.RuntimeError
+
+pub fn lexer_data() -> Array[Int32]
+
+pub fn parser_data() -> Array[Int32]
+
+// Errors
+
+// Types and methods
+pub struct EofParserOptionalSuffixLexer {
+  atn : @moonantlr.Atn
+}
+pub fn EofParserOptionalSuffixLexer::new() -> Self raise @moonantlr.RuntimeError
+pub fn EofParserOptionalSuffixLexer::tokenize(Self, String) -> Array[@moonantlr.Token] raise @moonantlr.RuntimeError
+
+pub(all) struct EofParserOptionalSuffixListener {
+  antlr_dispatch : Bool
+  terminal : (@moonantlr.Token) -> Unit
+  error : (@moonantlr.Token) -> Unit
+  enter : (@moonantlr.RuleContext) -> Unit
+  exit : (@moonantlr.RuleContext) -> Unit
+  enter_start : (EofParserOptionalSuffixStartContext) -> Unit
+  exit_start : (EofParserOptionalSuffixStartContext) -> Unit
+}
+pub fn EofParserOptionalSuffixListener::new(antlr_dispatch? : Bool) -> Self
+pub fn EofParserOptionalSuffixListener::walk(Self, @moonantlr.RuleContext) -> Unit
+
+pub struct EofParserOptionalSuffixParser {
+  grammar : @moonantlr.Grammar
+}
+pub fn EofParserOptionalSuffixParser::new() -> Self raise @moonantlr.RuntimeError
+pub fn EofParserOptionalSuffixParser::parse_start(Self, String) -> EofParserOptionalSuffixStartContext raise @moonantlr.RuntimeError
+pub fn EofParserOptionalSuffixParser::recognize(Self, String, start_rule? : Int32, work_limit? : Int32, semantics? : @moonantlr.RuleSemantics, arguments? : Map[String, @json.Json], shared? : Map[String, @json.Json], prediction_mode? : @moonantlr.PredictionMode, report_prediction? : Bool, build_tree? : Bool, diagnostic? : (@moonantlr.Diagnostic) -> Unit) -> @moonantlr.DefaultParseResult raise @moonantlr.RuntimeError
+
+pub struct EofParserOptionalSuffixStartContext {
+  node : @moonantlr.RuleContext
+}
+pub fn EofParserOptionalSuffixStartContext::alternative(Self) -> String?
+pub fn EofParserOptionalSuffixStartContext::from_raw(@moonantlr.RuleContext) -> Self?
+pub fn EofParserOptionalSuffixStartContext::get_start(Self) -> Array[Self]
+pub fn EofParserOptionalSuffixStartContext::get_token_EOF(Self) -> Array[@moonantlr.Token]
+pub fn EofParserOptionalSuffixStartContext::get_token_literal_1(Self) -> Array[@moonantlr.Token]
+pub fn EofParserOptionalSuffixStartContext::get_token_literal_2(Self) -> Array[@moonantlr.Token]
+pub fn EofParserOptionalSuffixStartContext::get_token_literal_3(Self) -> Array[@moonantlr.Token]
+pub fn EofParserOptionalSuffixStartContext::raw(Self) -> @moonantlr.RuleContext
+
+pub(all) struct EofParserOptionalSuffixVisitor[T] {
+  terminal : (@moonantlr.Token) -> T
+  error : (@moonantlr.Token) -> T
+  visit_start : (EofParserOptionalSuffixStartContext, Array[T]) -> T
+}
+pub fn[T] EofParserOptionalSuffixVisitor::new(terminal~ : (@moonantlr.Token) -> T, rule~ : (@moonantlr.RuleContext, Array[T]) -> T, error? : (@moonantlr.Token) -> T) -> Self[T]
+pub fn[T] EofParserOptionalSuffixVisitor::visit(Self[T], @moonantlr.RuleContext) -> T
+
+// Type aliases
+
+// Traits

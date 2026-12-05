@@ -26,13 +26,15 @@ MoonANTLR 面向 ANTLR4 的 MoonBit 代码生成目标与运行时：让 `.g4` �
 
 ## 安装与运行
 
-Mooncakes 模块为 `wdgodghl/moonantlr`。本次验收版本为 **0.2.2**，安装时明确指定版本：
+Mooncakes 模块为 `wdgodghl/moonantlr`。本次验收版本为 **0.2.3**，安装时明确指定版本：
 
 ```sh
-moon add wdgodghl/moonantlr@0.2.2
+moon add wdgodghl/moonantlr@0.2.3
 ```
 
-旧的 0.1.2 发布包不包含本次验收的全部功能，请使用 0.2.2 或对应源码。
+旧的 0.1.2 发布包不包含本次验收的全部功能，请使用 0.2.3 或对应源码。
+0.2.3 修复 EOF 末项词法竞争、缺失末项恢复及生成入口谓词失败后的错误回溯。
+申报范围、实际入口与验证路径见[核对表](docs/SUBMISSION_AUDIT.md)。
 
 需要 MoonBit 编译器 **1.0.0-rc1 或更新版本**。CI 固定使用 **1.0.0-rc1+3c0520448**，检查、构建和测试 wasm、wasm-gc、JS、native 四个目标。也可从源码运行：
 

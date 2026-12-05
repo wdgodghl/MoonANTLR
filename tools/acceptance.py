@@ -11,7 +11,7 @@ import sys
 import time
 
 ROOT = Path(__file__).resolve().parents[1]
-BASELINE = "c5f04ba5718ba49dc0752b95ddb5bbe92d8f179a"
+BASELINE = "e524822b0ff50bc83b0d8f59a146eaa5a0cdd7f4"
 TARGETS = ["wasm", "wasm-gc", "js", "native"]
 PREFIX = "runtime-testsuite/resources/org/antlr/v4/test/runtime/descriptors/"
 
@@ -248,6 +248,15 @@ def gate(directory, output):
     boundary = read_json(ROOT / "csharp/boundary-cases.json")["cases"]
     required_names = {("conformance/oracle_test.mbt", "upstream " + c["group"] + " " + c["name"]) for c in read_json(ROOT / "conformance/manifest.json")["cases"]}
     required_names |= {("csharp/boundary_test.mbt", "CSharp boundary " + c["id"]) for c in boundary}
+    recognition = read_json(ROOT / "tests/recognition-manifest.json")
+    recognition_cases = ROOT / "conformance/recognition-cases.json"
+    if recognition["antlr_sha256"] != reports.get("reference", {}).get("antlr_jar_sha256"):
+        issues.append("recognizer reference uses a different ANTLR version")
+    if recognition["cases_sha256"] != hashlib.sha256(recognition_cases.read_text(encoding="utf8").encode()).hexdigest():
+        issues.append("stale generated-recognizer reference corpus")
+    if recognition["tests"] != len(recognition["required_tests"]) or recognition["tests"] != recognition["inputs"] * 3:
+        issues.append("incomplete generated-recognizer reference inventory")
+    required_names |= {(case["file"], case["name"]) for case in recognition["required_tests"]}
     # Every pre-existing named test is required, even if a replacement test was
     # added elsewhere. CI fetches the baseline commit so this cannot silently shrink.
     baseline_files = git("ls-tree", "-r", "--name-only", BASELINE).splitlines()
@@ -270,6 +279,10 @@ def gate(directory, output):
                                    "csharp": read_json(ROOT / "csharp/source-inventory.json")["commit"],
                                    "boundary_cases_sha256": read_json(ROOT / "csharp/boundary-manifest.json")["cases_sha256"],
                                    "extended_differential": read_json(ROOT / "tests/differential-manifest.json")},
+              "generated_recognizers": {"fixtures": len(recognition["fixtures"]), "inputs": recognition["inputs"],
+                                        "required_tests": recognition["tests"], "cases_sha256": recognition["cases_sha256"],
+                                        "executed_by_target": {key: sum(t["name"].startswith("recognition ") for t in value.get("tests", []))
+                                                               for key, value in reports.items() if key in TARGETS}},
               "csharp_migration": {"reference": read_json(ROOT / "csharp/oracle-manifest.json"),
                                     "boundary_required": len(boundary),
                                     "executed_by_target": {key: sum(t["package"] == "wdgodghl/moonantlr/csharp" for t in value.get("tests", []))

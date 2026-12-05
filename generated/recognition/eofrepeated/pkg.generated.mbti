@@ -1,0 +1,66 @@
+// Generated using `moon info`, DON'T EDIT IT
+package "wdgodghl/moonantlr/generated/recognition/eofrepeated"
+
+import {
+  "moonbitlang/core/json",
+  "wdgodghl/moonantlr",
+}
+
+// Values
+pub fn adaptive_decision_sites() -> Array[(Int32, Int32)]
+
+pub fn grammar() -> @moonantlr.Grammar raise @moonantlr.RuntimeError
+
+pub fn lexer_data() -> Array[Int32]
+
+pub fn parser_data() -> Array[Int32]
+
+// Errors
+
+// Types and methods
+pub struct EofRepeatedLexer {
+  atn : @moonantlr.Atn
+}
+pub fn EofRepeatedLexer::new() -> Self raise @moonantlr.RuntimeError
+pub fn EofRepeatedLexer::tokenize(Self, String) -> Array[@moonantlr.Token] raise @moonantlr.RuntimeError
+
+pub(all) struct EofRepeatedListener {
+  antlr_dispatch : Bool
+  terminal : (@moonantlr.Token) -> Unit
+  error : (@moonantlr.Token) -> Unit
+  enter : (@moonantlr.RuleContext) -> Unit
+  exit : (@moonantlr.RuleContext) -> Unit
+  enter_start : (EofRepeatedStartContext) -> Unit
+  exit_start : (EofRepeatedStartContext) -> Unit
+}
+pub fn EofRepeatedListener::new(antlr_dispatch? : Bool) -> Self
+pub fn EofRepeatedListener::walk(Self, @moonantlr.RuleContext) -> Unit
+
+pub struct EofRepeatedParser {
+  grammar : @moonantlr.Grammar
+}
+pub fn EofRepeatedParser::new() -> Self raise @moonantlr.RuntimeError
+pub fn EofRepeatedParser::parse_start(Self, String) -> EofRepeatedStartContext raise @moonantlr.RuntimeError
+pub fn EofRepeatedParser::recognize(Self, String, start_rule? : Int32, work_limit? : Int32, semantics? : @moonantlr.RuleSemantics, arguments? : Map[String, @json.Json], shared? : Map[String, @json.Json], prediction_mode? : @moonantlr.PredictionMode, report_prediction? : Bool, build_tree? : Bool, diagnostic? : (@moonantlr.Diagnostic) -> Unit) -> @moonantlr.DefaultParseResult raise @moonantlr.RuntimeError
+
+pub struct EofRepeatedStartContext {
+  node : @moonantlr.RuleContext
+}
+pub fn EofRepeatedStartContext::alternative(Self) -> String?
+pub fn EofRepeatedStartContext::from_raw(@moonantlr.RuleContext) -> Self?
+pub fn EofRepeatedStartContext::get_start(Self) -> Array[Self]
+pub fn EofRepeatedStartContext::get_token_A(Self) -> Array[@moonantlr.Token]
+pub fn EofRepeatedStartContext::get_token_EOF(Self) -> Array[@moonantlr.Token]
+pub fn EofRepeatedStartContext::raw(Self) -> @moonantlr.RuleContext
+
+pub(all) struct EofRepeatedVisitor[T] {
+  terminal : (@moonantlr.Token) -> T
+  error : (@moonantlr.Token) -> T
+  visit_start : (EofRepeatedStartContext, Array[T]) -> T
+}
+pub fn[T] EofRepeatedVisitor::new(terminal~ : (@moonantlr.Token) -> T, rule~ : (@moonantlr.RuleContext, Array[T]) -> T, error? : (@moonantlr.Token) -> T) -> Self[T]
+pub fn[T] EofRepeatedVisitor::visit(Self[T], @moonantlr.RuleContext) -> T
+
+// Type aliases
+
+// Traits

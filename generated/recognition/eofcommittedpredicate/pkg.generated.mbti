@@ -1,0 +1,82 @@
+// Generated using `moon info`, DON'T EDIT IT
+package "wdgodghl/moonantlr/generated/recognition/eofcommittedpredicate"
+
+import {
+  "moonbitlang/core/json",
+  "wdgodghl/moonantlr",
+}
+
+// Values
+pub fn adaptive_decision_sites() -> Array[(Int32, Int32)]
+
+pub fn grammar() -> @moonantlr.Grammar raise @moonantlr.RuntimeError
+
+pub fn lexer_data() -> Array[Int32]
+
+pub fn parser_data() -> Array[Int32]
+
+pub fn parser_predicate_sources() -> Array[(Int32, Int32, String)]
+
+// Errors
+
+// Types and methods
+pub struct EofCommittedPredicateItemContext {
+  node : @moonantlr.RuleContext
+}
+pub fn EofCommittedPredicateItemContext::alternative(Self) -> String?
+pub fn EofCommittedPredicateItemContext::from_raw(@moonantlr.RuleContext) -> Self?
+pub fn EofCommittedPredicateItemContext::get_item(Self) -> Array[Self]
+pub fn EofCommittedPredicateItemContext::get_token_EOF(Self) -> Array[@moonantlr.Token]
+pub fn EofCommittedPredicateItemContext::get_token_ID(Self) -> Array[@moonantlr.Token]
+pub fn EofCommittedPredicateItemContext::raw(Self) -> @moonantlr.RuleContext
+
+pub struct EofCommittedPredicateLexer {
+  atn : @moonantlr.Atn
+}
+pub fn EofCommittedPredicateLexer::new() -> Self raise @moonantlr.RuntimeError
+pub fn EofCommittedPredicateLexer::tokenize(Self, String) -> Array[@moonantlr.Token] raise @moonantlr.RuntimeError
+
+pub(all) struct EofCommittedPredicateListener {
+  antlr_dispatch : Bool
+  terminal : (@moonantlr.Token) -> Unit
+  error : (@moonantlr.Token) -> Unit
+  enter : (@moonantlr.RuleContext) -> Unit
+  exit : (@moonantlr.RuleContext) -> Unit
+  enter_start : (EofCommittedPredicateStartContext) -> Unit
+  exit_start : (EofCommittedPredicateStartContext) -> Unit
+  enter_item : (EofCommittedPredicateItemContext) -> Unit
+  exit_item : (EofCommittedPredicateItemContext) -> Unit
+}
+pub fn EofCommittedPredicateListener::new(antlr_dispatch? : Bool) -> Self
+pub fn EofCommittedPredicateListener::walk(Self, @moonantlr.RuleContext) -> Unit
+
+pub struct EofCommittedPredicateParser {
+  grammar : @moonantlr.Grammar
+}
+pub fn EofCommittedPredicateParser::new() -> Self raise @moonantlr.RuntimeError
+pub fn EofCommittedPredicateParser::parse_item(Self, String, predicate? : (Int32, Int32, @moonantlr.Token) -> Bool) -> EofCommittedPredicateItemContext raise @moonantlr.RuntimeError
+pub fn EofCommittedPredicateParser::parse_start(Self, String, predicate? : (Int32, Int32, @moonantlr.Token) -> Bool) -> EofCommittedPredicateStartContext raise @moonantlr.RuntimeError
+pub fn EofCommittedPredicateParser::recognize(Self, String, start_rule? : Int32, work_limit? : Int32, semantics? : @moonantlr.RuleSemantics, arguments? : Map[String, @json.Json], shared? : Map[String, @json.Json], prediction_mode? : @moonantlr.PredictionMode, report_prediction? : Bool, build_tree? : Bool, diagnostic? : (@moonantlr.Diagnostic) -> Unit, predicate? : (Int32, Int32, @moonantlr.Token) -> Bool) -> @moonantlr.DefaultParseResult raise @moonantlr.RuntimeError
+
+pub struct EofCommittedPredicateStartContext {
+  node : @moonantlr.RuleContext
+}
+pub fn EofCommittedPredicateStartContext::alternative(Self) -> String?
+pub fn EofCommittedPredicateStartContext::from_raw(@moonantlr.RuleContext) -> Self?
+pub fn EofCommittedPredicateStartContext::get_item(Self) -> Array[EofCommittedPredicateItemContext]
+pub fn EofCommittedPredicateStartContext::get_start(Self) -> Array[Self]
+pub fn EofCommittedPredicateStartContext::get_token_EOF(Self) -> Array[@moonantlr.Token]
+pub fn EofCommittedPredicateStartContext::raw(Self) -> @moonantlr.RuleContext
+
+pub(all) struct EofCommittedPredicateVisitor[T] {
+  terminal : (@moonantlr.Token) -> T
+  error : (@moonantlr.Token) -> T
+  visit_start : (EofCommittedPredicateStartContext, Array[T]) -> T
+  visit_item : (EofCommittedPredicateItemContext, Array[T]) -> T
+}
+pub fn[T] EofCommittedPredicateVisitor::new(terminal~ : (@moonantlr.Token) -> T, rule~ : (@moonantlr.RuleContext, Array[T]) -> T, error? : (@moonantlr.Token) -> T) -> Self[T]
+pub fn[T] EofCommittedPredicateVisitor::visit(Self[T], @moonantlr.RuleContext) -> T
+
+// Type aliases
+
+// Traits

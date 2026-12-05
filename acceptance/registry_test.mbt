@@ -1,4 +1,34 @@
 ///|
+test "registry EOF lexer competition and missing final item recovery" {
+  let grammar = @eoffinallist.grammar()
+  @debug.assert_eq(grammar.tokenize("a\nb").map(token => token.kind), [
+    1, 3, 2, -1,
+  ])
+  let parser = @eoffinallist.EofFinalListParser::new()
+  assert_eq(parser.parse_start("a\nb").raw().get_text(), "a\nb<EOF>")
+  let recovered = parser.recognize("a\n")
+  assert_eq(
+    recovered.tree.to_sexpr(),
+    "(start \"a\" \"\\n\" (error \"<missing LAST>\") <EOF>)",
+  )
+  assert_eq(recovered.diagnostics.length(), 1)
+}
+
+///|
+test "registry generated parser preserves committed predicate failure" {
+  let parser = @eofcommittedpredicate.EofCommittedPredicateParser::new()
+  let accepted = try {
+    ignore(parser.parse_start("a", predicate=(_, _, _) => false))
+    true
+  } catch {
+    _ => false
+  }
+  assert_false(accepted)
+  let recovered = parser.recognize("a", predicate=(_, _, _) => false)
+  assert_false(recovered.diagnostics.is_empty())
+}
+
+///|
 test "registry JSON and malformed JSON recovery" {
   let grammar = @json_grammar.grammar()
   assert_true(grammar.parse("{\"a\":1}").to_sexpr().contains("a"))

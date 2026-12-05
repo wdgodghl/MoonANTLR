@@ -1,0 +1,107 @@
+// Generated using `moon info`, DON'T EDIT IT
+package "wdgodghl/moonantlr/generated/recognition/eofparsernested"
+
+import {
+  "moonbitlang/core/json",
+  "wdgodghl/moonantlr",
+}
+
+// Values
+pub fn adaptive_decision_sites() -> Array[(Int32, Int32)]
+
+pub fn grammar() -> @moonantlr.Grammar raise @moonantlr.RuntimeError
+
+pub fn lexer_data() -> Array[Int32]
+
+pub fn parser_data() -> Array[Int32]
+
+// Errors
+
+// Types and methods
+pub struct EofParserNestedEndContext {
+  node : @moonantlr.RuleContext
+}
+pub fn EofParserNestedEndContext::alternative(Self) -> String?
+pub fn EofParserNestedEndContext::from_raw(@moonantlr.RuleContext) -> Self?
+pub fn EofParserNestedEndContext::get_end(Self) -> Array[Self]
+pub fn EofParserNestedEndContext::get_token_EOF(Self) -> Array[@moonantlr.Token]
+pub fn EofParserNestedEndContext::get_token_NL(Self) -> Array[@moonantlr.Token]
+pub fn EofParserNestedEndContext::raw(Self) -> @moonantlr.RuleContext
+
+pub struct EofParserNestedItemContext {
+  node : @moonantlr.RuleContext
+}
+pub fn EofParserNestedItemContext::alternative(Self) -> String?
+pub fn EofParserNestedItemContext::from_raw(@moonantlr.RuleContext) -> Self?
+pub fn EofParserNestedItemContext::get_end(Self) -> Array[EofParserNestedEndContext]
+pub fn EofParserNestedItemContext::get_item(Self) -> Array[Self]
+pub fn EofParserNestedItemContext::get_value(Self) -> Array[EofParserNestedValueContext]
+pub fn EofParserNestedItemContext::raw(Self) -> @moonantlr.RuleContext
+
+pub struct EofParserNestedLexer {
+  atn : @moonantlr.Atn
+}
+pub fn EofParserNestedLexer::new() -> Self raise @moonantlr.RuntimeError
+pub fn EofParserNestedLexer::tokenize(Self, String) -> Array[@moonantlr.Token] raise @moonantlr.RuntimeError
+
+pub(all) struct EofParserNestedListener {
+  antlr_dispatch : Bool
+  terminal : (@moonantlr.Token) -> Unit
+  error : (@moonantlr.Token) -> Unit
+  enter : (@moonantlr.RuleContext) -> Unit
+  exit : (@moonantlr.RuleContext) -> Unit
+  enter_start : (EofParserNestedStartContext) -> Unit
+  exit_start : (EofParserNestedStartContext) -> Unit
+  enter_item : (EofParserNestedItemContext) -> Unit
+  exit_item : (EofParserNestedItemContext) -> Unit
+  enter_value : (EofParserNestedValueContext) -> Unit
+  exit_value : (EofParserNestedValueContext) -> Unit
+  enter_end : (EofParserNestedEndContext) -> Unit
+  exit_end : (EofParserNestedEndContext) -> Unit
+}
+pub fn EofParserNestedListener::new(antlr_dispatch? : Bool) -> Self
+pub fn EofParserNestedListener::walk(Self, @moonantlr.RuleContext) -> Unit
+
+pub struct EofParserNestedParser {
+  grammar : @moonantlr.Grammar
+}
+pub fn EofParserNestedParser::new() -> Self raise @moonantlr.RuntimeError
+pub fn EofParserNestedParser::parse_end(Self, String) -> EofParserNestedEndContext raise @moonantlr.RuntimeError
+pub fn EofParserNestedParser::parse_item(Self, String) -> EofParserNestedItemContext raise @moonantlr.RuntimeError
+pub fn EofParserNestedParser::parse_start(Self, String) -> EofParserNestedStartContext raise @moonantlr.RuntimeError
+pub fn EofParserNestedParser::parse_value(Self, String) -> EofParserNestedValueContext raise @moonantlr.RuntimeError
+pub fn EofParserNestedParser::recognize(Self, String, start_rule? : Int32, work_limit? : Int32, semantics? : @moonantlr.RuleSemantics, arguments? : Map[String, @json.Json], shared? : Map[String, @json.Json], prediction_mode? : @moonantlr.PredictionMode, report_prediction? : Bool, build_tree? : Bool, diagnostic? : (@moonantlr.Diagnostic) -> Unit) -> @moonantlr.DefaultParseResult raise @moonantlr.RuntimeError
+
+pub struct EofParserNestedStartContext {
+  node : @moonantlr.RuleContext
+}
+pub fn EofParserNestedStartContext::alternative(Self) -> String?
+pub fn EofParserNestedStartContext::from_raw(@moonantlr.RuleContext) -> Self?
+pub fn EofParserNestedStartContext::get_item(Self) -> Array[EofParserNestedItemContext]
+pub fn EofParserNestedStartContext::get_start(Self) -> Array[Self]
+pub fn EofParserNestedStartContext::get_token_EOF(Self) -> Array[@moonantlr.Token]
+pub fn EofParserNestedStartContext::raw(Self) -> @moonantlr.RuleContext
+
+pub struct EofParserNestedValueContext {
+  node : @moonantlr.RuleContext
+}
+pub fn EofParserNestedValueContext::alternative(Self) -> String?
+pub fn EofParserNestedValueContext::from_raw(@moonantlr.RuleContext) -> Self?
+pub fn EofParserNestedValueContext::get_token_ID(Self) -> Array[@moonantlr.Token]
+pub fn EofParserNestedValueContext::get_value(Self) -> Array[Self]
+pub fn EofParserNestedValueContext::raw(Self) -> @moonantlr.RuleContext
+
+pub(all) struct EofParserNestedVisitor[T] {
+  terminal : (@moonantlr.Token) -> T
+  error : (@moonantlr.Token) -> T
+  visit_start : (EofParserNestedStartContext, Array[T]) -> T
+  visit_item : (EofParserNestedItemContext, Array[T]) -> T
+  visit_value : (EofParserNestedValueContext, Array[T]) -> T
+  visit_end : (EofParserNestedEndContext, Array[T]) -> T
+}
+pub fn[T] EofParserNestedVisitor::new(terminal~ : (@moonantlr.Token) -> T, rule~ : (@moonantlr.RuleContext, Array[T]) -> T, error? : (@moonantlr.Token) -> T) -> Self[T]
+pub fn[T] EofParserNestedVisitor::visit(Self[T], @moonantlr.RuleContext) -> T
+
+// Type aliases
+
+// Traits

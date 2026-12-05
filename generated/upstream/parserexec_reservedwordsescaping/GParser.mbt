@@ -109,6 +109,38 @@ pub fn GParser::new() -> GParser raise @runtime.RuntimeError {
 }
 
 ///|
+pub fn GParser::recognize(
+  self : GParser,
+  source : String,
+  start_rule~ : Int32 = 0,
+  work_limit~ : Int32 = 1_000_000,
+  semantics? : @runtime.RuleSemantics,
+  arguments~ : Map[String, Json] = Map([]),
+  shared~ : Map[String, Json] = Map([]),
+  prediction_mode~ : @runtime.PredictionMode = @runtime.LL,
+  report_prediction~ : Bool = false,
+  build_tree~ : Bool = true,
+  diagnostic? : (@runtime.Diagnostic) -> Unit,
+  predicate? : @runtime.ParserPredicate,
+  parser_action? : @runtime.ParserAction,
+) -> @runtime.DefaultParseResult raise @runtime.RuntimeError {
+  self.grammar.parse_default(
+    source,
+    start_rule~,
+    work_limit~,
+    semantics?,
+    arguments~,
+    shared~,
+    prediction_mode~,
+    report_prediction~,
+    build_tree~,
+    diagnostic?,
+    predicate?,
+    parser_action?,
+  )
+}
+
+///|
 pub struct GRootContext {
   node : @runtime.RuleContext
 }
@@ -135,7 +167,7 @@ pub fn GParser::parse_root(
   parser_action? : @runtime.ParserAction,
 ) -> GRootContext raise @runtime.RuntimeError {
   {
-    node: self.grammar.parse_context(
+    node: self.grammar.parse_generated(
       source,
       start_rule=0,
       predicate?,
@@ -191,7 +223,7 @@ pub fn GParser::parse_continue(
   parser_action? : @runtime.ParserAction,
 ) -> GContinueContext raise @runtime.RuntimeError {
   {
-    node: self.grammar.parse_context(
+    node: self.grammar.parse_generated(
       source,
       start_rule=1,
       predicate?,
@@ -362,7 +394,7 @@ pub fn GParser::parse_args(
   parser_action? : @runtime.ParserAction,
 ) -> GArgsContext raise @runtime.RuntimeError {
   {
-    node: self.grammar.parse_context(
+    node: self.grammar.parse_generated(
       source,
       start_rule=2,
       predicate?,
@@ -414,7 +446,7 @@ pub fn GParser::parse_for(
   parser_action? : @runtime.ParserAction,
 ) -> GForContext raise @runtime.RuntimeError {
   {
-    node: self.grammar.parse_context(
+    node: self.grammar.parse_generated(
       source,
       start_rule=3,
       predicate?,

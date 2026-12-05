@@ -1,0 +1,80 @@
+// Generated using `moon info`, DON'T EDIT IT
+package "wdgodghl/moonantlr/generated/recognition/eofparseralternative"
+
+import {
+  "moonbitlang/core/json",
+  "wdgodghl/moonantlr",
+}
+
+// Values
+pub fn adaptive_decision_sites() -> Array[(Int32, Int32)]
+
+pub fn grammar() -> @moonantlr.Grammar raise @moonantlr.RuntimeError
+
+pub fn lexer_data() -> Array[Int32]
+
+pub fn parser_data() -> Array[Int32]
+
+// Errors
+
+// Types and methods
+pub struct EofParserAlternativeItemContext {
+  node : @moonantlr.RuleContext
+}
+pub fn EofParserAlternativeItemContext::alternative(Self) -> String?
+pub fn EofParserAlternativeItemContext::from_raw(@moonantlr.RuleContext) -> Self?
+pub fn EofParserAlternativeItemContext::get_item(Self) -> Array[Self]
+pub fn EofParserAlternativeItemContext::get_token_EOF(Self) -> Array[@moonantlr.Token]
+pub fn EofParserAlternativeItemContext::get_token_ID(Self) -> Array[@moonantlr.Token]
+pub fn EofParserAlternativeItemContext::raw(Self) -> @moonantlr.RuleContext
+
+pub struct EofParserAlternativeLexer {
+  atn : @moonantlr.Atn
+}
+pub fn EofParserAlternativeLexer::new() -> Self raise @moonantlr.RuntimeError
+pub fn EofParserAlternativeLexer::tokenize(Self, String) -> Array[@moonantlr.Token] raise @moonantlr.RuntimeError
+
+pub(all) struct EofParserAlternativeListener {
+  antlr_dispatch : Bool
+  terminal : (@moonantlr.Token) -> Unit
+  error : (@moonantlr.Token) -> Unit
+  enter : (@moonantlr.RuleContext) -> Unit
+  exit : (@moonantlr.RuleContext) -> Unit
+  enter_start : (EofParserAlternativeStartContext) -> Unit
+  exit_start : (EofParserAlternativeStartContext) -> Unit
+  enter_item : (EofParserAlternativeItemContext) -> Unit
+  exit_item : (EofParserAlternativeItemContext) -> Unit
+}
+pub fn EofParserAlternativeListener::new(antlr_dispatch? : Bool) -> Self
+pub fn EofParserAlternativeListener::walk(Self, @moonantlr.RuleContext) -> Unit
+
+pub struct EofParserAlternativeParser {
+  grammar : @moonantlr.Grammar
+}
+pub fn EofParserAlternativeParser::new() -> Self raise @moonantlr.RuntimeError
+pub fn EofParserAlternativeParser::parse_item(Self, String) -> EofParserAlternativeItemContext raise @moonantlr.RuntimeError
+pub fn EofParserAlternativeParser::parse_start(Self, String) -> EofParserAlternativeStartContext raise @moonantlr.RuntimeError
+pub fn EofParserAlternativeParser::recognize(Self, String, start_rule? : Int32, work_limit? : Int32, semantics? : @moonantlr.RuleSemantics, arguments? : Map[String, @json.Json], shared? : Map[String, @json.Json], prediction_mode? : @moonantlr.PredictionMode, report_prediction? : Bool, build_tree? : Bool, diagnostic? : (@moonantlr.Diagnostic) -> Unit) -> @moonantlr.DefaultParseResult raise @moonantlr.RuntimeError
+
+pub struct EofParserAlternativeStartContext {
+  node : @moonantlr.RuleContext
+}
+pub fn EofParserAlternativeStartContext::alternative(Self) -> String?
+pub fn EofParserAlternativeStartContext::from_raw(@moonantlr.RuleContext) -> Self?
+pub fn EofParserAlternativeStartContext::get_item(Self) -> Array[EofParserAlternativeItemContext]
+pub fn EofParserAlternativeStartContext::get_start(Self) -> Array[Self]
+pub fn EofParserAlternativeStartContext::get_token_EOF(Self) -> Array[@moonantlr.Token]
+pub fn EofParserAlternativeStartContext::raw(Self) -> @moonantlr.RuleContext
+
+pub(all) struct EofParserAlternativeVisitor[T] {
+  terminal : (@moonantlr.Token) -> T
+  error : (@moonantlr.Token) -> T
+  visit_start : (EofParserAlternativeStartContext, Array[T]) -> T
+  visit_item : (EofParserAlternativeItemContext, Array[T]) -> T
+}
+pub fn[T] EofParserAlternativeVisitor::new(terminal~ : (@moonantlr.Token) -> T, rule~ : (@moonantlr.RuleContext, Array[T]) -> T, error? : (@moonantlr.Token) -> T) -> Self[T]
+pub fn[T] EofParserAlternativeVisitor::visit(Self[T], @moonantlr.RuleContext) -> T
+
+// Type aliases
+
+// Traits

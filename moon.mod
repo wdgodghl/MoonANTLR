@@ -15,7 +15,7 @@ import {
   "moonbitlang/x@0.5.7",
 }
 
-version = "0.2.2"
+version = "0.2.3"
 
 readme = "README.md"
 

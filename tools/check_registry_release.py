@@ -53,13 +53,14 @@ def verify(version, output):
             if installed.resolve().is_relative_to(ROOT):
                 raise ValueError("Installed dependency resolves to checkout source instead of the registry")
             report["targets"] = {}
+            required_tests = len(re.findall(r'^test\s+"', (ROOT / "acceptance/registry_test.mbt").read_text(), re.M))
             for target in TARGETS:
                 text = run(["moon", "test", "--target", target, "--deny-warn"], project, directory, "registry-" + target)
                 counts = re.findall(r"Total tests: (\d+), passed: (\d+), failed: (\d+)", text)
                 if len(counts) != 1:
                     raise ValueError("Missing registry execution summary for " + target)
                 total, passed, failed = map(int, counts[0])
-                if total != passed or total != 6 or failed:
+                if total != passed or total != required_tests or failed:
                     raise ValueError("Registry acceptance cases were not all executed")
                 report["targets"][target] = {"total": total, "passed": passed, "failed": failed}
             # This is the ZIP downloaded by Moon's registry client, not `moon

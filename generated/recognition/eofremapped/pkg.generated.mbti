@@ -1,0 +1,66 @@
+// Generated using `moon info`, DON'T EDIT IT
+package "wdgodghl/moonantlr/generated/recognition/eofremapped"
+
+import {
+  "moonbitlang/core/json",
+  "wdgodghl/moonantlr",
+}
+
+// Values
+pub fn adaptive_decision_sites() -> Array[(Int32, Int32)]
+
+pub fn grammar() -> @moonantlr.Grammar raise @moonantlr.RuntimeError
+
+pub fn lexer_data() -> Array[Int32]
+
+pub fn parser_data() -> Array[Int32]
+
+// Errors
+
+// Types and methods
+pub struct EofRemappedLexer {
+  atn : @moonantlr.Atn
+}
+pub fn EofRemappedLexer::new() -> Self raise @moonantlr.RuntimeError
+pub fn EofRemappedLexer::tokenize(Self, String) -> Array[@moonantlr.Token] raise @moonantlr.RuntimeError
+
+pub(all) struct EofRemappedListener {
+  antlr_dispatch : Bool
+  terminal : (@moonantlr.Token) -> Unit
+  error : (@moonantlr.Token) -> Unit
+  enter : (@moonantlr.RuleContext) -> Unit
+  exit : (@moonantlr.RuleContext) -> Unit
+  enter_start : (EofRemappedStartContext) -> Unit
+  exit_start : (EofRemappedStartContext) -> Unit
+}
+pub fn EofRemappedListener::new(antlr_dispatch? : Bool) -> Self
+pub fn EofRemappedListener::walk(Self, @moonantlr.RuleContext) -> Unit
+
+pub struct EofRemappedParser {
+  grammar : @moonantlr.Grammar
+}
+pub fn EofRemappedParser::new() -> Self raise @moonantlr.RuntimeError
+pub fn EofRemappedParser::parse_start(Self, String) -> EofRemappedStartContext raise @moonantlr.RuntimeError
+pub fn EofRemappedParser::recognize(Self, String, start_rule? : Int32, work_limit? : Int32, semantics? : @moonantlr.RuleSemantics, arguments? : Map[String, @json.Json], shared? : Map[String, @json.Json], prediction_mode? : @moonantlr.PredictionMode, report_prediction? : Bool, build_tree? : Bool, diagnostic? : (@moonantlr.Diagnostic) -> Unit) -> @moonantlr.DefaultParseResult raise @moonantlr.RuntimeError
+
+pub struct EofRemappedStartContext {
+  node : @moonantlr.RuleContext
+}
+pub fn EofRemappedStartContext::alternative(Self) -> String?
+pub fn EofRemappedStartContext::from_raw(@moonantlr.RuleContext) -> Self?
+pub fn EofRemappedStartContext::get_start(Self) -> Array[Self]
+pub fn EofRemappedStartContext::get_token_EOF(Self) -> Array[@moonantlr.Token]
+pub fn EofRemappedStartContext::get_token_ITEM(Self) -> Array[@moonantlr.Token]
+pub fn EofRemappedStartContext::raw(Self) -> @moonantlr.RuleContext
+
+pub(all) struct EofRemappedVisitor[T] {
+  terminal : (@moonantlr.Token) -> T
+  error : (@moonantlr.Token) -> T
+  visit_start : (EofRemappedStartContext, Array[T]) -> T
+}
+pub fn[T] EofRemappedVisitor::new(terminal~ : (@moonantlr.Token) -> T, rule~ : (@moonantlr.RuleContext, Array[T]) -> T, error? : (@moonantlr.Token) -> T) -> Self[T]
+pub fn[T] EofRemappedVisitor::visit(Self[T], @moonantlr.RuleContext) -> T
+
+// Type aliases
+
+// Traits

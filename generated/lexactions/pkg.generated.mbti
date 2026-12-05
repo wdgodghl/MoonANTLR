@@ -2,6 +2,7 @@
 package "wdgodghl/moonantlr/generated/lexactions"
 
 import {
+  "moonbitlang/core/json",
   "wdgodghl/moonantlr",
 }
 
@@ -62,6 +63,7 @@ pub struct LexActionsParser {
 pub fn LexActionsParser::new() -> Self raise @moonantlr.RuntimeError
 pub fn LexActionsParser::parse_document(Self, String, lexer_action? : (@moonantlr.LexerActionEvent, String) -> Unit raise @moonantlr.RuntimeError) -> LexActionsDocumentContext raise @moonantlr.RuntimeError
 pub fn LexActionsParser::parse_unit(Self, String, lexer_action? : (@moonantlr.LexerActionEvent, String) -> Unit raise @moonantlr.RuntimeError) -> LexActionsUnitContext raise @moonantlr.RuntimeError
+pub fn LexActionsParser::recognize(Self, String, start_rule? : Int32, work_limit? : Int32, semantics? : @moonantlr.RuleSemantics, arguments? : Map[String, @json.Json], shared? : Map[String, @json.Json], prediction_mode? : @moonantlr.PredictionMode, report_prediction? : Bool, build_tree? : Bool, diagnostic? : (@moonantlr.Diagnostic) -> Unit, lexer_action? : (@moonantlr.LexerActionEvent, String) -> Unit raise @moonantlr.RuntimeError) -> @moonantlr.DefaultParseResult raise @moonantlr.RuntimeError
 
 pub struct LexActionsUnitContext {
   node : @moonantlr.RuleContext

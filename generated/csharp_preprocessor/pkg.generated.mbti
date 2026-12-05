@@ -2,6 +2,7 @@
 package "wdgodghl/moonantlr/generated/csharp_preprocessor"
 
 import {
+  "moonbitlang/core/json",
   "wdgodghl/moonantlr",
 }
 
@@ -42,6 +43,7 @@ pub fn CSharpPreprocessorParser::new() -> Self raise @moonantlr.RuntimeError
 pub fn CSharpPreprocessorParser::parse_directive_new_line_or_sharp(Self, String, parser_action? : (@moonantlr.ParserActionEvent) -> Unit) -> CSharpPreprocessorParserDirective_new_line_or_sharpContext raise @moonantlr.RuntimeError
 pub fn CSharpPreprocessorParser::parse_preprocessor_directive(Self, String, parser_action? : (@moonantlr.ParserActionEvent) -> Unit) -> CSharpPreprocessorParserPreprocessor_directiveContext raise @moonantlr.RuntimeError
 pub fn CSharpPreprocessorParser::parse_preprocessor_expression(Self, String, parser_action? : (@moonantlr.ParserActionEvent) -> Unit) -> CSharpPreprocessorParserPreprocessor_expressionContext raise @moonantlr.RuntimeError
+pub fn CSharpPreprocessorParser::recognize(Self, String, start_rule? : Int32, work_limit? : Int32, semantics? : @moonantlr.RuleSemantics, arguments? : Map[String, @json.Json], shared? : Map[String, @json.Json], prediction_mode? : @moonantlr.PredictionMode, report_prediction? : Bool, build_tree? : Bool, diagnostic? : (@moonantlr.Diagnostic) -> Unit, parser_action? : (@moonantlr.ParserActionEvent) -> Unit) -> @moonantlr.DefaultParseResult raise @moonantlr.RuntimeError
 
 pub struct CSharpPreprocessorParserDirective_new_line_or_sharpContext {
   node : @moonantlr.RuleContext

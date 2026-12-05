@@ -59,6 +59,17 @@ let right = first_value.label_right()[0]
 Each `parse_<rule>` entry checks the complete input. It returns that rule's
 context, and raises `RuntimeError` for invalid input. This differs from ANTLR
 entry methods that may accept a prefix when the rule omits EOF.
+These strict entries use committed ANTLR decisions in an implicit `entry EOF`
+calling context. They do not backtrack after a predicate failure. As before,
+ParserAction callbacks are published only after the complete parse succeeds;
+use `recognize` for immediate actions and failed/recovered path observations.
+
+`parser.recognize(source, start_rule=...)` calls one rule with ANTLR prefix and
+default recovery semantics. It returns `DefaultParseResult`: the context,
+nullable attribute frame, error-node tree, remaining token, diagnostics and
+prediction observations. It accepts `semantics`, `arguments`, `shared`,
+prediction mode, tree-building, diagnostic and applicable host callbacks.
+Use the typed context's `from_raw(result.context)` to access its labels.
 
 - `get_<rule>()` returns typed direct child rules.
 - `get_token_<NAME>()` returns direct tokens; literals use `literal_<type>`.
@@ -99,10 +110,11 @@ demonstrate evaluation and traversal without parsing tree strings.
 
 ## Compatibility
 
-This is the first native target implementation. It supports action-free
-grammars, typed direct-child access, element/list labels, alternative labels,
-direct left recursion and generated traversal. Full upstream conformance is
-still under development.
+The target retains host-code sites and typed metadata; host bodies require
+explicit MoonBit bindings. The original 357 official descriptors, extended
+differences and generated recognizer regressions run in all four targets.
+Finite evidence is not a formal proof for arbitrary unknown grammars.
+The submission-to-evidence mapping is in `SUBMISSION_AUDIT.md`.
 
 For grammars containing Parser predicates, generated parse methods accept
 `predicate=(rule, index, lookahead) => Bool`. Use `true` to enable that path

@@ -1,0 +1,93 @@
+// Generated using `moon info`, DON'T EDIT IT
+package "wdgodghl/moonantlr/generated/recognition/eofparserfollowing"
+
+import {
+  "moonbitlang/core/json",
+  "wdgodghl/moonantlr",
+}
+
+// Values
+pub fn adaptive_decision_sites() -> Array[(Int32, Int32)]
+
+pub fn grammar() -> @moonantlr.Grammar raise @moonantlr.RuntimeError
+
+pub fn lexer_data() -> Array[Int32]
+
+pub fn parser_data() -> Array[Int32]
+
+// Errors
+
+// Types and methods
+pub struct EofParserFollowingItemContext {
+  node : @moonantlr.RuleContext
+}
+pub fn EofParserFollowingItemContext::alternative(Self) -> String?
+pub fn EofParserFollowingItemContext::from_raw(@moonantlr.RuleContext) -> Self?
+pub fn EofParserFollowingItemContext::get_item(Self) -> Array[Self]
+pub fn EofParserFollowingItemContext::get_token_ID(Self) -> Array[@moonantlr.Token]
+pub fn EofParserFollowingItemContext::raw(Self) -> @moonantlr.RuleContext
+
+pub struct EofParserFollowingLastContext {
+  node : @moonantlr.RuleContext
+}
+pub fn EofParserFollowingLastContext::alternative(Self) -> String?
+pub fn EofParserFollowingLastContext::from_raw(@moonantlr.RuleContext) -> Self?
+pub fn EofParserFollowingLastContext::get_last(Self) -> Array[Self]
+pub fn EofParserFollowingLastContext::get_token_EOF(Self) -> Array[@moonantlr.Token]
+pub fn EofParserFollowingLastContext::get_token_ID(Self) -> Array[@moonantlr.Token]
+pub fn EofParserFollowingLastContext::raw(Self) -> @moonantlr.RuleContext
+
+pub struct EofParserFollowingLexer {
+  atn : @moonantlr.Atn
+}
+pub fn EofParserFollowingLexer::new() -> Self raise @moonantlr.RuntimeError
+pub fn EofParserFollowingLexer::tokenize(Self, String) -> Array[@moonantlr.Token] raise @moonantlr.RuntimeError
+
+pub(all) struct EofParserFollowingListener {
+  antlr_dispatch : Bool
+  terminal : (@moonantlr.Token) -> Unit
+  error : (@moonantlr.Token) -> Unit
+  enter : (@moonantlr.RuleContext) -> Unit
+  exit : (@moonantlr.RuleContext) -> Unit
+  enter_start : (EofParserFollowingStartContext) -> Unit
+  exit_start : (EofParserFollowingStartContext) -> Unit
+  enter_item : (EofParserFollowingItemContext) -> Unit
+  exit_item : (EofParserFollowingItemContext) -> Unit
+  enter_last : (EofParserFollowingLastContext) -> Unit
+  exit_last : (EofParserFollowingLastContext) -> Unit
+}
+pub fn EofParserFollowingListener::new(antlr_dispatch? : Bool) -> Self
+pub fn EofParserFollowingListener::walk(Self, @moonantlr.RuleContext) -> Unit
+
+pub struct EofParserFollowingParser {
+  grammar : @moonantlr.Grammar
+}
+pub fn EofParserFollowingParser::new() -> Self raise @moonantlr.RuntimeError
+pub fn EofParserFollowingParser::parse_item(Self, String) -> EofParserFollowingItemContext raise @moonantlr.RuntimeError
+pub fn EofParserFollowingParser::parse_last(Self, String) -> EofParserFollowingLastContext raise @moonantlr.RuntimeError
+pub fn EofParserFollowingParser::parse_start(Self, String) -> EofParserFollowingStartContext raise @moonantlr.RuntimeError
+pub fn EofParserFollowingParser::recognize(Self, String, start_rule? : Int32, work_limit? : Int32, semantics? : @moonantlr.RuleSemantics, arguments? : Map[String, @json.Json], shared? : Map[String, @json.Json], prediction_mode? : @moonantlr.PredictionMode, report_prediction? : Bool, build_tree? : Bool, diagnostic? : (@moonantlr.Diagnostic) -> Unit) -> @moonantlr.DefaultParseResult raise @moonantlr.RuntimeError
+
+pub struct EofParserFollowingStartContext {
+  node : @moonantlr.RuleContext
+}
+pub fn EofParserFollowingStartContext::alternative(Self) -> String?
+pub fn EofParserFollowingStartContext::from_raw(@moonantlr.RuleContext) -> Self?
+pub fn EofParserFollowingStartContext::get_item(Self) -> Array[EofParserFollowingItemContext]
+pub fn EofParserFollowingStartContext::get_last(Self) -> Array[EofParserFollowingLastContext]
+pub fn EofParserFollowingStartContext::get_start(Self) -> Array[Self]
+pub fn EofParserFollowingStartContext::raw(Self) -> @moonantlr.RuleContext
+
+pub(all) struct EofParserFollowingVisitor[T] {
+  terminal : (@moonantlr.Token) -> T
+  error : (@moonantlr.Token) -> T
+  visit_start : (EofParserFollowingStartContext, Array[T]) -> T
+  visit_item : (EofParserFollowingItemContext, Array[T]) -> T
+  visit_last : (EofParserFollowingLastContext, Array[T]) -> T
+}
+pub fn[T] EofParserFollowingVisitor::new(terminal~ : (@moonantlr.Token) -> T, rule~ : (@moonantlr.RuleContext, Array[T]) -> T, error? : (@moonantlr.Token) -> T) -> Self[T]
+pub fn[T] EofParserFollowingVisitor::visit(Self[T], @moonantlr.RuleContext) -> T
+
+// Type aliases
+
+// Traits

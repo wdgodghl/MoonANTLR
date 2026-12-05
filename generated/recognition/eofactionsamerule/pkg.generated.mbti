@@ -1,0 +1,70 @@
+// Generated using `moon info`, DON'T EDIT IT
+package "wdgodghl/moonantlr/generated/recognition/eofactionsamerule"
+
+import {
+  "moonbitlang/core/json",
+  "wdgodghl/moonantlr",
+}
+
+// Values
+pub fn adaptive_decision_sites() -> Array[(Int32, Int32)]
+
+pub fn grammar() -> @moonantlr.Grammar raise @moonantlr.RuntimeError
+
+pub fn lexer_action_sources() -> Array[(Int32, Int32, String)]
+
+pub fn lexer_data() -> Array[Int32]
+
+pub fn lexer_rule_names() -> Array[String]
+
+pub fn parser_data() -> Array[Int32]
+
+// Errors
+
+// Types and methods
+pub struct EofActionSameRuleLexer {
+  atn : @moonantlr.Atn
+}
+pub fn EofActionSameRuleLexer::new() -> Self raise @moonantlr.RuntimeError
+pub fn EofActionSameRuleLexer::tokenize(Self, String, lexer_action? : (@moonantlr.LexerActionEvent, String) -> Unit raise @moonantlr.RuntimeError) -> Array[@moonantlr.Token] raise @moonantlr.RuntimeError
+
+pub(all) struct EofActionSameRuleListener {
+  antlr_dispatch : Bool
+  terminal : (@moonantlr.Token) -> Unit
+  error : (@moonantlr.Token) -> Unit
+  enter : (@moonantlr.RuleContext) -> Unit
+  exit : (@moonantlr.RuleContext) -> Unit
+  enter_start : (EofActionSameRuleStartContext) -> Unit
+  exit_start : (EofActionSameRuleStartContext) -> Unit
+}
+pub fn EofActionSameRuleListener::new(antlr_dispatch? : Bool) -> Self
+pub fn EofActionSameRuleListener::walk(Self, @moonantlr.RuleContext) -> Unit
+
+pub struct EofActionSameRuleParser {
+  grammar : @moonantlr.Grammar
+}
+pub fn EofActionSameRuleParser::new() -> Self raise @moonantlr.RuntimeError
+pub fn EofActionSameRuleParser::parse_start(Self, String, lexer_action? : (@moonantlr.LexerActionEvent, String) -> Unit raise @moonantlr.RuntimeError) -> EofActionSameRuleStartContext raise @moonantlr.RuntimeError
+pub fn EofActionSameRuleParser::recognize(Self, String, start_rule? : Int32, work_limit? : Int32, semantics? : @moonantlr.RuleSemantics, arguments? : Map[String, @json.Json], shared? : Map[String, @json.Json], prediction_mode? : @moonantlr.PredictionMode, report_prediction? : Bool, build_tree? : Bool, diagnostic? : (@moonantlr.Diagnostic) -> Unit, lexer_action? : (@moonantlr.LexerActionEvent, String) -> Unit raise @moonantlr.RuntimeError) -> @moonantlr.DefaultParseResult raise @moonantlr.RuntimeError
+
+pub struct EofActionSameRuleStartContext {
+  node : @moonantlr.RuleContext
+}
+pub fn EofActionSameRuleStartContext::alternative(Self) -> String?
+pub fn EofActionSameRuleStartContext::from_raw(@moonantlr.RuleContext) -> Self?
+pub fn EofActionSameRuleStartContext::get_start(Self) -> Array[Self]
+pub fn EofActionSameRuleStartContext::get_token_EOF(Self) -> Array[@moonantlr.Token]
+pub fn EofActionSameRuleStartContext::get_token_WORD(Self) -> Array[@moonantlr.Token]
+pub fn EofActionSameRuleStartContext::raw(Self) -> @moonantlr.RuleContext
+
+pub(all) struct EofActionSameRuleVisitor[T] {
+  terminal : (@moonantlr.Token) -> T
+  error : (@moonantlr.Token) -> T
+  visit_start : (EofActionSameRuleStartContext, Array[T]) -> T
+}
+pub fn[T] EofActionSameRuleVisitor::new(terminal~ : (@moonantlr.Token) -> T, rule~ : (@moonantlr.RuleContext, Array[T]) -> T, error? : (@moonantlr.Token) -> T) -> Self[T]
+pub fn[T] EofActionSameRuleVisitor::visit(Self[T], @moonantlr.RuleContext) -> T
+
+// Type aliases
+
+// Traits

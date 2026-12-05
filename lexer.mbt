@@ -215,7 +215,17 @@ fn lex_match(
         match best {
           None => best = Some(cfg)
           Some(old) =>
-            if cfg.pos > old.pos || (cfg.pos == old.pos && cfg.root < old.root) {
+            // LexerATNSimulator captures a new accept state after an EOF reach,
+            // even though EOF does not advance the character stream. Rule order
+            // only breaks ties within the same reach, not across that boundary.
+            if cfg.pos > old.pos ||
+              (
+                cfg.pos == old.pos &&
+                (
+                  (cfg.matched_eof && !old.matched_eof) ||
+                  (cfg.matched_eof == old.matched_eof && cfg.root < old.root)
+                )
+              ) {
               best = Some(cfg)
             }
         }

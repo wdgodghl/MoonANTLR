@@ -2,6 +2,7 @@
 package "wdgodghl/moonantlr/generated/upstream/parserexec_ififelsegreedybinding1"
 
 import {
+  "moonbitlang/core/json",
   "wdgodghl/moonantlr",
 }
 
@@ -62,6 +63,7 @@ pub fn TParser::new() -> Self raise @moonantlr.RuntimeError
 pub fn TParser::parse_ifStatement(Self, String, parser_action? : (@moonantlr.ParserActionEvent) -> Unit) -> TIfStatementContext raise @moonantlr.RuntimeError
 pub fn TParser::parse_start(Self, String, parser_action? : (@moonantlr.ParserActionEvent) -> Unit) -> TStartContext raise @moonantlr.RuntimeError
 pub fn TParser::parse_statement(Self, String, parser_action? : (@moonantlr.ParserActionEvent) -> Unit) -> TStatementContext raise @moonantlr.RuntimeError
+pub fn TParser::recognize(Self, String, start_rule? : Int32, work_limit? : Int32, semantics? : @moonantlr.RuleSemantics, arguments? : Map[String, @json.Json], shared? : Map[String, @json.Json], prediction_mode? : @moonantlr.PredictionMode, report_prediction? : Bool, build_tree? : Bool, diagnostic? : (@moonantlr.Diagnostic) -> Unit, parser_action? : (@moonantlr.ParserActionEvent) -> Unit) -> @moonantlr.DefaultParseResult raise @moonantlr.RuntimeError
 
 pub struct TStartContext {
   node : @moonantlr.RuleContext

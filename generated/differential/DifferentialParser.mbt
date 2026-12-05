@@ -93,6 +93,34 @@ pub fn DifferentialParser::new() -> DifferentialParser raise @runtime.RuntimeErr
 }
 
 ///|
+pub fn DifferentialParser::recognize(
+  self : DifferentialParser,
+  source : String,
+  start_rule~ : Int32 = 0,
+  work_limit~ : Int32 = 1_000_000,
+  semantics? : @runtime.RuleSemantics,
+  arguments~ : Map[String, Json] = Map([]),
+  shared~ : Map[String, Json] = Map([]),
+  prediction_mode~ : @runtime.PredictionMode = @runtime.LL,
+  report_prediction~ : Bool = false,
+  build_tree~ : Bool = true,
+  diagnostic? : (@runtime.Diagnostic) -> Unit,
+) -> @runtime.DefaultParseResult raise @runtime.RuntimeError {
+  self.grammar.parse_default(
+    source,
+    start_rule~,
+    work_limit~,
+    semantics?,
+    arguments~,
+    shared~,
+    prediction_mode~,
+    report_prediction~,
+    build_tree~,
+    diagnostic?,
+  )
+}
+
+///|
 pub struct DifferentialDocumentContext {
   node : @runtime.RuleContext
 }
@@ -120,7 +148,7 @@ pub fn DifferentialParser::parse_document(
   self : DifferentialParser,
   source : String,
 ) -> DifferentialDocumentContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=0), }
+  { node: self.grammar.parse_generated(source, start_rule=0), }
 }
 
 ///|
@@ -184,7 +212,7 @@ pub fn DifferentialParser::parse_expression(
   self : DifferentialParser,
   source : String,
 ) -> DifferentialExpressionContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=1), }
+  { node: self.grammar.parse_generated(source, start_rule=1), }
 }
 
 ///|
@@ -295,7 +323,7 @@ pub fn DifferentialParser::parse_choice(
   self : DifferentialParser,
   source : String,
 ) -> DifferentialChoiceContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=2), }
+  { node: self.grammar.parse_generated(source, start_rule=2), }
 }
 
 ///|
@@ -376,7 +404,7 @@ pub fn DifferentialParser::parse_item(
   self : DifferentialParser,
   source : String,
 ) -> DifferentialItemContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=3), }
+  { node: self.grammar.parse_generated(source, start_rule=3), }
 }
 
 ///|
@@ -436,7 +464,7 @@ pub fn DifferentialParser::parse_nullable(
   self : DifferentialParser,
   source : String,
 ) -> DifferentialNullableContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=4), }
+  { node: self.grammar.parse_generated(source, start_rule=4), }
 }
 
 ///|
@@ -512,7 +540,7 @@ pub fn DifferentialParser::parse_maybe(
   self : DifferentialParser,
   source : String,
 ) -> DifferentialMaybeContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=5), }
+  { node: self.grammar.parse_generated(source, start_rule=5), }
 }
 
 ///|
@@ -565,7 +593,7 @@ pub fn DifferentialParser::parse_following(
   self : DifferentialParser,
   source : String,
 ) -> DifferentialFollowingContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=6), }
+  { node: self.grammar.parse_generated(source, start_rule=6), }
 }
 
 ///|
@@ -641,7 +669,7 @@ pub fn DifferentialParser::parse_prefix(
   self : DifferentialParser,
   source : String,
 ) -> DifferentialPrefixContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=7), }
+  { node: self.grammar.parse_generated(source, start_rule=7), }
 }
 
 ///|
@@ -701,7 +729,7 @@ pub fn DifferentialParser::parse_ambiguous(
   self : DifferentialParser,
   source : String,
 ) -> DifferentialAmbiguousContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=8), }
+  { node: self.grammar.parse_generated(source, start_rule=8), }
 }
 
 ///|
@@ -770,7 +798,7 @@ pub fn DifferentialParser::parse_first(
   self : DifferentialParser,
   source : String,
 ) -> DifferentialFirstContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=9), }
+  { node: self.grammar.parse_generated(source, start_rule=9), }
 }
 
 ///|
@@ -823,7 +851,7 @@ pub fn DifferentialParser::parse_second(
   self : DifferentialParser,
   source : String,
 ) -> DifferentialSecondContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=10), }
+  { node: self.grammar.parse_generated(source, start_rule=10), }
 }
 
 ///|
@@ -876,7 +904,7 @@ pub fn DifferentialParser::parse_reluctant(
   self : DifferentialParser,
   source : String,
 ) -> DifferentialReluctantContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=11), }
+  { node: self.grammar.parse_generated(source, start_rule=11), }
 }
 
 ///|
@@ -952,7 +980,7 @@ pub fn DifferentialParser::parse_contexts(
   self : DifferentialParser,
   source : String,
 ) -> DifferentialContextsContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=12), }
+  { node: self.grammar.parse_generated(source, start_rule=12), }
 }
 
 ///|
@@ -1035,7 +1063,7 @@ pub fn DifferentialParser::parse_inner(
   self : DifferentialParser,
   source : String,
 ) -> DifferentialInnerContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=13), }
+  { node: self.grammar.parse_generated(source, start_rule=13), }
 }
 
 ///|

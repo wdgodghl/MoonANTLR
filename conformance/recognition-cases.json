@@ -1,0 +1,130 @@
+[
+  {
+    "name": "EofFinalList",
+    "grammar": "start: (ITEM NL)* LAST EOF; ITEM: [a-z]+; LAST: [a-z]+ EOF; NL: '\\n';",
+    "inputs": ["a", "a\nb", "a\nb\nc", "", "a\n", "a\nb\n", "a!", "a\n!"]
+  },
+  {
+    "name": "EofReversed",
+    "grammar": "start: (ITEM NL)* LAST EOF; LAST: [a-z]+ EOF; ITEM: [a-z]+; NL: '\\n';",
+    "inputs": ["a", "a\nb", "a\nb\nc", "a\n"]
+  },
+  {
+    "name": "EofSkipped",
+    "grammar": "start: (ITEM NL)* LAST EOF; ITEM: [a-z]+; LAST: [a-z]+ EOF; NL: '\\r'? '\\n'; WS: [ \\t]+ -> skip;",
+    "inputs": ["a", "a\nb", " a\r\n\tb", "a\nb ", "a\r\n"]
+  },
+  {
+    "name": "EofHidden",
+    "grammar": "start: (ITEM NL)* LAST EOF; ITEM: [a-z]+; LAST: [a-z]+ EOF; NL: '\\n'; WS: [ \\t]+ -> channel(HIDDEN);",
+    "inputs": ["a", "a\nb", " a\n\tb", "a\nb "]
+  },
+  {
+    "name": "EofFragment",
+    "grammar": "start: (ITEM NL)* LAST EOF; ITEM: WORD; LAST: WORD END; fragment WORD: [a-z]+; fragment END: EOF; NL: '\\n';",
+    "inputs": ["a", "abc\ndef", "a\nb\nc", "a\n"]
+  },
+  {
+    "name": "EofReluctant",
+    "grammar": "start: (ITEM NL)* LAST EOF; ITEM: [a-z]+; LAST: [a-z]+? EOF; NL: '\\n';",
+    "inputs": ["a", "abc", "abc\ndef", "a\n"]
+  },
+  {
+    "name": "EofOptional",
+    "grammar": "start: A EOF; B: 'a'; A: 'a' EOF?;",
+    "inputs": ["a", "aa", "", "b"]
+  },
+  {
+    "name": "EofOptionalReluctant",
+    "grammar": "start: (A | B)+ EOF; B: 'a'; A: 'a' EOF??;",
+    "inputs": ["a", "aa", "aaa", ""]
+  },
+  {
+    "name": "EofEqualPriority",
+    "grammar": "start: A EOF; B: 'a'; A: 'a' EOF; C: 'a' EOF;",
+    "inputs": ["a", "aa", ""]
+  },
+  {
+    "name": "EofRepeated",
+    "grammar": "start: A EOF; B: 'a'; A: 'a' EOF EOF;",
+    "inputs": ["a", "aa", ""]
+  },
+  {
+    "name": "EofRemapped",
+    "grammar": "start: ITEM+ EOF; ITEM: [a-z]+; LAST: [a-z]+ EOF -> type(ITEM); WS: [ \\t]+ -> skip;",
+    "inputs": ["a", "ab cd", "a ", ""]
+  },
+  {
+    "name": "EofNegated",
+    "grammar": "start: (ITEM NL)* LAST EOF; ITEM: ~[\\r\\n]+; LAST: ~[\\r\\n]+ EOF; NL: '\\r'? '\\n';",
+    "inputs": ["a", "中文😀", "a\r\n中文😀", "a\n", "a\nb\nc"]
+  },
+  {
+    "name": "EofParserItem",
+    "grammar": "start: item+ EOF; item: ID NL | ID EOF; ID: [a-z]+; NL: '\\n'; WS: [ \\t]+ -> skip;",
+    "inputs": ["a", "a\nb", "a\nb\n", "a\nb\nc", "", "a b"]
+  },
+  {
+    "name": "EofParserFollowing",
+    "grammar": "start: item* last; item: ID; last: ID EOF; ID: [a-z]+; WS: [ \\t]+ -> skip;",
+    "inputs": ["a", "a b", "a b c", "", "a!"]
+  },
+  {
+    "name": "EofParserShared",
+    "grammar": "start: item+ EOF; item: ID ID | ID EOF; ID: [a-z]+; WS: [ \\t]+ -> skip;",
+    "inputs": ["a", "a b", "a b c", "a b c d e", ""]
+  },
+  {
+    "name": "EofParserNested",
+    "grammar": "start: item+ EOF; item: value end; value: ID+; end: NL | EOF; ID: [a-z]+; NL: '\\n'; WS: [ \\t]+ -> skip;",
+    "inputs": ["a", "a b\nc", "a\nb c", "a b\nc d", "a\n", ""]
+  },
+  {
+    "name": "EofParserRecursion",
+    "grammar": "start: (value NL)* value EOF; value: value ID | ID; ID: [a-z]+; NL: '\\n'; WS: [ \\t]+ -> skip;",
+    "inputs": ["a", "a b", "a b\nc d", "a\nb c", "a\n", ""]
+  },
+  {
+    "name": "EofParserNonGreedy",
+    "grammar": "start: item+? EOF; item: ID+? (NL | EOF); ID: [a-z]+; NL: '\\n'; WS: [ \\t]+ -> skip;",
+    "inputs": ["a", "a b", "a b\nc d", "a\nb\n", ""]
+  },
+  {
+    "name": "EofParserAlternative",
+    "grammar": "start: item+ EOF; item: ID EOF | ID; ID: [a-z]+; WS: [ \\t]+ -> skip;",
+    "inputs": ["a", "a b", "a b c", "", "a!"]
+  },
+  {
+    "name": "EofParserOptional",
+    "grammar": "start: item* last; item: ID NL; last: ID NL? EOF; ID: [a-z]+; NL: '\\n'; WS: [ \\t]+ -> skip;",
+    "inputs": ["a", "a\n", "a\nb", "a\nb\n", "a\nb\nc\n", ""]
+  },
+  {
+    "name": "EofActions",
+    "lexer_actions": true,
+    "grammar": "@lexer::members { public java.util.List<String> trace = new java.util.ArrayList<>(); } start: (ITEM NL)* LAST EOF; ITEM: [a-z]+ {trace.add(\"ITEM:0@\" + getCharIndex());}; LAST: [a-z]+ EOF {trace.add(\"LAST:1@\" + getCharIndex());}; NL: '\\n';",
+    "inputs": ["a", "abc\ndef", "a\nb\nc", "a\n"]
+  },
+  {
+    "name": "EofCommittedPredicate",
+    "predicate": false,
+    "grammar": "start: item EOF; item: ID {false}? | ID EOF; ID: [a-z]+; WS: [ \\t]+ -> skip;",
+    "inputs": ["a", "abc", "", "a b"]
+  },
+  {
+    "name": "EofActionSameRule",
+    "lexer_actions": true,
+    "grammar": "@lexer::members { public java.util.List<String> trace = new java.util.ArrayList<>(); } start: WORD+ EOF; WORD: [a-z]+ {trace.add(\"WORD:0@\" + getCharIndex());} | [a-z]+ EOF {trace.add(\"WORD:1@\" + getCharIndex());}; WS: ' ' -> skip;",
+    "inputs": ["a", "abc", "a b", "a "]
+  },
+  {
+    "name": "EofParserOptionalSuffix",
+    "grammar": "start: 'x' 'a'? 'b' EOF; WS: ' ' -> skip;",
+    "inputs": ["x", "xa", "xb", "xab", "xaab", "x!", ""]
+  },
+  {
+    "name": "EofParserPlusSuffix",
+    "grammar": "start: 'x' 'a'+ 'b' EOF; WS: ' ' -> skip;",
+    "inputs": ["x", "xa", "xb", "xab", "xaaab", "x!", ""]
+  }
+]

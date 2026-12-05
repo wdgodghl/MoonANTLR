@@ -1,6 +1,6 @@
 # Verification
 
-An additional 1226 deterministic differential cases cover prediction modes,
+An additional 1227 deterministic differential cases cover prediction modes,
 Unicode/mode Lexer boundaries, semantic predicates and rule parameters. See
 [expanded differential verification](COMPATIBILITY_DIFFERENTIAL.md) for provenance,
 reproduction and the compatibility differences fixed by these cases.
@@ -159,11 +159,22 @@ python tools/acceptance.py target --target native --output .local/acceptance/nat
 python tools/acceptance.py reference --jar /path/to/antlr-4.13.2-complete.jar --output .local/acceptance/reference.json
 python tools/acceptance.py gate --reports .local/acceptance --output .local/acceptance/final.json
 python tools/check_acceptance_gate.py --reports .local/acceptance
-python tools/check_registry_release.py --version 0.2.2 --output .local/registry-acceptance/result.json
+python tools/check_registry_release.py --version 0.2.3 --output .local/registry-acceptance/result.json
 ```
 
-The reference recipe is `tools/reference_commands.json`. Its 32 commands regenerate all grammars and Java observations; acceptance prohibits `--reuse` and filters. A failed command or changed generated output fails the run. CI also verifies the inventory against the complete official Git tree.
+生成入口和 EOF 回归可单独重建并运行：
 
-The registry command creates an external temporary module, uses only an exact Mooncakes dependency, and runs the six `acceptance/registry_test.mbt` public-interface/application tests on each target. It takes the real registry-downloaded ZIP from Moon's cache, checks the live release SHA-256, compares every installed file, invokes `check_distribution.py --archive`, and checks source consistency with the acceptance commit. Only UTF-8 source CRLF/LF differences are normalized and individually listed; binaries remain byte-exact. Missing authorization/version/downloads are failures, not local-package substitutes.
+```sh
+python tools/recognition_oracle.py --jar .local/antlr.jar
+moon info
+moon fmt
+moon test --target js --filter 'recognition *' --deny-warn
+```
+
+完整验收仍要求四目标及全部官方／C#／扩展用例，不能只运行上述筛选用例。
+
+The reference recipe is `tools/reference_commands.json`. Its 33 commands regenerate all grammars and Java observations; acceptance prohibits `--reuse` and filters. A failed command or changed generated output fails the run. CI also verifies the inventory against the complete official Git tree.
+
+The registry command creates an external temporary module, uses only an exact Mooncakes dependency, and runs all eight `acceptance/registry_test.mbt` public-interface/application tests on each target, including EOF competition and committed predicate failure. It takes the real registry-downloaded ZIP from Moon's cache, checks the live release SHA-256, compares every installed file, invokes `check_distribution.py --archive`, and checks source consistency with the acceptance commit. Only UTF-8 source CRLF/LF differences are normalized and individually listed; binaries remain byte-exact. Missing authorization/version/downloads are failures, not local-package substitutes.
 
 CI uploads per-target reports, full test inventories, command logs/hashes, fresh reference results and the final fail-closed summary as `final-acceptance`. The separate `Published package acceptance` workflow uploads `published-package-acceptance`, including the actual downloaded ZIP. Artifacts expire after 90 days; all commands above remain reproducible from public sources.

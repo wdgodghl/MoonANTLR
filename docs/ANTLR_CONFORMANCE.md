@@ -29,6 +29,8 @@ EOF 的 start/stop 边界。具体映射见[交付清单](DELIVERY_CHECKLIST.md)
 
 ## 完整清单与失败门禁
 
+生成的 `parse_<rule>` 严格入口采用隐式 EOF 调用上下文中的 committed ANTLR 预测，并保留成功后发布 Parser 回调的保证，生成的 `recognize` 暴露前缀、恢复和属性绑定。`Grammar.parse` 等快照便利接口保留事务搜索语义，不作为 ANTLR 分支选择的替代入口。0.2.3 的 EOF／生成入口差分分别检查 Token 类型及位置、严格入口和恢复入口；全部条目加入四目标门禁，不能由底层 `parse_default` 的成功代替生成接口验证。功能与证据映射见 `SUBMISSION_AUDIT.md`。
+
 `conformance/upstream-inventory.json` 来自固定版本完整上游树，列出全部 357 个描述的路径、字节数和 Git blob SHA-1；不存在未说明的排除项。原 350 项和 7 项 Performance 回归全部执行，包括上游仅针对其他目标语言声明的 skip 项。目录大小和本地 manifest 不能替代上游清单。
 
 `tools/acceptance.py inventory` 对原始文件和迁移项逐一比对。`target` 从实际测试 outline 与执行摘要生成报告，检测 skipped 数量和执行数量不一致；`reference` 完整重建 Java 参考；`gate` 汇总并核对原有测试、提交、源文件指纹和日志哈希。最终成功由运行结果计算，不能手填成功状态。参见 `FINAL_ACCEPTANCE.md`。

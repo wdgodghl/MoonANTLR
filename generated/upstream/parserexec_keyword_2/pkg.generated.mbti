@@ -2,6 +2,7 @@
 package "wdgodghl/moonantlr/generated/upstream/parserexec_keyword_2"
 
 import {
+  "moonbitlang/core/json",
   "wdgodghl/moonantlr",
 }
 
@@ -47,6 +48,7 @@ pub struct TParser {
 pub fn TParser::new() -> Self raise @moonantlr.RuntimeError
 pub fn TParser::parse_program(Self, String, parser_action? : (@moonantlr.ParserActionEvent) -> Unit) -> TProgramContext raise @moonantlr.RuntimeError
 pub fn TParser::parse_sempred(Self, String, parser_action? : (@moonantlr.ParserActionEvent) -> Unit) -> TSempredContext raise @moonantlr.RuntimeError
+pub fn TParser::recognize(Self, String, start_rule? : Int32, work_limit? : Int32, semantics? : @moonantlr.RuleSemantics, arguments? : Map[String, @json.Json], shared? : Map[String, @json.Json], prediction_mode? : @moonantlr.PredictionMode, report_prediction? : Bool, build_tree? : Bool, diagnostic? : (@moonantlr.Diagnostic) -> Unit, parser_action? : (@moonantlr.ParserActionEvent) -> Unit) -> @moonantlr.DefaultParseResult raise @moonantlr.RuntimeError
 
 pub struct TProgramContext {
   node : @moonantlr.RuleContext

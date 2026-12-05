@@ -1,0 +1,81 @@
+// Generated using `moon info`, DON'T EDIT IT
+package "wdgodghl/moonantlr/generated/recognition/eofparseritem"
+
+import {
+  "moonbitlang/core/json",
+  "wdgodghl/moonantlr",
+}
+
+// Values
+pub fn adaptive_decision_sites() -> Array[(Int32, Int32)]
+
+pub fn grammar() -> @moonantlr.Grammar raise @moonantlr.RuntimeError
+
+pub fn lexer_data() -> Array[Int32]
+
+pub fn parser_data() -> Array[Int32]
+
+// Errors
+
+// Types and methods
+pub struct EofParserItemItemContext {
+  node : @moonantlr.RuleContext
+}
+pub fn EofParserItemItemContext::alternative(Self) -> String?
+pub fn EofParserItemItemContext::from_raw(@moonantlr.RuleContext) -> Self?
+pub fn EofParserItemItemContext::get_item(Self) -> Array[Self]
+pub fn EofParserItemItemContext::get_token_EOF(Self) -> Array[@moonantlr.Token]
+pub fn EofParserItemItemContext::get_token_ID(Self) -> Array[@moonantlr.Token]
+pub fn EofParserItemItemContext::get_token_NL(Self) -> Array[@moonantlr.Token]
+pub fn EofParserItemItemContext::raw(Self) -> @moonantlr.RuleContext
+
+pub struct EofParserItemLexer {
+  atn : @moonantlr.Atn
+}
+pub fn EofParserItemLexer::new() -> Self raise @moonantlr.RuntimeError
+pub fn EofParserItemLexer::tokenize(Self, String) -> Array[@moonantlr.Token] raise @moonantlr.RuntimeError
+
+pub(all) struct EofParserItemListener {
+  antlr_dispatch : Bool
+  terminal : (@moonantlr.Token) -> Unit
+  error : (@moonantlr.Token) -> Unit
+  enter : (@moonantlr.RuleContext) -> Unit
+  exit : (@moonantlr.RuleContext) -> Unit
+  enter_start : (EofParserItemStartContext) -> Unit
+  exit_start : (EofParserItemStartContext) -> Unit
+  enter_item : (EofParserItemItemContext) -> Unit
+  exit_item : (EofParserItemItemContext) -> Unit
+}
+pub fn EofParserItemListener::new(antlr_dispatch? : Bool) -> Self
+pub fn EofParserItemListener::walk(Self, @moonantlr.RuleContext) -> Unit
+
+pub struct EofParserItemParser {
+  grammar : @moonantlr.Grammar
+}
+pub fn EofParserItemParser::new() -> Self raise @moonantlr.RuntimeError
+pub fn EofParserItemParser::parse_item(Self, String) -> EofParserItemItemContext raise @moonantlr.RuntimeError
+pub fn EofParserItemParser::parse_start(Self, String) -> EofParserItemStartContext raise @moonantlr.RuntimeError
+pub fn EofParserItemParser::recognize(Self, String, start_rule? : Int32, work_limit? : Int32, semantics? : @moonantlr.RuleSemantics, arguments? : Map[String, @json.Json], shared? : Map[String, @json.Json], prediction_mode? : @moonantlr.PredictionMode, report_prediction? : Bool, build_tree? : Bool, diagnostic? : (@moonantlr.Diagnostic) -> Unit) -> @moonantlr.DefaultParseResult raise @moonantlr.RuntimeError
+
+pub struct EofParserItemStartContext {
+  node : @moonantlr.RuleContext
+}
+pub fn EofParserItemStartContext::alternative(Self) -> String?
+pub fn EofParserItemStartContext::from_raw(@moonantlr.RuleContext) -> Self?
+pub fn EofParserItemStartContext::get_item(Self) -> Array[EofParserItemItemContext]
+pub fn EofParserItemStartContext::get_start(Self) -> Array[Self]
+pub fn EofParserItemStartContext::get_token_EOF(Self) -> Array[@moonantlr.Token]
+pub fn EofParserItemStartContext::raw(Self) -> @moonantlr.RuleContext
+
+pub(all) struct EofParserItemVisitor[T] {
+  terminal : (@moonantlr.Token) -> T
+  error : (@moonantlr.Token) -> T
+  visit_start : (EofParserItemStartContext, Array[T]) -> T
+  visit_item : (EofParserItemItemContext, Array[T]) -> T
+}
+pub fn[T] EofParserItemVisitor::new(terminal~ : (@moonantlr.Token) -> T, rule~ : (@moonantlr.RuleContext, Array[T]) -> T, error? : (@moonantlr.Token) -> T) -> Self[T]
+pub fn[T] EofParserItemVisitor::visit(Self[T], @moonantlr.RuleContext) -> T
+
+// Type aliases
+
+// Traits

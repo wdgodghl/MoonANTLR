@@ -2,6 +2,7 @@
 package "wdgodghl/moonantlr/generated/upstream/compositeparsers_importedgrammarwithemptyoptions"
 
 import {
+  "moonbitlang/core/json",
   "wdgodghl/moonantlr",
 }
 
@@ -52,6 +53,7 @@ pub struct MParser {
 pub fn MParser::new() -> Self raise @moonantlr.RuntimeError
 pub fn MParser::parse_a(Self, String) -> MAContext raise @moonantlr.RuntimeError
 pub fn MParser::parse_s(Self, String) -> MSContext raise @moonantlr.RuntimeError
+pub fn MParser::recognize(Self, String, start_rule? : Int32, work_limit? : Int32, semantics? : @moonantlr.RuleSemantics, arguments? : Map[String, @json.Json], shared? : Map[String, @json.Json], prediction_mode? : @moonantlr.PredictionMode, report_prediction? : Bool, build_tree? : Bool, diagnostic? : (@moonantlr.Diagnostic) -> Unit) -> @moonantlr.DefaultParseResult raise @moonantlr.RuntimeError
 
 pub struct MSContext {
   node : @moonantlr.RuleContext

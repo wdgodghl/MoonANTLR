@@ -88,6 +88,38 @@ pub fn TParser::new() -> TParser raise @runtime.RuntimeError {
 }
 
 ///|
+pub fn TParser::recognize(
+  self : TParser,
+  source : String,
+  start_rule~ : Int32 = 0,
+  work_limit~ : Int32 = 1_000_000,
+  semantics? : @runtime.RuleSemantics,
+  arguments~ : Map[String, Json] = Map([]),
+  shared~ : Map[String, Json] = Map([]),
+  prediction_mode~ : @runtime.PredictionMode = @runtime.LL,
+  report_prediction~ : Bool = false,
+  build_tree~ : Bool = true,
+  diagnostic? : (@runtime.Diagnostic) -> Unit,
+  predicate? : @runtime.ParserPredicate,
+  parser_action? : @runtime.ParserAction,
+) -> @runtime.DefaultParseResult raise @runtime.RuntimeError {
+  self.grammar.parse_default(
+    source,
+    start_rule~,
+    work_limit~,
+    semantics?,
+    arguments~,
+    shared~,
+    prediction_mode~,
+    report_prediction~,
+    build_tree~,
+    diagnostic?,
+    predicate?,
+    parser_action?,
+  )
+}
+
+///|
 pub struct TSContext {
   node : @runtime.RuleContext
 }
@@ -114,7 +146,7 @@ pub fn TParser::parse_s(
   parser_action? : @runtime.ParserAction,
 ) -> TSContext raise @runtime.RuntimeError {
   {
-    node: self.grammar.parse_context(
+    node: self.grammar.parse_generated(
       source,
       start_rule=0,
       predicate?,
@@ -166,7 +198,7 @@ pub fn TParser::parse_expr(
   parser_action? : @runtime.ParserAction,
 ) -> TExprContext raise @runtime.RuntimeError {
   {
-    node: self.grammar.parse_context(
+    node: self.grammar.parse_generated(
       source,
       start_rule=1,
       predicate?,

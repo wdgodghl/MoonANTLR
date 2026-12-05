@@ -1,0 +1,81 @@
+// Generated using `moon info`, DON'T EDIT IT
+package "wdgodghl/moonantlr/generated/recognition/eofparsernongreedy"
+
+import {
+  "moonbitlang/core/json",
+  "wdgodghl/moonantlr",
+}
+
+// Values
+pub fn adaptive_decision_sites() -> Array[(Int32, Int32)]
+
+pub fn grammar() -> @moonantlr.Grammar raise @moonantlr.RuntimeError
+
+pub fn lexer_data() -> Array[Int32]
+
+pub fn parser_data() -> Array[Int32]
+
+// Errors
+
+// Types and methods
+pub struct EofParserNonGreedyItemContext {
+  node : @moonantlr.RuleContext
+}
+pub fn EofParserNonGreedyItemContext::alternative(Self) -> String?
+pub fn EofParserNonGreedyItemContext::from_raw(@moonantlr.RuleContext) -> Self?
+pub fn EofParserNonGreedyItemContext::get_item(Self) -> Array[Self]
+pub fn EofParserNonGreedyItemContext::get_token_EOF(Self) -> Array[@moonantlr.Token]
+pub fn EofParserNonGreedyItemContext::get_token_ID(Self) -> Array[@moonantlr.Token]
+pub fn EofParserNonGreedyItemContext::get_token_NL(Self) -> Array[@moonantlr.Token]
+pub fn EofParserNonGreedyItemContext::raw(Self) -> @moonantlr.RuleContext
+
+pub struct EofParserNonGreedyLexer {
+  atn : @moonantlr.Atn
+}
+pub fn EofParserNonGreedyLexer::new() -> Self raise @moonantlr.RuntimeError
+pub fn EofParserNonGreedyLexer::tokenize(Self, String) -> Array[@moonantlr.Token] raise @moonantlr.RuntimeError
+
+pub(all) struct EofParserNonGreedyListener {
+  antlr_dispatch : Bool
+  terminal : (@moonantlr.Token) -> Unit
+  error : (@moonantlr.Token) -> Unit
+  enter : (@moonantlr.RuleContext) -> Unit
+  exit : (@moonantlr.RuleContext) -> Unit
+  enter_start : (EofParserNonGreedyStartContext) -> Unit
+  exit_start : (EofParserNonGreedyStartContext) -> Unit
+  enter_item : (EofParserNonGreedyItemContext) -> Unit
+  exit_item : (EofParserNonGreedyItemContext) -> Unit
+}
+pub fn EofParserNonGreedyListener::new(antlr_dispatch? : Bool) -> Self
+pub fn EofParserNonGreedyListener::walk(Self, @moonantlr.RuleContext) -> Unit
+
+pub struct EofParserNonGreedyParser {
+  grammar : @moonantlr.Grammar
+}
+pub fn EofParserNonGreedyParser::new() -> Self raise @moonantlr.RuntimeError
+pub fn EofParserNonGreedyParser::parse_item(Self, String) -> EofParserNonGreedyItemContext raise @moonantlr.RuntimeError
+pub fn EofParserNonGreedyParser::parse_start(Self, String) -> EofParserNonGreedyStartContext raise @moonantlr.RuntimeError
+pub fn EofParserNonGreedyParser::recognize(Self, String, start_rule? : Int32, work_limit? : Int32, semantics? : @moonantlr.RuleSemantics, arguments? : Map[String, @json.Json], shared? : Map[String, @json.Json], prediction_mode? : @moonantlr.PredictionMode, report_prediction? : Bool, build_tree? : Bool, diagnostic? : (@moonantlr.Diagnostic) -> Unit) -> @moonantlr.DefaultParseResult raise @moonantlr.RuntimeError
+
+pub struct EofParserNonGreedyStartContext {
+  node : @moonantlr.RuleContext
+}
+pub fn EofParserNonGreedyStartContext::alternative(Self) -> String?
+pub fn EofParserNonGreedyStartContext::from_raw(@moonantlr.RuleContext) -> Self?
+pub fn EofParserNonGreedyStartContext::get_item(Self) -> Array[EofParserNonGreedyItemContext]
+pub fn EofParserNonGreedyStartContext::get_start(Self) -> Array[Self]
+pub fn EofParserNonGreedyStartContext::get_token_EOF(Self) -> Array[@moonantlr.Token]
+pub fn EofParserNonGreedyStartContext::raw(Self) -> @moonantlr.RuleContext
+
+pub(all) struct EofParserNonGreedyVisitor[T] {
+  terminal : (@moonantlr.Token) -> T
+  error : (@moonantlr.Token) -> T
+  visit_start : (EofParserNonGreedyStartContext, Array[T]) -> T
+  visit_item : (EofParserNonGreedyItemContext, Array[T]) -> T
+}
+pub fn[T] EofParserNonGreedyVisitor::new(terminal~ : (@moonantlr.Token) -> T, rule~ : (@moonantlr.RuleContext, Array[T]) -> T, error? : (@moonantlr.Token) -> T) -> Self[T]
+pub fn[T] EofParserNonGreedyVisitor::visit(Self[T], @moonantlr.RuleContext) -> T
+
+// Type aliases
+
+// Traits

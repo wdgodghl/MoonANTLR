@@ -305,12 +305,27 @@ public final class MoonBitTarget extends JavaTarget {
         boolean hasPredicates = hasPredicates(g);
         boolean lexerPredicates = hasPredicates(g.implicitLexer);
         boolean lexerActions = hasLexerActions(g.implicitLexer);
+        String callbacks = (hasPredicates ? ", predicate? : @runtime.ParserPredicate" : "")
+            + (lexerPredicates ? ", lexer_predicate? : @runtime.LexerPredicate, lexer_context_predicate? : @runtime.LexerContextPredicate" : "")
+            + (lexerActions ? ", lexer_action? : @runtime.LexerAction" : "")
+            + (bodies.isEmpty() ? "" : ", parser_action? : @runtime.ParserAction");
+        String bindings = (hasPredicates ? ", predicate?" : "")
+            + (lexerPredicates ? ", lexer_predicate?, lexer_context_predicate?" : "")
+            + (lexerActions ? ", lexer_action?" : "")
+            + (bodies.isEmpty() ? "" : ", parser_action?");
+        block(out, "pub fn " + recognizer + "::recognize(self : " + recognizer
+            + ", source : String, start_rule~ : Int = 0, work_limit~ : Int = 1_000_000"
+            + ", semantics? : @runtime.RuleSemantics, arguments~ : Map[String, Json] = Map([]), shared~ : Map[String, Json] = Map([])"
+            + ", prediction_mode~ : @runtime.PredictionMode = @runtime.LL, report_prediction~ : Bool = false, build_tree~ : Bool = true"
+            + ", diagnostic? : (@runtime.Diagnostic) -> Unit" + callbacks
+            + ") -> @runtime.DefaultParseResult raise @runtime.RuntimeError { self.grammar.parse_default(source, start_rule~, work_limit~, semantics?, arguments~, shared~, prediction_mode~, report_prediction~, build_tree~, diagnostic?"
+            + bindings + ") }");
         for (Rule rule : g.rules.values()) {
             String ctx = type(g, rule.name);
             block(out, "pub struct " + ctx + " { node : @runtime.RuleContext }");
             block(out, "pub fn " + ctx + "::raw(self : " + ctx + ") -> @runtime.RuleContext { self.node }");
             block(out, "pub fn " + ctx + "::from_raw(node : @runtime.RuleContext) -> " + ctx + "? { if node.name == " + q(rule.name) + " { Some({node,}) } else { None } }");
-            block(out, "pub fn " + recognizer + "::parse_" + rule.name + "(self : " + recognizer + ", source : String" + (hasPredicates ? ", predicate? : @runtime.ParserPredicate" : "") + (lexerPredicates ? ", lexer_predicate? : @runtime.LexerPredicate, lexer_context_predicate? : @runtime.LexerContextPredicate" : "") + (lexerActions ? ", lexer_action? : @runtime.LexerAction" : "") + (bodies.isEmpty() ? "" : ", parser_action? : @runtime.ParserAction") + ") -> " + ctx + " raise @runtime.RuntimeError { {node: self.grammar.parse_context(source, start_rule=" + rule.index + (hasPredicates ? ", predicate?" : "") + (lexerPredicates ? ", lexer_predicate?, lexer_context_predicate?" : "") + (lexerActions ? ", lexer_action?" : "") + (bodies.isEmpty() ? "" : ", parser_action?") + ")} }");
+            block(out, "pub fn " + recognizer + "::parse_" + rule.name + "(self : " + recognizer + ", source : String" + callbacks + ") -> " + ctx + " raise @runtime.RuntimeError { {node: self.grammar.parse_generated(source, start_rule=" + rule.index + bindings + ")} }");
             Set<String> refs = new TreeSet<>();
             for (GrammarAST ref : rule.ast.getNodesWithType(ANTLRParser.RULE_REF))
                 if (g.getRule(ref.getText()) != null) refs.add(ref.getText());

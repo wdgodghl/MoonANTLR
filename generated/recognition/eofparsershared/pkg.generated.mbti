@@ -1,0 +1,80 @@
+// Generated using `moon info`, DON'T EDIT IT
+package "wdgodghl/moonantlr/generated/recognition/eofparsershared"
+
+import {
+  "moonbitlang/core/json",
+  "wdgodghl/moonantlr",
+}
+
+// Values
+pub fn adaptive_decision_sites() -> Array[(Int32, Int32)]
+
+pub fn grammar() -> @moonantlr.Grammar raise @moonantlr.RuntimeError
+
+pub fn lexer_data() -> Array[Int32]
+
+pub fn parser_data() -> Array[Int32]
+
+// Errors
+
+// Types and methods
+pub struct EofParserSharedItemContext {
+  node : @moonantlr.RuleContext
+}
+pub fn EofParserSharedItemContext::alternative(Self) -> String?
+pub fn EofParserSharedItemContext::from_raw(@moonantlr.RuleContext) -> Self?
+pub fn EofParserSharedItemContext::get_item(Self) -> Array[Self]
+pub fn EofParserSharedItemContext::get_token_EOF(Self) -> Array[@moonantlr.Token]
+pub fn EofParserSharedItemContext::get_token_ID(Self) -> Array[@moonantlr.Token]
+pub fn EofParserSharedItemContext::raw(Self) -> @moonantlr.RuleContext
+
+pub struct EofParserSharedLexer {
+  atn : @moonantlr.Atn
+}
+pub fn EofParserSharedLexer::new() -> Self raise @moonantlr.RuntimeError
+pub fn EofParserSharedLexer::tokenize(Self, String) -> Array[@moonantlr.Token] raise @moonantlr.RuntimeError
+
+pub(all) struct EofParserSharedListener {
+  antlr_dispatch : Bool
+  terminal : (@moonantlr.Token) -> Unit
+  error : (@moonantlr.Token) -> Unit
+  enter : (@moonantlr.RuleContext) -> Unit
+  exit : (@moonantlr.RuleContext) -> Unit
+  enter_start : (EofParserSharedStartContext) -> Unit
+  exit_start : (EofParserSharedStartContext) -> Unit
+  enter_item : (EofParserSharedItemContext) -> Unit
+  exit_item : (EofParserSharedItemContext) -> Unit
+}
+pub fn EofParserSharedListener::new(antlr_dispatch? : Bool) -> Self
+pub fn EofParserSharedListener::walk(Self, @moonantlr.RuleContext) -> Unit
+
+pub struct EofParserSharedParser {
+  grammar : @moonantlr.Grammar
+}
+pub fn EofParserSharedParser::new() -> Self raise @moonantlr.RuntimeError
+pub fn EofParserSharedParser::parse_item(Self, String) -> EofParserSharedItemContext raise @moonantlr.RuntimeError
+pub fn EofParserSharedParser::parse_start(Self, String) -> EofParserSharedStartContext raise @moonantlr.RuntimeError
+pub fn EofParserSharedParser::recognize(Self, String, start_rule? : Int32, work_limit? : Int32, semantics? : @moonantlr.RuleSemantics, arguments? : Map[String, @json.Json], shared? : Map[String, @json.Json], prediction_mode? : @moonantlr.PredictionMode, report_prediction? : Bool, build_tree? : Bool, diagnostic? : (@moonantlr.Diagnostic) -> Unit) -> @moonantlr.DefaultParseResult raise @moonantlr.RuntimeError
+
+pub struct EofParserSharedStartContext {
+  node : @moonantlr.RuleContext
+}
+pub fn EofParserSharedStartContext::alternative(Self) -> String?
+pub fn EofParserSharedStartContext::from_raw(@moonantlr.RuleContext) -> Self?
+pub fn EofParserSharedStartContext::get_item(Self) -> Array[EofParserSharedItemContext]
+pub fn EofParserSharedStartContext::get_start(Self) -> Array[Self]
+pub fn EofParserSharedStartContext::get_token_EOF(Self) -> Array[@moonantlr.Token]
+pub fn EofParserSharedStartContext::raw(Self) -> @moonantlr.RuleContext
+
+pub(all) struct EofParserSharedVisitor[T] {
+  terminal : (@moonantlr.Token) -> T
+  error : (@moonantlr.Token) -> T
+  visit_start : (EofParserSharedStartContext, Array[T]) -> T
+  visit_item : (EofParserSharedItemContext, Array[T]) -> T
+}
+pub fn[T] EofParserSharedVisitor::new(terminal~ : (@moonantlr.Token) -> T, rule~ : (@moonantlr.RuleContext, Array[T]) -> T, error? : (@moonantlr.Token) -> T) -> Self[T]
+pub fn[T] EofParserSharedVisitor::visit(Self[T], @moonantlr.RuleContext) -> T
+
+// Type aliases
+
+// Traits

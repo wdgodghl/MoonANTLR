@@ -1,0 +1,68 @@
+// Generated using `moon info`, DON'T EDIT IT
+package "wdgodghl/moonantlr/generated/recognition/eofnegated"
+
+import {
+  "moonbitlang/core/json",
+  "wdgodghl/moonantlr",
+}
+
+// Values
+pub fn adaptive_decision_sites() -> Array[(Int32, Int32)]
+
+pub fn grammar() -> @moonantlr.Grammar raise @moonantlr.RuntimeError
+
+pub fn lexer_data() -> Array[Int32]
+
+pub fn parser_data() -> Array[Int32]
+
+// Errors
+
+// Types and methods
+pub struct EofNegatedLexer {
+  atn : @moonantlr.Atn
+}
+pub fn EofNegatedLexer::new() -> Self raise @moonantlr.RuntimeError
+pub fn EofNegatedLexer::tokenize(Self, String) -> Array[@moonantlr.Token] raise @moonantlr.RuntimeError
+
+pub(all) struct EofNegatedListener {
+  antlr_dispatch : Bool
+  terminal : (@moonantlr.Token) -> Unit
+  error : (@moonantlr.Token) -> Unit
+  enter : (@moonantlr.RuleContext) -> Unit
+  exit : (@moonantlr.RuleContext) -> Unit
+  enter_start : (EofNegatedStartContext) -> Unit
+  exit_start : (EofNegatedStartContext) -> Unit
+}
+pub fn EofNegatedListener::new(antlr_dispatch? : Bool) -> Self
+pub fn EofNegatedListener::walk(Self, @moonantlr.RuleContext) -> Unit
+
+pub struct EofNegatedParser {
+  grammar : @moonantlr.Grammar
+}
+pub fn EofNegatedParser::new() -> Self raise @moonantlr.RuntimeError
+pub fn EofNegatedParser::parse_start(Self, String) -> EofNegatedStartContext raise @moonantlr.RuntimeError
+pub fn EofNegatedParser::recognize(Self, String, start_rule? : Int32, work_limit? : Int32, semantics? : @moonantlr.RuleSemantics, arguments? : Map[String, @json.Json], shared? : Map[String, @json.Json], prediction_mode? : @moonantlr.PredictionMode, report_prediction? : Bool, build_tree? : Bool, diagnostic? : (@moonantlr.Diagnostic) -> Unit) -> @moonantlr.DefaultParseResult raise @moonantlr.RuntimeError
+
+pub struct EofNegatedStartContext {
+  node : @moonantlr.RuleContext
+}
+pub fn EofNegatedStartContext::alternative(Self) -> String?
+pub fn EofNegatedStartContext::from_raw(@moonantlr.RuleContext) -> Self?
+pub fn EofNegatedStartContext::get_start(Self) -> Array[Self]
+pub fn EofNegatedStartContext::get_token_EOF(Self) -> Array[@moonantlr.Token]
+pub fn EofNegatedStartContext::get_token_ITEM(Self) -> Array[@moonantlr.Token]
+pub fn EofNegatedStartContext::get_token_LAST(Self) -> Array[@moonantlr.Token]
+pub fn EofNegatedStartContext::get_token_NL(Self) -> Array[@moonantlr.Token]
+pub fn EofNegatedStartContext::raw(Self) -> @moonantlr.RuleContext
+
+pub(all) struct EofNegatedVisitor[T] {
+  terminal : (@moonantlr.Token) -> T
+  error : (@moonantlr.Token) -> T
+  visit_start : (EofNegatedStartContext, Array[T]) -> T
+}
+pub fn[T] EofNegatedVisitor::new(terminal~ : (@moonantlr.Token) -> T, rule~ : (@moonantlr.RuleContext, Array[T]) -> T, error? : (@moonantlr.Token) -> T) -> Self[T]
+pub fn[T] EofNegatedVisitor::visit(Self[T], @moonantlr.RuleContext) -> T
+
+// Type aliases
+
+// Traits

@@ -23,3 +23,9 @@
 - 7 个 Performance 回归输入保留原语法和输入，使用默认 1,000,000 工作预算。预测上下文改为共享 DAG 合并，补齐左递归循环分支裁剪，并缓存带符号谓词的 SLL reach 集合；全上下文和实际谓词值仍重新求值。
 - 58 个 C# 专项对照覆盖未闭合插值、嵌套／异常格式、大括号、多行诊断、非法预处理和恢复后的宿主异常；完整原始 Java 消息及状态存于 `csharp/boundary-manifest.json`。
 - `tools/acceptance.py gate` 对完整上游清单、原有测试保留、四目标执行、参考再生成和日志哈希进行门禁。缺失、失败或未解释差异都会失败。实际状态见[最终验收报告](FINAL_ACCEPTANCE.md)所链接工件。
+
+## 0.2.3 生成入口与 EOF 回归
+
+EOF 接受状态与普通词法接受状态的竞争、缺失末项的 LL(1) 循环恢复，以及失败谓词后的错误回溯均有独立 Java 反例。修复作用于通用运行时及生成器，未改写原语法或按输入特判。生成的严格入口使用 committed 选择；`recognize` 提供默认恢复和属性绑定。
+
+`recognition_oracle.py` 从固定 Java 生成 Token 元数据、生成接口接受结果、完整错误树、诊断位置、剩余 Token、动作和 Listener 预期。完整清单及输入哈希见 `tests/recognition-manifest.json`；门禁要求每个目标执行所有条目。原申报功能映射见 [SUBMISSION_AUDIT.md](SUBMISSION_AUDIT.md)。

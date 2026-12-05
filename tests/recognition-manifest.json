@@ -1,0 +1,1625 @@
+{
+  "antlr": "4.13.2",
+  "antlr_sha256": "eae2dfa119a64327444672aff63e9ec35a20180dc5b8090b7a6ab85125df4d76",
+  "cases_sha256": "4421dc42ba0ec04c563df0eab3151ec7fa300d9c3c3b9e7df569e479831cabff",
+  "fixtures": [
+    {
+      "name": "EofFinalList",
+      "inputs": 8,
+      "java_accepted": 3,
+      "java_rejected": 5
+    },
+    {
+      "name": "EofReversed",
+      "inputs": 4,
+      "java_accepted": 3,
+      "java_rejected": 1
+    },
+    {
+      "name": "EofSkipped",
+      "inputs": 5,
+      "java_accepted": 3,
+      "java_rejected": 2
+    },
+    {
+      "name": "EofHidden",
+      "inputs": 4,
+      "java_accepted": 3,
+      "java_rejected": 1
+    },
+    {
+      "name": "EofFragment",
+      "inputs": 4,
+      "java_accepted": 3,
+      "java_rejected": 1
+    },
+    {
+      "name": "EofReluctant",
+      "inputs": 4,
+      "java_accepted": 3,
+      "java_rejected": 1
+    },
+    {
+      "name": "EofOptional",
+      "inputs": 4,
+      "java_accepted": 1,
+      "java_rejected": 3
+    },
+    {
+      "name": "EofOptionalReluctant",
+      "inputs": 4,
+      "java_accepted": 3,
+      "java_rejected": 1
+    },
+    {
+      "name": "EofEqualPriority",
+      "inputs": 3,
+      "java_accepted": 1,
+      "java_rejected": 2
+    },
+    {
+      "name": "EofRepeated",
+      "inputs": 3,
+      "java_accepted": 1,
+      "java_rejected": 2
+    },
+    {
+      "name": "EofRemapped",
+      "inputs": 4,
+      "java_accepted": 3,
+      "java_rejected": 1
+    },
+    {
+      "name": "EofNegated",
+      "inputs": 5,
+      "java_accepted": 4,
+      "java_rejected": 1
+    },
+    {
+      "name": "EofParserItem",
+      "inputs": 6,
+      "java_accepted": 4,
+      "java_rejected": 2
+    },
+    {
+      "name": "EofParserFollowing",
+      "inputs": 5,
+      "java_accepted": 3,
+      "java_rejected": 2
+    },
+    {
+      "name": "EofParserShared",
+      "inputs": 5,
+      "java_accepted": 4,
+      "java_rejected": 1
+    },
+    {
+      "name": "EofParserNested",
+      "inputs": 6,
+      "java_accepted": 5,
+      "java_rejected": 1
+    },
+    {
+      "name": "EofParserRecursion",
+      "inputs": 6,
+      "java_accepted": 4,
+      "java_rejected": 2
+    },
+    {
+      "name": "EofParserNonGreedy",
+      "inputs": 5,
+      "java_accepted": 4,
+      "java_rejected": 1
+    },
+    {
+      "name": "EofParserAlternative",
+      "inputs": 5,
+      "java_accepted": 3,
+      "java_rejected": 2
+    },
+    {
+      "name": "EofParserOptional",
+      "inputs": 6,
+      "java_accepted": 5,
+      "java_rejected": 1
+    },
+    {
+      "name": "EofActions",
+      "inputs": 4,
+      "java_accepted": 3,
+      "java_rejected": 1
+    },
+    {
+      "name": "EofCommittedPredicate",
+      "inputs": 4,
+      "java_accepted": 0,
+      "java_rejected": 4
+    },
+    {
+      "name": "EofActionSameRule",
+      "inputs": 4,
+      "java_accepted": 4,
+      "java_rejected": 0
+    },
+    {
+      "name": "EofParserOptionalSuffix",
+      "inputs": 7,
+      "java_accepted": 2,
+      "java_rejected": 5
+    },
+    {
+      "name": "EofParserPlusSuffix",
+      "inputs": 7,
+      "java_accepted": 2,
+      "java_rejected": 5
+    }
+  ],
+  "required_tests": [
+    {
+      "file": "generated/recognition/eoffinallist/oracle_wbtest.mbt",
+      "name": "recognition EofFinalList 000 tokens"
+    },
+    {
+      "file": "generated/recognition/eoffinallist/oracle_wbtest.mbt",
+      "name": "recognition EofFinalList 000 generated"
+    },
+    {
+      "file": "generated/recognition/eoffinallist/oracle_wbtest.mbt",
+      "name": "recognition EofFinalList 000 default"
+    },
+    {
+      "file": "generated/recognition/eoffinallist/oracle_wbtest.mbt",
+      "name": "recognition EofFinalList 001 tokens"
+    },
+    {
+      "file": "generated/recognition/eoffinallist/oracle_wbtest.mbt",
+      "name": "recognition EofFinalList 001 generated"
+    },
+    {
+      "file": "generated/recognition/eoffinallist/oracle_wbtest.mbt",
+      "name": "recognition EofFinalList 001 default"
+    },
+    {
+      "file": "generated/recognition/eoffinallist/oracle_wbtest.mbt",
+      "name": "recognition EofFinalList 002 tokens"
+    },
+    {
+      "file": "generated/recognition/eoffinallist/oracle_wbtest.mbt",
+      "name": "recognition EofFinalList 002 generated"
+    },
+    {
+      "file": "generated/recognition/eoffinallist/oracle_wbtest.mbt",
+      "name": "recognition EofFinalList 002 default"
+    },
+    {
+      "file": "generated/recognition/eoffinallist/oracle_wbtest.mbt",
+      "name": "recognition EofFinalList 003 tokens"
+    },
+    {
+      "file": "generated/recognition/eoffinallist/oracle_wbtest.mbt",
+      "name": "recognition EofFinalList 003 generated"
+    },
+    {
+      "file": "generated/recognition/eoffinallist/oracle_wbtest.mbt",
+      "name": "recognition EofFinalList 003 default"
+    },
+    {
+      "file": "generated/recognition/eoffinallist/oracle_wbtest.mbt",
+      "name": "recognition EofFinalList 004 tokens"
+    },
+    {
+      "file": "generated/recognition/eoffinallist/oracle_wbtest.mbt",
+      "name": "recognition EofFinalList 004 generated"
+    },
+    {
+      "file": "generated/recognition/eoffinallist/oracle_wbtest.mbt",
+      "name": "recognition EofFinalList 004 default"
+    },
+    {
+      "file": "generated/recognition/eoffinallist/oracle_wbtest.mbt",
+      "name": "recognition EofFinalList 005 tokens"
+    },
+    {
+      "file": "generated/recognition/eoffinallist/oracle_wbtest.mbt",
+      "name": "recognition EofFinalList 005 generated"
+    },
+    {
+      "file": "generated/recognition/eoffinallist/oracle_wbtest.mbt",
+      "name": "recognition EofFinalList 005 default"
+    },
+    {
+      "file": "generated/recognition/eoffinallist/oracle_wbtest.mbt",
+      "name": "recognition EofFinalList 006 tokens"
+    },
+    {
+      "file": "generated/recognition/eoffinallist/oracle_wbtest.mbt",
+      "name": "recognition EofFinalList 006 generated"
+    },
+    {
+      "file": "generated/recognition/eoffinallist/oracle_wbtest.mbt",
+      "name": "recognition EofFinalList 006 default"
+    },
+    {
+      "file": "generated/recognition/eoffinallist/oracle_wbtest.mbt",
+      "name": "recognition EofFinalList 007 tokens"
+    },
+    {
+      "file": "generated/recognition/eoffinallist/oracle_wbtest.mbt",
+      "name": "recognition EofFinalList 007 generated"
+    },
+    {
+      "file": "generated/recognition/eoffinallist/oracle_wbtest.mbt",
+      "name": "recognition EofFinalList 007 default"
+    },
+    {
+      "file": "generated/recognition/eofreversed/oracle_wbtest.mbt",
+      "name": "recognition EofReversed 000 tokens"
+    },
+    {
+      "file": "generated/recognition/eofreversed/oracle_wbtest.mbt",
+      "name": "recognition EofReversed 000 generated"
+    },
+    {
+      "file": "generated/recognition/eofreversed/oracle_wbtest.mbt",
+      "name": "recognition EofReversed 000 default"
+    },
+    {
+      "file": "generated/recognition/eofreversed/oracle_wbtest.mbt",
+      "name": "recognition EofReversed 001 tokens"
+    },
+    {
+      "file": "generated/recognition/eofreversed/oracle_wbtest.mbt",
+      "name": "recognition EofReversed 001 generated"
+    },
+    {
+      "file": "generated/recognition/eofreversed/oracle_wbtest.mbt",
+      "name": "recognition EofReversed 001 default"
+    },
+    {
+      "file": "generated/recognition/eofreversed/oracle_wbtest.mbt",
+      "name": "recognition EofReversed 002 tokens"
+    },
+    {
+      "file": "generated/recognition/eofreversed/oracle_wbtest.mbt",
+      "name": "recognition EofReversed 002 generated"
+    },
+    {
+      "file": "generated/recognition/eofreversed/oracle_wbtest.mbt",
+      "name": "recognition EofReversed 002 default"
+    },
+    {
+      "file": "generated/recognition/eofreversed/oracle_wbtest.mbt",
+      "name": "recognition EofReversed 003 tokens"
+    },
+    {
+      "file": "generated/recognition/eofreversed/oracle_wbtest.mbt",
+      "name": "recognition EofReversed 003 generated"
+    },
+    {
+      "file": "generated/recognition/eofreversed/oracle_wbtest.mbt",
+      "name": "recognition EofReversed 003 default"
+    },
+    {
+      "file": "generated/recognition/eofskipped/oracle_wbtest.mbt",
+      "name": "recognition EofSkipped 000 tokens"
+    },
+    {
+      "file": "generated/recognition/eofskipped/oracle_wbtest.mbt",
+      "name": "recognition EofSkipped 000 generated"
+    },
+    {
+      "file": "generated/recognition/eofskipped/oracle_wbtest.mbt",
+      "name": "recognition EofSkipped 000 default"
+    },
+    {
+      "file": "generated/recognition/eofskipped/oracle_wbtest.mbt",
+      "name": "recognition EofSkipped 001 tokens"
+    },
+    {
+      "file": "generated/recognition/eofskipped/oracle_wbtest.mbt",
+      "name": "recognition EofSkipped 001 generated"
+    },
+    {
+      "file": "generated/recognition/eofskipped/oracle_wbtest.mbt",
+      "name": "recognition EofSkipped 001 default"
+    },
+    {
+      "file": "generated/recognition/eofskipped/oracle_wbtest.mbt",
+      "name": "recognition EofSkipped 002 tokens"
+    },
+    {
+      "file": "generated/recognition/eofskipped/oracle_wbtest.mbt",
+      "name": "recognition EofSkipped 002 generated"
+    },
+    {
+      "file": "generated/recognition/eofskipped/oracle_wbtest.mbt",
+      "name": "recognition EofSkipped 002 default"
+    },
+    {
+      "file": "generated/recognition/eofskipped/oracle_wbtest.mbt",
+      "name": "recognition EofSkipped 003 tokens"
+    },
+    {
+      "file": "generated/recognition/eofskipped/oracle_wbtest.mbt",
+      "name": "recognition EofSkipped 003 generated"
+    },
+    {
+      "file": "generated/recognition/eofskipped/oracle_wbtest.mbt",
+      "name": "recognition EofSkipped 003 default"
+    },
+    {
+      "file": "generated/recognition/eofskipped/oracle_wbtest.mbt",
+      "name": "recognition EofSkipped 004 tokens"
+    },
+    {
+      "file": "generated/recognition/eofskipped/oracle_wbtest.mbt",
+      "name": "recognition EofSkipped 004 generated"
+    },
+    {
+      "file": "generated/recognition/eofskipped/oracle_wbtest.mbt",
+      "name": "recognition EofSkipped 004 default"
+    },
+    {
+      "file": "generated/recognition/eofhidden/oracle_wbtest.mbt",
+      "name": "recognition EofHidden 000 tokens"
+    },
+    {
+      "file": "generated/recognition/eofhidden/oracle_wbtest.mbt",
+      "name": "recognition EofHidden 000 generated"
+    },
+    {
+      "file": "generated/recognition/eofhidden/oracle_wbtest.mbt",
+      "name": "recognition EofHidden 000 default"
+    },
+    {
+      "file": "generated/recognition/eofhidden/oracle_wbtest.mbt",
+      "name": "recognition EofHidden 001 tokens"
+    },
+    {
+      "file": "generated/recognition/eofhidden/oracle_wbtest.mbt",
+      "name": "recognition EofHidden 001 generated"
+    },
+    {
+      "file": "generated/recognition/eofhidden/oracle_wbtest.mbt",
+      "name": "recognition EofHidden 001 default"
+    },
+    {
+      "file": "generated/recognition/eofhidden/oracle_wbtest.mbt",
+      "name": "recognition EofHidden 002 tokens"
+    },
+    {
+      "file": "generated/recognition/eofhidden/oracle_wbtest.mbt",
+      "name": "recognition EofHidden 002 generated"
+    },
+    {
+      "file": "generated/recognition/eofhidden/oracle_wbtest.mbt",
+      "name": "recognition EofHidden 002 default"
+    },
+    {
+      "file": "generated/recognition/eofhidden/oracle_wbtest.mbt",
+      "name": "recognition EofHidden 003 tokens"
+    },
+    {
+      "file": "generated/recognition/eofhidden/oracle_wbtest.mbt",
+      "name": "recognition EofHidden 003 generated"
+    },
+    {
+      "file": "generated/recognition/eofhidden/oracle_wbtest.mbt",
+      "name": "recognition EofHidden 003 default"
+    },
+    {
+      "file": "generated/recognition/eoffragment/oracle_wbtest.mbt",
+      "name": "recognition EofFragment 000 tokens"
+    },
+    {
+      "file": "generated/recognition/eoffragment/oracle_wbtest.mbt",
+      "name": "recognition EofFragment 000 generated"
+    },
+    {
+      "file": "generated/recognition/eoffragment/oracle_wbtest.mbt",
+      "name": "recognition EofFragment 000 default"
+    },
+    {
+      "file": "generated/recognition/eoffragment/oracle_wbtest.mbt",
+      "name": "recognition EofFragment 001 tokens"
+    },
+    {
+      "file": "generated/recognition/eoffragment/oracle_wbtest.mbt",
+      "name": "recognition EofFragment 001 generated"
+    },
+    {
+      "file": "generated/recognition/eoffragment/oracle_wbtest.mbt",
+      "name": "recognition EofFragment 001 default"
+    },
+    {
+      "file": "generated/recognition/eoffragment/oracle_wbtest.mbt",
+      "name": "recognition EofFragment 002 tokens"
+    },
+    {
+      "file": "generated/recognition/eoffragment/oracle_wbtest.mbt",
+      "name": "recognition EofFragment 002 generated"
+    },
+    {
+      "file": "generated/recognition/eoffragment/oracle_wbtest.mbt",
+      "name": "recognition EofFragment 002 default"
+    },
+    {
+      "file": "generated/recognition/eoffragment/oracle_wbtest.mbt",
+      "name": "recognition EofFragment 003 tokens"
+    },
+    {
+      "file": "generated/recognition/eoffragment/oracle_wbtest.mbt",
+      "name": "recognition EofFragment 003 generated"
+    },
+    {
+      "file": "generated/recognition/eoffragment/oracle_wbtest.mbt",
+      "name": "recognition EofFragment 003 default"
+    },
+    {
+      "file": "generated/recognition/eofreluctant/oracle_wbtest.mbt",
+      "name": "recognition EofReluctant 000 tokens"
+    },
+    {
+      "file": "generated/recognition/eofreluctant/oracle_wbtest.mbt",
+      "name": "recognition EofReluctant 000 generated"
+    },
+    {
+      "file": "generated/recognition/eofreluctant/oracle_wbtest.mbt",
+      "name": "recognition EofReluctant 000 default"
+    },
+    {
+      "file": "generated/recognition/eofreluctant/oracle_wbtest.mbt",
+      "name": "recognition EofReluctant 001 tokens"
+    },
+    {
+      "file": "generated/recognition/eofreluctant/oracle_wbtest.mbt",
+      "name": "recognition EofReluctant 001 generated"
+    },
+    {
+      "file": "generated/recognition/eofreluctant/oracle_wbtest.mbt",
+      "name": "recognition EofReluctant 001 default"
+    },
+    {
+      "file": "generated/recognition/eofreluctant/oracle_wbtest.mbt",
+      "name": "recognition EofReluctant 002 tokens"
+    },
+    {
+      "file": "generated/recognition/eofreluctant/oracle_wbtest.mbt",
+      "name": "recognition EofReluctant 002 generated"
+    },
+    {
+      "file": "generated/recognition/eofreluctant/oracle_wbtest.mbt",
+      "name": "recognition EofReluctant 002 default"
+    },
+    {
+      "file": "generated/recognition/eofreluctant/oracle_wbtest.mbt",
+      "name": "recognition EofReluctant 003 tokens"
+    },
+    {
+      "file": "generated/recognition/eofreluctant/oracle_wbtest.mbt",
+      "name": "recognition EofReluctant 003 generated"
+    },
+    {
+      "file": "generated/recognition/eofreluctant/oracle_wbtest.mbt",
+      "name": "recognition EofReluctant 003 default"
+    },
+    {
+      "file": "generated/recognition/eofoptional/oracle_wbtest.mbt",
+      "name": "recognition EofOptional 000 tokens"
+    },
+    {
+      "file": "generated/recognition/eofoptional/oracle_wbtest.mbt",
+      "name": "recognition EofOptional 000 generated"
+    },
+    {
+      "file": "generated/recognition/eofoptional/oracle_wbtest.mbt",
+      "name": "recognition EofOptional 000 default"
+    },
+    {
+      "file": "generated/recognition/eofoptional/oracle_wbtest.mbt",
+      "name": "recognition EofOptional 001 tokens"
+    },
+    {
+      "file": "generated/recognition/eofoptional/oracle_wbtest.mbt",
+      "name": "recognition EofOptional 001 generated"
+    },
+    {
+      "file": "generated/recognition/eofoptional/oracle_wbtest.mbt",
+      "name": "recognition EofOptional 001 default"
+    },
+    {
+      "file": "generated/recognition/eofoptional/oracle_wbtest.mbt",
+      "name": "recognition EofOptional 002 tokens"
+    },
+    {
+      "file": "generated/recognition/eofoptional/oracle_wbtest.mbt",
+      "name": "recognition EofOptional 002 generated"
+    },
+    {
+      "file": "generated/recognition/eofoptional/oracle_wbtest.mbt",
+      "name": "recognition EofOptional 002 default"
+    },
+    {
+      "file": "generated/recognition/eofoptional/oracle_wbtest.mbt",
+      "name": "recognition EofOptional 003 tokens"
+    },
+    {
+      "file": "generated/recognition/eofoptional/oracle_wbtest.mbt",
+      "name": "recognition EofOptional 003 generated"
+    },
+    {
+      "file": "generated/recognition/eofoptional/oracle_wbtest.mbt",
+      "name": "recognition EofOptional 003 default"
+    },
+    {
+      "file": "generated/recognition/eofoptionalreluctant/oracle_wbtest.mbt",
+      "name": "recognition EofOptionalReluctant 000 tokens"
+    },
+    {
+      "file": "generated/recognition/eofoptionalreluctant/oracle_wbtest.mbt",
+      "name": "recognition EofOptionalReluctant 000 generated"
+    },
+    {
+      "file": "generated/recognition/eofoptionalreluctant/oracle_wbtest.mbt",
+      "name": "recognition EofOptionalReluctant 000 default"
+    },
+    {
+      "file": "generated/recognition/eofoptionalreluctant/oracle_wbtest.mbt",
+      "name": "recognition EofOptionalReluctant 001 tokens"
+    },
+    {
+      "file": "generated/recognition/eofoptionalreluctant/oracle_wbtest.mbt",
+      "name": "recognition EofOptionalReluctant 001 generated"
+    },
+    {
+      "file": "generated/recognition/eofoptionalreluctant/oracle_wbtest.mbt",
+      "name": "recognition EofOptionalReluctant 001 default"
+    },
+    {
+      "file": "generated/recognition/eofoptionalreluctant/oracle_wbtest.mbt",
+      "name": "recognition EofOptionalReluctant 002 tokens"
+    },
+    {
+      "file": "generated/recognition/eofoptionalreluctant/oracle_wbtest.mbt",
+      "name": "recognition EofOptionalReluctant 002 generated"
+    },
+    {
+      "file": "generated/recognition/eofoptionalreluctant/oracle_wbtest.mbt",
+      "name": "recognition EofOptionalReluctant 002 default"
+    },
+    {
+      "file": "generated/recognition/eofoptionalreluctant/oracle_wbtest.mbt",
+      "name": "recognition EofOptionalReluctant 003 tokens"
+    },
+    {
+      "file": "generated/recognition/eofoptionalreluctant/oracle_wbtest.mbt",
+      "name": "recognition EofOptionalReluctant 003 generated"
+    },
+    {
+      "file": "generated/recognition/eofoptionalreluctant/oracle_wbtest.mbt",
+      "name": "recognition EofOptionalReluctant 003 default"
+    },
+    {
+      "file": "generated/recognition/eofequalpriority/oracle_wbtest.mbt",
+      "name": "recognition EofEqualPriority 000 tokens"
+    },
+    {
+      "file": "generated/recognition/eofequalpriority/oracle_wbtest.mbt",
+      "name": "recognition EofEqualPriority 000 generated"
+    },
+    {
+      "file": "generated/recognition/eofequalpriority/oracle_wbtest.mbt",
+      "name": "recognition EofEqualPriority 000 default"
+    },
+    {
+      "file": "generated/recognition/eofequalpriority/oracle_wbtest.mbt",
+      "name": "recognition EofEqualPriority 001 tokens"
+    },
+    {
+      "file": "generated/recognition/eofequalpriority/oracle_wbtest.mbt",
+      "name": "recognition EofEqualPriority 001 generated"
+    },
+    {
+      "file": "generated/recognition/eofequalpriority/oracle_wbtest.mbt",
+      "name": "recognition EofEqualPriority 001 default"
+    },
+    {
+      "file": "generated/recognition/eofequalpriority/oracle_wbtest.mbt",
+      "name": "recognition EofEqualPriority 002 tokens"
+    },
+    {
+      "file": "generated/recognition/eofequalpriority/oracle_wbtest.mbt",
+      "name": "recognition EofEqualPriority 002 generated"
+    },
+    {
+      "file": "generated/recognition/eofequalpriority/oracle_wbtest.mbt",
+      "name": "recognition EofEqualPriority 002 default"
+    },
+    {
+      "file": "generated/recognition/eofrepeated/oracle_wbtest.mbt",
+      "name": "recognition EofRepeated 000 tokens"
+    },
+    {
+      "file": "generated/recognition/eofrepeated/oracle_wbtest.mbt",
+      "name": "recognition EofRepeated 000 generated"
+    },
+    {
+      "file": "generated/recognition/eofrepeated/oracle_wbtest.mbt",
+      "name": "recognition EofRepeated 000 default"
+    },
+    {
+      "file": "generated/recognition/eofrepeated/oracle_wbtest.mbt",
+      "name": "recognition EofRepeated 001 tokens"
+    },
+    {
+      "file": "generated/recognition/eofrepeated/oracle_wbtest.mbt",
+      "name": "recognition EofRepeated 001 generated"
+    },
+    {
+      "file": "generated/recognition/eofrepeated/oracle_wbtest.mbt",
+      "name": "recognition EofRepeated 001 default"
+    },
+    {
+      "file": "generated/recognition/eofrepeated/oracle_wbtest.mbt",
+      "name": "recognition EofRepeated 002 tokens"
+    },
+    {
+      "file": "generated/recognition/eofrepeated/oracle_wbtest.mbt",
+      "name": "recognition EofRepeated 002 generated"
+    },
+    {
+      "file": "generated/recognition/eofrepeated/oracle_wbtest.mbt",
+      "name": "recognition EofRepeated 002 default"
+    },
+    {
+      "file": "generated/recognition/eofremapped/oracle_wbtest.mbt",
+      "name": "recognition EofRemapped 000 tokens"
+    },
+    {
+      "file": "generated/recognition/eofremapped/oracle_wbtest.mbt",
+      "name": "recognition EofRemapped 000 generated"
+    },
+    {
+      "file": "generated/recognition/eofremapped/oracle_wbtest.mbt",
+      "name": "recognition EofRemapped 000 default"
+    },
+    {
+      "file": "generated/recognition/eofremapped/oracle_wbtest.mbt",
+      "name": "recognition EofRemapped 001 tokens"
+    },
+    {
+      "file": "generated/recognition/eofremapped/oracle_wbtest.mbt",
+      "name": "recognition EofRemapped 001 generated"
+    },
+    {
+      "file": "generated/recognition/eofremapped/oracle_wbtest.mbt",
+      "name": "recognition EofRemapped 001 default"
+    },
+    {
+      "file": "generated/recognition/eofremapped/oracle_wbtest.mbt",
+      "name": "recognition EofRemapped 002 tokens"
+    },
+    {
+      "file": "generated/recognition/eofremapped/oracle_wbtest.mbt",
+      "name": "recognition EofRemapped 002 generated"
+    },
+    {
+      "file": "generated/recognition/eofremapped/oracle_wbtest.mbt",
+      "name": "recognition EofRemapped 002 default"
+    },
+    {
+      "file": "generated/recognition/eofremapped/oracle_wbtest.mbt",
+      "name": "recognition EofRemapped 003 tokens"
+    },
+    {
+      "file": "generated/recognition/eofremapped/oracle_wbtest.mbt",
+      "name": "recognition EofRemapped 003 generated"
+    },
+    {
+      "file": "generated/recognition/eofremapped/oracle_wbtest.mbt",
+      "name": "recognition EofRemapped 003 default"
+    },
+    {
+      "file": "generated/recognition/eofnegated/oracle_wbtest.mbt",
+      "name": "recognition EofNegated 000 tokens"
+    },
+    {
+      "file": "generated/recognition/eofnegated/oracle_wbtest.mbt",
+      "name": "recognition EofNegated 000 generated"
+    },
+    {
+      "file": "generated/recognition/eofnegated/oracle_wbtest.mbt",
+      "name": "recognition EofNegated 000 default"
+    },
+    {
+      "file": "generated/recognition/eofnegated/oracle_wbtest.mbt",
+      "name": "recognition EofNegated 001 tokens"
+    },
+    {
+      "file": "generated/recognition/eofnegated/oracle_wbtest.mbt",
+      "name": "recognition EofNegated 001 generated"
+    },
+    {
+      "file": "generated/recognition/eofnegated/oracle_wbtest.mbt",
+      "name": "recognition EofNegated 001 default"
+    },
+    {
+      "file": "generated/recognition/eofnegated/oracle_wbtest.mbt",
+      "name": "recognition EofNegated 002 tokens"
+    },
+    {
+      "file": "generated/recognition/eofnegated/oracle_wbtest.mbt",
+      "name": "recognition EofNegated 002 generated"
+    },
+    {
+      "file": "generated/recognition/eofnegated/oracle_wbtest.mbt",
+      "name": "recognition EofNegated 002 default"
+    },
+    {
+      "file": "generated/recognition/eofnegated/oracle_wbtest.mbt",
+      "name": "recognition EofNegated 003 tokens"
+    },
+    {
+      "file": "generated/recognition/eofnegated/oracle_wbtest.mbt",
+      "name": "recognition EofNegated 003 generated"
+    },
+    {
+      "file": "generated/recognition/eofnegated/oracle_wbtest.mbt",
+      "name": "recognition EofNegated 003 default"
+    },
+    {
+      "file": "generated/recognition/eofnegated/oracle_wbtest.mbt",
+      "name": "recognition EofNegated 004 tokens"
+    },
+    {
+      "file": "generated/recognition/eofnegated/oracle_wbtest.mbt",
+      "name": "recognition EofNegated 004 generated"
+    },
+    {
+      "file": "generated/recognition/eofnegated/oracle_wbtest.mbt",
+      "name": "recognition EofNegated 004 default"
+    },
+    {
+      "file": "generated/recognition/eofparseritem/oracle_wbtest.mbt",
+      "name": "recognition EofParserItem 000 tokens"
+    },
+    {
+      "file": "generated/recognition/eofparseritem/oracle_wbtest.mbt",
+      "name": "recognition EofParserItem 000 generated"
+    },
+    {
+      "file": "generated/recognition/eofparseritem/oracle_wbtest.mbt",
+      "name": "recognition EofParserItem 000 default"
+    },
+    {
+      "file": "generated/recognition/eofparseritem/oracle_wbtest.mbt",
+      "name": "recognition EofParserItem 001 tokens"
+    },
+    {
+      "file": "generated/recognition/eofparseritem/oracle_wbtest.mbt",
+      "name": "recognition EofParserItem 001 generated"
+    },
+    {
+      "file": "generated/recognition/eofparseritem/oracle_wbtest.mbt",
+      "name": "recognition EofParserItem 001 default"
+    },
+    {
+      "file": "generated/recognition/eofparseritem/oracle_wbtest.mbt",
+      "name": "recognition EofParserItem 002 tokens"
+    },
+    {
+      "file": "generated/recognition/eofparseritem/oracle_wbtest.mbt",
+      "name": "recognition EofParserItem 002 generated"
+    },
+    {
+      "file": "generated/recognition/eofparseritem/oracle_wbtest.mbt",
+      "name": "recognition EofParserItem 002 default"
+    },
+    {
+      "file": "generated/recognition/eofparseritem/oracle_wbtest.mbt",
+      "name": "recognition EofParserItem 003 tokens"
+    },
+    {
+      "file": "generated/recognition/eofparseritem/oracle_wbtest.mbt",
+      "name": "recognition EofParserItem 003 generated"
+    },
+    {
+      "file": "generated/recognition/eofparseritem/oracle_wbtest.mbt",
+      "name": "recognition EofParserItem 003 default"
+    },
+    {
+      "file": "generated/recognition/eofparseritem/oracle_wbtest.mbt",
+      "name": "recognition EofParserItem 004 tokens"
+    },
+    {
+      "file": "generated/recognition/eofparseritem/oracle_wbtest.mbt",
+      "name": "recognition EofParserItem 004 generated"
+    },
+    {
+      "file": "generated/recognition/eofparseritem/oracle_wbtest.mbt",
+      "name": "recognition EofParserItem 004 default"
+    },
+    {
+      "file": "generated/recognition/eofparseritem/oracle_wbtest.mbt",
+      "name": "recognition EofParserItem 005 tokens"
+    },
+    {
+      "file": "generated/recognition/eofparseritem/oracle_wbtest.mbt",
+      "name": "recognition EofParserItem 005 generated"
+    },
+    {
+      "file": "generated/recognition/eofparseritem/oracle_wbtest.mbt",
+      "name": "recognition EofParserItem 005 default"
+    },
+    {
+      "file": "generated/recognition/eofparserfollowing/oracle_wbtest.mbt",
+      "name": "recognition EofParserFollowing 000 tokens"
+    },
+    {
+      "file": "generated/recognition/eofparserfollowing/oracle_wbtest.mbt",
+      "name": "recognition EofParserFollowing 000 generated"
+    },
+    {
+      "file": "generated/recognition/eofparserfollowing/oracle_wbtest.mbt",
+      "name": "recognition EofParserFollowing 000 default"
+    },
+    {
+      "file": "generated/recognition/eofparserfollowing/oracle_wbtest.mbt",
+      "name": "recognition EofParserFollowing 001 tokens"
+    },
+    {
+      "file": "generated/recognition/eofparserfollowing/oracle_wbtest.mbt",
+      "name": "recognition EofParserFollowing 001 generated"
+    },
+    {
+      "file": "generated/recognition/eofparserfollowing/oracle_wbtest.mbt",
+      "name": "recognition EofParserFollowing 001 default"
+    },
+    {
+      "file": "generated/recognition/eofparserfollowing/oracle_wbtest.mbt",
+      "name": "recognition EofParserFollowing 002 tokens"
+    },
+    {
+      "file": "generated/recognition/eofparserfollowing/oracle_wbtest.mbt",
+      "name": "recognition EofParserFollowing 002 generated"
+    },
+    {
+      "file": "generated/recognition/eofparserfollowing/oracle_wbtest.mbt",
+      "name": "recognition EofParserFollowing 002 default"
+    },
+    {
+      "file": "generated/recognition/eofparserfollowing/oracle_wbtest.mbt",
+      "name": "recognition EofParserFollowing 003 tokens"
+    },
+    {
+      "file": "generated/recognition/eofparserfollowing/oracle_wbtest.mbt",
+      "name": "recognition EofParserFollowing 003 generated"
+    },
+    {
+      "file": "generated/recognition/eofparserfollowing/oracle_wbtest.mbt",
+      "name": "recognition EofParserFollowing 003 default"
+    },
+    {
+      "file": "generated/recognition/eofparserfollowing/oracle_wbtest.mbt",
+      "name": "recognition EofParserFollowing 004 tokens"
+    },
+    {
+      "file": "generated/recognition/eofparserfollowing/oracle_wbtest.mbt",
+      "name": "recognition EofParserFollowing 004 generated"
+    },
+    {
+      "file": "generated/recognition/eofparserfollowing/oracle_wbtest.mbt",
+      "name": "recognition EofParserFollowing 004 default"
+    },
+    {
+      "file": "generated/recognition/eofparsershared/oracle_wbtest.mbt",
+      "name": "recognition EofParserShared 000 tokens"
+    },
+    {
+      "file": "generated/recognition/eofparsershared/oracle_wbtest.mbt",
+      "name": "recognition EofParserShared 000 generated"
+    },
+    {
+      "file": "generated/recognition/eofparsershared/oracle_wbtest.mbt",
+      "name": "recognition EofParserShared 000 default"
+    },
+    {
+      "file": "generated/recognition/eofparsershared/oracle_wbtest.mbt",
+      "name": "recognition EofParserShared 001 tokens"
+    },
+    {
+      "file": "generated/recognition/eofparsershared/oracle_wbtest.mbt",
+      "name": "recognition EofParserShared 001 generated"
+    },
+    {
+      "file": "generated/recognition/eofparsershared/oracle_wbtest.mbt",
+      "name": "recognition EofParserShared 001 default"
+    },
+    {
+      "file": "generated/recognition/eofparsershared/oracle_wbtest.mbt",
+      "name": "recognition EofParserShared 002 tokens"
+    },
+    {
+      "file": "generated/recognition/eofparsershared/oracle_wbtest.mbt",
+      "name": "recognition EofParserShared 002 generated"
+    },
+    {
+      "file": "generated/recognition/eofparsershared/oracle_wbtest.mbt",
+      "name": "recognition EofParserShared 002 default"
+    },
+    {
+      "file": "generated/recognition/eofparsershared/oracle_wbtest.mbt",
+      "name": "recognition EofParserShared 003 tokens"
+    },
+    {
+      "file": "generated/recognition/eofparsershared/oracle_wbtest.mbt",
+      "name": "recognition EofParserShared 003 generated"
+    },
+    {
+      "file": "generated/recognition/eofparsershared/oracle_wbtest.mbt",
+      "name": "recognition EofParserShared 003 default"
+    },
+    {
+      "file": "generated/recognition/eofparsershared/oracle_wbtest.mbt",
+      "name": "recognition EofParserShared 004 tokens"
+    },
+    {
+      "file": "generated/recognition/eofparsershared/oracle_wbtest.mbt",
+      "name": "recognition EofParserShared 004 generated"
+    },
+    {
+      "file": "generated/recognition/eofparsershared/oracle_wbtest.mbt",
+      "name": "recognition EofParserShared 004 default"
+    },
+    {
+      "file": "generated/recognition/eofparsernested/oracle_wbtest.mbt",
+      "name": "recognition EofParserNested 000 tokens"
+    },
+    {
+      "file": "generated/recognition/eofparsernested/oracle_wbtest.mbt",
+      "name": "recognition EofParserNested 000 generated"
+    },
+    {
+      "file": "generated/recognition/eofparsernested/oracle_wbtest.mbt",
+      "name": "recognition EofParserNested 000 default"
+    },
+    {
+      "file": "generated/recognition/eofparsernested/oracle_wbtest.mbt",
+      "name": "recognition EofParserNested 001 tokens"
+    },
+    {
+      "file": "generated/recognition/eofparsernested/oracle_wbtest.mbt",
+      "name": "recognition EofParserNested 001 generated"
+    },
+    {
+      "file": "generated/recognition/eofparsernested/oracle_wbtest.mbt",
+      "name": "recognition EofParserNested 001 default"
+    },
+    {
+      "file": "generated/recognition/eofparsernested/oracle_wbtest.mbt",
+      "name": "recognition EofParserNested 002 tokens"
+    },
+    {
+      "file": "generated/recognition/eofparsernested/oracle_wbtest.mbt",
+      "name": "recognition EofParserNested 002 generated"
+    },
+    {
+      "file": "generated/recognition/eofparsernested/oracle_wbtest.mbt",
+      "name": "recognition EofParserNested 002 default"
+    },
+    {
+      "file": "generated/recognition/eofparsernested/oracle_wbtest.mbt",
+      "name": "recognition EofParserNested 003 tokens"
+    },
+    {
+      "file": "generated/recognition/eofparsernested/oracle_wbtest.mbt",
+      "name": "recognition EofParserNested 003 generated"
+    },
+    {
+      "file": "generated/recognition/eofparsernested/oracle_wbtest.mbt",
+      "name": "recognition EofParserNested 003 default"
+    },
+    {
+      "file": "generated/recognition/eofparsernested/oracle_wbtest.mbt",
+      "name": "recognition EofParserNested 004 tokens"
+    },
+    {
+      "file": "generated/recognition/eofparsernested/oracle_wbtest.mbt",
+      "name": "recognition EofParserNested 004 generated"
+    },
+    {
+      "file": "generated/recognition/eofparsernested/oracle_wbtest.mbt",
+      "name": "recognition EofParserNested 004 default"
+    },
+    {
+      "file": "generated/recognition/eofparsernested/oracle_wbtest.mbt",
+      "name": "recognition EofParserNested 005 tokens"
+    },
+    {
+      "file": "generated/recognition/eofparsernested/oracle_wbtest.mbt",
+      "name": "recognition EofParserNested 005 generated"
+    },
+    {
+      "file": "generated/recognition/eofparsernested/oracle_wbtest.mbt",
+      "name": "recognition EofParserNested 005 default"
+    },
+    {
+      "file": "generated/recognition/eofparserrecursion/oracle_wbtest.mbt",
+      "name": "recognition EofParserRecursion 000 tokens"
+    },
+    {
+      "file": "generated/recognition/eofparserrecursion/oracle_wbtest.mbt",
+      "name": "recognition EofParserRecursion 000 generated"
+    },
+    {
+      "file": "generated/recognition/eofparserrecursion/oracle_wbtest.mbt",
+      "name": "recognition EofParserRecursion 000 default"
+    },
+    {
+      "file": "generated/recognition/eofparserrecursion/oracle_wbtest.mbt",
+      "name": "recognition EofParserRecursion 001 tokens"
+    },
+    {
+      "file": "generated/recognition/eofparserrecursion/oracle_wbtest.mbt",
+      "name": "recognition EofParserRecursion 001 generated"
+    },
+    {
+      "file": "generated/recognition/eofparserrecursion/oracle_wbtest.mbt",
+      "name": "recognition EofParserRecursion 001 default"
+    },
+    {
+      "file": "generated/recognition/eofparserrecursion/oracle_wbtest.mbt",
+      "name": "recognition EofParserRecursion 002 tokens"
+    },
+    {
+      "file": "generated/recognition/eofparserrecursion/oracle_wbtest.mbt",
+      "name": "recognition EofParserRecursion 002 generated"
+    },
+    {
+      "file": "generated/recognition/eofparserrecursion/oracle_wbtest.mbt",
+      "name": "recognition EofParserRecursion 002 default"
+    },
+    {
+      "file": "generated/recognition/eofparserrecursion/oracle_wbtest.mbt",
+      "name": "recognition EofParserRecursion 003 tokens"
+    },
+    {
+      "file": "generated/recognition/eofparserrecursion/oracle_wbtest.mbt",
+      "name": "recognition EofParserRecursion 003 generated"
+    },
+    {
+      "file": "generated/recognition/eofparserrecursion/oracle_wbtest.mbt",
+      "name": "recognition EofParserRecursion 003 default"
+    },
+    {
+      "file": "generated/recognition/eofparserrecursion/oracle_wbtest.mbt",
+      "name": "recognition EofParserRecursion 004 tokens"
+    },
+    {
+      "file": "generated/recognition/eofparserrecursion/oracle_wbtest.mbt",
+      "name": "recognition EofParserRecursion 004 generated"
+    },
+    {
+      "file": "generated/recognition/eofparserrecursion/oracle_wbtest.mbt",
+      "name": "recognition EofParserRecursion 004 default"
+    },
+    {
+      "file": "generated/recognition/eofparserrecursion/oracle_wbtest.mbt",
+      "name": "recognition EofParserRecursion 005 tokens"
+    },
+    {
+      "file": "generated/recognition/eofparserrecursion/oracle_wbtest.mbt",
+      "name": "recognition EofParserRecursion 005 generated"
+    },
+    {
+      "file": "generated/recognition/eofparserrecursion/oracle_wbtest.mbt",
+      "name": "recognition EofParserRecursion 005 default"
+    },
+    {
+      "file": "generated/recognition/eofparsernongreedy/oracle_wbtest.mbt",
+      "name": "recognition EofParserNonGreedy 000 tokens"
+    },
+    {
+      "file": "generated/recognition/eofparsernongreedy/oracle_wbtest.mbt",
+      "name": "recognition EofParserNonGreedy 000 generated"
+    },
+    {
+      "file": "generated/recognition/eofparsernongreedy/oracle_wbtest.mbt",
+      "name": "recognition EofParserNonGreedy 000 default"
+    },
+    {
+      "file": "generated/recognition/eofparsernongreedy/oracle_wbtest.mbt",
+      "name": "recognition EofParserNonGreedy 001 tokens"
+    },
+    {
+      "file": "generated/recognition/eofparsernongreedy/oracle_wbtest.mbt",
+      "name": "recognition EofParserNonGreedy 001 generated"
+    },
+    {
+      "file": "generated/recognition/eofparsernongreedy/oracle_wbtest.mbt",
+      "name": "recognition EofParserNonGreedy 001 default"
+    },
+    {
+      "file": "generated/recognition/eofparsernongreedy/oracle_wbtest.mbt",
+      "name": "recognition EofParserNonGreedy 002 tokens"
+    },
+    {
+      "file": "generated/recognition/eofparsernongreedy/oracle_wbtest.mbt",
+      "name": "recognition EofParserNonGreedy 002 generated"
+    },
+    {
+      "file": "generated/recognition/eofparsernongreedy/oracle_wbtest.mbt",
+      "name": "recognition EofParserNonGreedy 002 default"
+    },
+    {
+      "file": "generated/recognition/eofparsernongreedy/oracle_wbtest.mbt",
+      "name": "recognition EofParserNonGreedy 003 tokens"
+    },
+    {
+      "file": "generated/recognition/eofparsernongreedy/oracle_wbtest.mbt",
+      "name": "recognition EofParserNonGreedy 003 generated"
+    },
+    {
+      "file": "generated/recognition/eofparsernongreedy/oracle_wbtest.mbt",
+      "name": "recognition EofParserNonGreedy 003 default"
+    },
+    {
+      "file": "generated/recognition/eofparsernongreedy/oracle_wbtest.mbt",
+      "name": "recognition EofParserNonGreedy 004 tokens"
+    },
+    {
+      "file": "generated/recognition/eofparsernongreedy/oracle_wbtest.mbt",
+      "name": "recognition EofParserNonGreedy 004 generated"
+    },
+    {
+      "file": "generated/recognition/eofparsernongreedy/oracle_wbtest.mbt",
+      "name": "recognition EofParserNonGreedy 004 default"
+    },
+    {
+      "file": "generated/recognition/eofparseralternative/oracle_wbtest.mbt",
+      "name": "recognition EofParserAlternative 000 tokens"
+    },
+    {
+      "file": "generated/recognition/eofparseralternative/oracle_wbtest.mbt",
+      "name": "recognition EofParserAlternative 000 generated"
+    },
+    {
+      "file": "generated/recognition/eofparseralternative/oracle_wbtest.mbt",
+      "name": "recognition EofParserAlternative 000 default"
+    },
+    {
+      "file": "generated/recognition/eofparseralternative/oracle_wbtest.mbt",
+      "name": "recognition EofParserAlternative 001 tokens"
+    },
+    {
+      "file": "generated/recognition/eofparseralternative/oracle_wbtest.mbt",
+      "name": "recognition EofParserAlternative 001 generated"
+    },
+    {
+      "file": "generated/recognition/eofparseralternative/oracle_wbtest.mbt",
+      "name": "recognition EofParserAlternative 001 default"
+    },
+    {
+      "file": "generated/recognition/eofparseralternative/oracle_wbtest.mbt",
+      "name": "recognition EofParserAlternative 002 tokens"
+    },
+    {
+      "file": "generated/recognition/eofparseralternative/oracle_wbtest.mbt",
+      "name": "recognition EofParserAlternative 002 generated"
+    },
+    {
+      "file": "generated/recognition/eofparseralternative/oracle_wbtest.mbt",
+      "name": "recognition EofParserAlternative 002 default"
+    },
+    {
+      "file": "generated/recognition/eofparseralternative/oracle_wbtest.mbt",
+      "name": "recognition EofParserAlternative 003 tokens"
+    },
+    {
+      "file": "generated/recognition/eofparseralternative/oracle_wbtest.mbt",
+      "name": "recognition EofParserAlternative 003 generated"
+    },
+    {
+      "file": "generated/recognition/eofparseralternative/oracle_wbtest.mbt",
+      "name": "recognition EofParserAlternative 003 default"
+    },
+    {
+      "file": "generated/recognition/eofparseralternative/oracle_wbtest.mbt",
+      "name": "recognition EofParserAlternative 004 tokens"
+    },
+    {
+      "file": "generated/recognition/eofparseralternative/oracle_wbtest.mbt",
+      "name": "recognition EofParserAlternative 004 generated"
+    },
+    {
+      "file": "generated/recognition/eofparseralternative/oracle_wbtest.mbt",
+      "name": "recognition EofParserAlternative 004 default"
+    },
+    {
+      "file": "generated/recognition/eofparseroptional/oracle_wbtest.mbt",
+      "name": "recognition EofParserOptional 000 tokens"
+    },
+    {
+      "file": "generated/recognition/eofparseroptional/oracle_wbtest.mbt",
+      "name": "recognition EofParserOptional 000 generated"
+    },
+    {
+      "file": "generated/recognition/eofparseroptional/oracle_wbtest.mbt",
+      "name": "recognition EofParserOptional 000 default"
+    },
+    {
+      "file": "generated/recognition/eofparseroptional/oracle_wbtest.mbt",
+      "name": "recognition EofParserOptional 001 tokens"
+    },
+    {
+      "file": "generated/recognition/eofparseroptional/oracle_wbtest.mbt",
+      "name": "recognition EofParserOptional 001 generated"
+    },
+    {
+      "file": "generated/recognition/eofparseroptional/oracle_wbtest.mbt",
+      "name": "recognition EofParserOptional 001 default"
+    },
+    {
+      "file": "generated/recognition/eofparseroptional/oracle_wbtest.mbt",
+      "name": "recognition EofParserOptional 002 tokens"
+    },
+    {
+      "file": "generated/recognition/eofparseroptional/oracle_wbtest.mbt",
+      "name": "recognition EofParserOptional 002 generated"
+    },
+    {
+      "file": "generated/recognition/eofparseroptional/oracle_wbtest.mbt",
+      "name": "recognition EofParserOptional 002 default"
+    },
+    {
+      "file": "generated/recognition/eofparseroptional/oracle_wbtest.mbt",
+      "name": "recognition EofParserOptional 003 tokens"
+    },
+    {
+      "file": "generated/recognition/eofparseroptional/oracle_wbtest.mbt",
+      "name": "recognition EofParserOptional 003 generated"
+    },
+    {
+      "file": "generated/recognition/eofparseroptional/oracle_wbtest.mbt",
+      "name": "recognition EofParserOptional 003 default"
+    },
+    {
+      "file": "generated/recognition/eofparseroptional/oracle_wbtest.mbt",
+      "name": "recognition EofParserOptional 004 tokens"
+    },
+    {
+      "file": "generated/recognition/eofparseroptional/oracle_wbtest.mbt",
+      "name": "recognition EofParserOptional 004 generated"
+    },
+    {
+      "file": "generated/recognition/eofparseroptional/oracle_wbtest.mbt",
+      "name": "recognition EofParserOptional 004 default"
+    },
+    {
+      "file": "generated/recognition/eofparseroptional/oracle_wbtest.mbt",
+      "name": "recognition EofParserOptional 005 tokens"
+    },
+    {
+      "file": "generated/recognition/eofparseroptional/oracle_wbtest.mbt",
+      "name": "recognition EofParserOptional 005 generated"
+    },
+    {
+      "file": "generated/recognition/eofparseroptional/oracle_wbtest.mbt",
+      "name": "recognition EofParserOptional 005 default"
+    },
+    {
+      "file": "generated/recognition/eofactions/oracle_wbtest.mbt",
+      "name": "recognition EofActions 000 tokens"
+    },
+    {
+      "file": "generated/recognition/eofactions/oracle_wbtest.mbt",
+      "name": "recognition EofActions 000 generated"
+    },
+    {
+      "file": "generated/recognition/eofactions/oracle_wbtest.mbt",
+      "name": "recognition EofActions 000 default"
+    },
+    {
+      "file": "generated/recognition/eofactions/oracle_wbtest.mbt",
+      "name": "recognition EofActions 001 tokens"
+    },
+    {
+      "file": "generated/recognition/eofactions/oracle_wbtest.mbt",
+      "name": "recognition EofActions 001 generated"
+    },
+    {
+      "file": "generated/recognition/eofactions/oracle_wbtest.mbt",
+      "name": "recognition EofActions 001 default"
+    },
+    {
+      "file": "generated/recognition/eofactions/oracle_wbtest.mbt",
+      "name": "recognition EofActions 002 tokens"
+    },
+    {
+      "file": "generated/recognition/eofactions/oracle_wbtest.mbt",
+      "name": "recognition EofActions 002 generated"
+    },
+    {
+      "file": "generated/recognition/eofactions/oracle_wbtest.mbt",
+      "name": "recognition EofActions 002 default"
+    },
+    {
+      "file": "generated/recognition/eofactions/oracle_wbtest.mbt",
+      "name": "recognition EofActions 003 tokens"
+    },
+    {
+      "file": "generated/recognition/eofactions/oracle_wbtest.mbt",
+      "name": "recognition EofActions 003 generated"
+    },
+    {
+      "file": "generated/recognition/eofactions/oracle_wbtest.mbt",
+      "name": "recognition EofActions 003 default"
+    },
+    {
+      "file": "generated/recognition/eofcommittedpredicate/oracle_wbtest.mbt",
+      "name": "recognition EofCommittedPredicate 000 tokens"
+    },
+    {
+      "file": "generated/recognition/eofcommittedpredicate/oracle_wbtest.mbt",
+      "name": "recognition EofCommittedPredicate 000 generated"
+    },
+    {
+      "file": "generated/recognition/eofcommittedpredicate/oracle_wbtest.mbt",
+      "name": "recognition EofCommittedPredicate 000 default"
+    },
+    {
+      "file": "generated/recognition/eofcommittedpredicate/oracle_wbtest.mbt",
+      "name": "recognition EofCommittedPredicate 001 tokens"
+    },
+    {
+      "file": "generated/recognition/eofcommittedpredicate/oracle_wbtest.mbt",
+      "name": "recognition EofCommittedPredicate 001 generated"
+    },
+    {
+      "file": "generated/recognition/eofcommittedpredicate/oracle_wbtest.mbt",
+      "name": "recognition EofCommittedPredicate 001 default"
+    },
+    {
+      "file": "generated/recognition/eofcommittedpredicate/oracle_wbtest.mbt",
+      "name": "recognition EofCommittedPredicate 002 tokens"
+    },
+    {
+      "file": "generated/recognition/eofcommittedpredicate/oracle_wbtest.mbt",
+      "name": "recognition EofCommittedPredicate 002 generated"
+    },
+    {
+      "file": "generated/recognition/eofcommittedpredicate/oracle_wbtest.mbt",
+      "name": "recognition EofCommittedPredicate 002 default"
+    },
+    {
+      "file": "generated/recognition/eofcommittedpredicate/oracle_wbtest.mbt",
+      "name": "recognition EofCommittedPredicate 003 tokens"
+    },
+    {
+      "file": "generated/recognition/eofcommittedpredicate/oracle_wbtest.mbt",
+      "name": "recognition EofCommittedPredicate 003 generated"
+    },
+    {
+      "file": "generated/recognition/eofcommittedpredicate/oracle_wbtest.mbt",
+      "name": "recognition EofCommittedPredicate 003 default"
+    },
+    {
+      "file": "generated/recognition/eofactionsamerule/oracle_wbtest.mbt",
+      "name": "recognition EofActionSameRule 000 tokens"
+    },
+    {
+      "file": "generated/recognition/eofactionsamerule/oracle_wbtest.mbt",
+      "name": "recognition EofActionSameRule 000 generated"
+    },
+    {
+      "file": "generated/recognition/eofactionsamerule/oracle_wbtest.mbt",
+      "name": "recognition EofActionSameRule 000 default"
+    },
+    {
+      "file": "generated/recognition/eofactionsamerule/oracle_wbtest.mbt",
+      "name": "recognition EofActionSameRule 001 tokens"
+    },
+    {
+      "file": "generated/recognition/eofactionsamerule/oracle_wbtest.mbt",
+      "name": "recognition EofActionSameRule 001 generated"
+    },
+    {
+      "file": "generated/recognition/eofactionsamerule/oracle_wbtest.mbt",
+      "name": "recognition EofActionSameRule 001 default"
+    },
+    {
+      "file": "generated/recognition/eofactionsamerule/oracle_wbtest.mbt",
+      "name": "recognition EofActionSameRule 002 tokens"
+    },
+    {
+      "file": "generated/recognition/eofactionsamerule/oracle_wbtest.mbt",
+      "name": "recognition EofActionSameRule 002 generated"
+    },
+    {
+      "file": "generated/recognition/eofactionsamerule/oracle_wbtest.mbt",
+      "name": "recognition EofActionSameRule 002 default"
+    },
+    {
+      "file": "generated/recognition/eofactionsamerule/oracle_wbtest.mbt",
+      "name": "recognition EofActionSameRule 003 tokens"
+    },
+    {
+      "file": "generated/recognition/eofactionsamerule/oracle_wbtest.mbt",
+      "name": "recognition EofActionSameRule 003 generated"
+    },
+    {
+      "file": "generated/recognition/eofactionsamerule/oracle_wbtest.mbt",
+      "name": "recognition EofActionSameRule 003 default"
+    },
+    {
+      "file": "generated/recognition/eofparseroptionalsuffix/oracle_wbtest.mbt",
+      "name": "recognition EofParserOptionalSuffix 000 tokens"
+    },
+    {
+      "file": "generated/recognition/eofparseroptionalsuffix/oracle_wbtest.mbt",
+      "name": "recognition EofParserOptionalSuffix 000 generated"
+    },
+    {
+      "file": "generated/recognition/eofparseroptionalsuffix/oracle_wbtest.mbt",
+      "name": "recognition EofParserOptionalSuffix 000 default"
+    },
+    {
+      "file": "generated/recognition/eofparseroptionalsuffix/oracle_wbtest.mbt",
+      "name": "recognition EofParserOptionalSuffix 001 tokens"
+    },
+    {
+      "file": "generated/recognition/eofparseroptionalsuffix/oracle_wbtest.mbt",
+      "name": "recognition EofParserOptionalSuffix 001 generated"
+    },
+    {
+      "file": "generated/recognition/eofparseroptionalsuffix/oracle_wbtest.mbt",
+      "name": "recognition EofParserOptionalSuffix 001 default"
+    },
+    {
+      "file": "generated/recognition/eofparseroptionalsuffix/oracle_wbtest.mbt",
+      "name": "recognition EofParserOptionalSuffix 002 tokens"
+    },
+    {
+      "file": "generated/recognition/eofparseroptionalsuffix/oracle_wbtest.mbt",
+      "name": "recognition EofParserOptionalSuffix 002 generated"
+    },
+    {
+      "file": "generated/recognition/eofparseroptionalsuffix/oracle_wbtest.mbt",
+      "name": "recognition EofParserOptionalSuffix 002 default"
+    },
+    {
+      "file": "generated/recognition/eofparseroptionalsuffix/oracle_wbtest.mbt",
+      "name": "recognition EofParserOptionalSuffix 003 tokens"
+    },
+    {
+      "file": "generated/recognition/eofparseroptionalsuffix/oracle_wbtest.mbt",
+      "name": "recognition EofParserOptionalSuffix 003 generated"
+    },
+    {
+      "file": "generated/recognition/eofparseroptionalsuffix/oracle_wbtest.mbt",
+      "name": "recognition EofParserOptionalSuffix 003 default"
+    },
+    {
+      "file": "generated/recognition/eofparseroptionalsuffix/oracle_wbtest.mbt",
+      "name": "recognition EofParserOptionalSuffix 004 tokens"
+    },
+    {
+      "file": "generated/recognition/eofparseroptionalsuffix/oracle_wbtest.mbt",
+      "name": "recognition EofParserOptionalSuffix 004 generated"
+    },
+    {
+      "file": "generated/recognition/eofparseroptionalsuffix/oracle_wbtest.mbt",
+      "name": "recognition EofParserOptionalSuffix 004 default"
+    },
+    {
+      "file": "generated/recognition/eofparseroptionalsuffix/oracle_wbtest.mbt",
+      "name": "recognition EofParserOptionalSuffix 005 tokens"
+    },
+    {
+      "file": "generated/recognition/eofparseroptionalsuffix/oracle_wbtest.mbt",
+      "name": "recognition EofParserOptionalSuffix 005 generated"
+    },
+    {
+      "file": "generated/recognition/eofparseroptionalsuffix/oracle_wbtest.mbt",
+      "name": "recognition EofParserOptionalSuffix 005 default"
+    },
+    {
+      "file": "generated/recognition/eofparseroptionalsuffix/oracle_wbtest.mbt",
+      "name": "recognition EofParserOptionalSuffix 006 tokens"
+    },
+    {
+      "file": "generated/recognition/eofparseroptionalsuffix/oracle_wbtest.mbt",
+      "name": "recognition EofParserOptionalSuffix 006 generated"
+    },
+    {
+      "file": "generated/recognition/eofparseroptionalsuffix/oracle_wbtest.mbt",
+      "name": "recognition EofParserOptionalSuffix 006 default"
+    },
+    {
+      "file": "generated/recognition/eofparserplussuffix/oracle_wbtest.mbt",
+      "name": "recognition EofParserPlusSuffix 000 tokens"
+    },
+    {
+      "file": "generated/recognition/eofparserplussuffix/oracle_wbtest.mbt",
+      "name": "recognition EofParserPlusSuffix 000 generated"
+    },
+    {
+      "file": "generated/recognition/eofparserplussuffix/oracle_wbtest.mbt",
+      "name": "recognition EofParserPlusSuffix 000 default"
+    },
+    {
+      "file": "generated/recognition/eofparserplussuffix/oracle_wbtest.mbt",
+      "name": "recognition EofParserPlusSuffix 001 tokens"
+    },
+    {
+      "file": "generated/recognition/eofparserplussuffix/oracle_wbtest.mbt",
+      "name": "recognition EofParserPlusSuffix 001 generated"
+    },
+    {
+      "file": "generated/recognition/eofparserplussuffix/oracle_wbtest.mbt",
+      "name": "recognition EofParserPlusSuffix 001 default"
+    },
+    {
+      "file": "generated/recognition/eofparserplussuffix/oracle_wbtest.mbt",
+      "name": "recognition EofParserPlusSuffix 002 tokens"
+    },
+    {
+      "file": "generated/recognition/eofparserplussuffix/oracle_wbtest.mbt",
+      "name": "recognition EofParserPlusSuffix 002 generated"
+    },
+    {
+      "file": "generated/recognition/eofparserplussuffix/oracle_wbtest.mbt",
+      "name": "recognition EofParserPlusSuffix 002 default"
+    },
+    {
+      "file": "generated/recognition/eofparserplussuffix/oracle_wbtest.mbt",
+      "name": "recognition EofParserPlusSuffix 003 tokens"
+    },
+    {
+      "file": "generated/recognition/eofparserplussuffix/oracle_wbtest.mbt",
+      "name": "recognition EofParserPlusSuffix 003 generated"
+    },
+    {
+      "file": "generated/recognition/eofparserplussuffix/oracle_wbtest.mbt",
+      "name": "recognition EofParserPlusSuffix 003 default"
+    },
+    {
+      "file": "generated/recognition/eofparserplussuffix/oracle_wbtest.mbt",
+      "name": "recognition EofParserPlusSuffix 004 tokens"
+    },
+    {
+      "file": "generated/recognition/eofparserplussuffix/oracle_wbtest.mbt",
+      "name": "recognition EofParserPlusSuffix 004 generated"
+    },
+    {
+      "file": "generated/recognition/eofparserplussuffix/oracle_wbtest.mbt",
+      "name": "recognition EofParserPlusSuffix 004 default"
+    },
+    {
+      "file": "generated/recognition/eofparserplussuffix/oracle_wbtest.mbt",
+      "name": "recognition EofParserPlusSuffix 005 tokens"
+    },
+    {
+      "file": "generated/recognition/eofparserplussuffix/oracle_wbtest.mbt",
+      "name": "recognition EofParserPlusSuffix 005 generated"
+    },
+    {
+      "file": "generated/recognition/eofparserplussuffix/oracle_wbtest.mbt",
+      "name": "recognition EofParserPlusSuffix 005 default"
+    },
+    {
+      "file": "generated/recognition/eofparserplussuffix/oracle_wbtest.mbt",
+      "name": "recognition EofParserPlusSuffix 006 tokens"
+    },
+    {
+      "file": "generated/recognition/eofparserplussuffix/oracle_wbtest.mbt",
+      "name": "recognition EofParserPlusSuffix 006 generated"
+    },
+    {
+      "file": "generated/recognition/eofparserplussuffix/oracle_wbtest.mbt",
+      "name": "recognition EofParserPlusSuffix 006 default"
+    }
+  ],
+  "inputs": 122,
+  "tests": 366
+}

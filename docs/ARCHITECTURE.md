@@ -10,7 +10,9 @@ internally and its own MoonBit emitter; Java recognizer source is never emitted
 or translated. `tools/generate.py` also retains a minimal `.interp` bridge for
 runtime fixtures. Both paths feed the same checked MoonBit ATN deserializer.
 
-The lexer selects longest matches with grammar-order tie breaking, explicit
+The lexer selects longest matches with grammar-order tie breaking within one
+reach. An accepting EOF reach replaces a pre-EOF match at the same character
+position, as in LexerATNSimulator. It retains explicit
 fragment return stacks, channels, modes and built-in lexer actions. The parser
 executes the parser ATN and checks complete input. Rule results are memoized by
 rule, input position, precedence and interned caller context. Runtime execution
@@ -30,6 +32,13 @@ Caches belong to one parse and cannot retain another input's tokens or trees.
 `Grammar::parse_detailed` returns decision, full-context-fallback, DFA-state and
 cache-hit counters alongside the concrete context.
 
+Generated `parse_<rule>` methods use committed prediction via the strict
+`parse_generated` adapter. Their complete-input/error contract is preserved,
+using a synthetic `entry EOF` context; a failed predicate cannot cause a
+speculative retry of a different branch. Strict ParserAction callbacks retain
+their success-only publication contract.
+Generated `recognize` exposes committed prefix/recovery parsing and host frames.
+
 The snapshot convenience entries (`parse`/`parse_detailed`) retain completed
 entry-rule alternatives for local failure fallback. Their transactional search
 is distinct from committed ANTLR prediction in `parse_default`. Lookahead follows the DFA until the alternatives resolve, the input ends or
@@ -39,6 +48,11 @@ parses remain, the first complete grammar-order result is chosen. This does
 not claim exact ANTLR conflict resolution for every ambiguous grammar.
 Rejected input is revisited without pruning under the same shared budget to
 preserve furthest-failure expected-token diagnostics.
+
+Generated LL(1) loops test the body FIRST set, matching Java's emitted while
+guard. A missing required suffix after loop recovery is handled by
+recoverInline, preserving inserted nodes and EOF. Adaptive decisions continue
+to use SLL/LL prediction.
 
 ## Left recursion and contexts
 

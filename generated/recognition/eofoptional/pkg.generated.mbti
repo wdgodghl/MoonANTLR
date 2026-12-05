@@ -1,0 +1,66 @@
+// Generated using `moon info`, DON'T EDIT IT
+package "wdgodghl/moonantlr/generated/recognition/eofoptional"
+
+import {
+  "moonbitlang/core/json",
+  "wdgodghl/moonantlr",
+}
+
+// Values
+pub fn adaptive_decision_sites() -> Array[(Int32, Int32)]
+
+pub fn grammar() -> @moonantlr.Grammar raise @moonantlr.RuntimeError
+
+pub fn lexer_data() -> Array[Int32]
+
+pub fn parser_data() -> Array[Int32]
+
+// Errors
+
+// Types and methods
+pub struct EofOptionalLexer {
+  atn : @moonantlr.Atn
+}
+pub fn EofOptionalLexer::new() -> Self raise @moonantlr.RuntimeError
+pub fn EofOptionalLexer::tokenize(Self, String) -> Array[@moonantlr.Token] raise @moonantlr.RuntimeError
+
+pub(all) struct EofOptionalListener {
+  antlr_dispatch : Bool
+  terminal : (@moonantlr.Token) -> Unit
+  error : (@moonantlr.Token) -> Unit
+  enter : (@moonantlr.RuleContext) -> Unit
+  exit : (@moonantlr.RuleContext) -> Unit
+  enter_start : (EofOptionalStartContext) -> Unit
+  exit_start : (EofOptionalStartContext) -> Unit
+}
+pub fn EofOptionalListener::new(antlr_dispatch? : Bool) -> Self
+pub fn EofOptionalListener::walk(Self, @moonantlr.RuleContext) -> Unit
+
+pub struct EofOptionalParser {
+  grammar : @moonantlr.Grammar
+}
+pub fn EofOptionalParser::new() -> Self raise @moonantlr.RuntimeError
+pub fn EofOptionalParser::parse_start(Self, String) -> EofOptionalStartContext raise @moonantlr.RuntimeError
+pub fn EofOptionalParser::recognize(Self, String, start_rule? : Int32, work_limit? : Int32, semantics? : @moonantlr.RuleSemantics, arguments? : Map[String, @json.Json], shared? : Map[String, @json.Json], prediction_mode? : @moonantlr.PredictionMode, report_prediction? : Bool, build_tree? : Bool, diagnostic? : (@moonantlr.Diagnostic) -> Unit) -> @moonantlr.DefaultParseResult raise @moonantlr.RuntimeError
+
+pub struct EofOptionalStartContext {
+  node : @moonantlr.RuleContext
+}
+pub fn EofOptionalStartContext::alternative(Self) -> String?
+pub fn EofOptionalStartContext::from_raw(@moonantlr.RuleContext) -> Self?
+pub fn EofOptionalStartContext::get_start(Self) -> Array[Self]
+pub fn EofOptionalStartContext::get_token_A(Self) -> Array[@moonantlr.Token]
+pub fn EofOptionalStartContext::get_token_EOF(Self) -> Array[@moonantlr.Token]
+pub fn EofOptionalStartContext::raw(Self) -> @moonantlr.RuleContext
+
+pub(all) struct EofOptionalVisitor[T] {
+  terminal : (@moonantlr.Token) -> T
+  error : (@moonantlr.Token) -> T
+  visit_start : (EofOptionalStartContext, Array[T]) -> T
+}
+pub fn[T] EofOptionalVisitor::new(terminal~ : (@moonantlr.Token) -> T, rule~ : (@moonantlr.RuleContext, Array[T]) -> T, error? : (@moonantlr.Token) -> T) -> Self[T]
+pub fn[T] EofOptionalVisitor::visit(Self[T], @moonantlr.RuleContext) -> T
+
+// Type aliases
+
+// Traits

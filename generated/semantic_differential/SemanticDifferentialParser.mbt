@@ -93,6 +93,36 @@ pub fn SemanticDifferentialParser::new() -> SemanticDifferentialParser raise @ru
 }
 
 ///|
+pub fn SemanticDifferentialParser::recognize(
+  self : SemanticDifferentialParser,
+  source : String,
+  start_rule~ : Int32 = 0,
+  work_limit~ : Int32 = 1_000_000,
+  semantics? : @runtime.RuleSemantics,
+  arguments~ : Map[String, Json] = Map([]),
+  shared~ : Map[String, Json] = Map([]),
+  prediction_mode~ : @runtime.PredictionMode = @runtime.LL,
+  report_prediction~ : Bool = false,
+  build_tree~ : Bool = true,
+  diagnostic? : (@runtime.Diagnostic) -> Unit,
+  predicate? : @runtime.ParserPredicate,
+) -> @runtime.DefaultParseResult raise @runtime.RuntimeError {
+  self.grammar.parse_default(
+    source,
+    start_rule~,
+    work_limit~,
+    semantics?,
+    arguments~,
+    shared~,
+    prediction_mode~,
+    report_prediction~,
+    build_tree~,
+    diagnostic?,
+    predicate?,
+  )
+}
+
+///|
 pub struct SemanticDifferentialEntryContext {
   node : @runtime.RuleContext
 }
@@ -121,7 +151,7 @@ pub fn SemanticDifferentialParser::parse_entry(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> SemanticDifferentialEntryContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=0, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=0, predicate?), }
 }
 
 ///|
@@ -195,7 +225,7 @@ pub fn SemanticDifferentialParser::parse_left(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> SemanticDifferentialLeftContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=1, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=1, predicate?), }
 }
 
 ///|
@@ -251,7 +281,7 @@ pub fn SemanticDifferentialParser::parse_right(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> SemanticDifferentialRightContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=2, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=2, predicate?), }
 }
 
 ///|
@@ -307,7 +337,7 @@ pub fn SemanticDifferentialParser::parse_combined(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> SemanticDifferentialCombinedContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=3, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=3, predicate?), }
 }
 
 ///|
@@ -370,7 +400,7 @@ pub fn SemanticDifferentialParser::parse_local(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> SemanticDifferentialLocalContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=4, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=4, predicate?), }
 }
 
 ///|
@@ -447,7 +477,7 @@ pub fn SemanticDifferentialParser::parse_parameterized(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> SemanticDifferentialParameterizedContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=5, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=5, predicate?), }
 }
 
 ///|
@@ -512,7 +542,7 @@ pub fn SemanticDifferentialParser::parse_child(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> SemanticDifferentialChildContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=6, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=6, predicate?), }
 }
 
 ///|

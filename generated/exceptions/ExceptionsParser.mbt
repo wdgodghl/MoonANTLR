@@ -91,6 +91,38 @@ pub fn ExceptionsParser::new() -> ExceptionsParser raise @runtime.RuntimeError {
 }
 
 ///|
+pub fn ExceptionsParser::recognize(
+  self : ExceptionsParser,
+  source : String,
+  start_rule~ : Int32 = 0,
+  work_limit~ : Int32 = 1_000_000,
+  semantics? : @runtime.RuleSemantics,
+  arguments~ : Map[String, Json] = Map([]),
+  shared~ : Map[String, Json] = Map([]),
+  prediction_mode~ : @runtime.PredictionMode = @runtime.LL,
+  report_prediction~ : Bool = false,
+  build_tree~ : Bool = true,
+  diagnostic? : (@runtime.Diagnostic) -> Unit,
+  predicate? : @runtime.ParserPredicate,
+  parser_action? : @runtime.ParserAction,
+) -> @runtime.DefaultParseResult raise @runtime.RuntimeError {
+  self.grammar.parse_default(
+    source,
+    start_rule~,
+    work_limit~,
+    semantics?,
+    arguments~,
+    shared~,
+    prediction_mode~,
+    report_prediction~,
+    build_tree~,
+    diagnostic?,
+    predicate?,
+    parser_action?,
+  )
+}
+
+///|
 pub struct ExceptionsCaughtContext {
   node : @runtime.RuleContext
 }
@@ -121,7 +153,7 @@ pub fn ExceptionsParser::parse_caught(
   parser_action? : @runtime.ParserAction,
 ) -> ExceptionsCaughtContext raise @runtime.RuntimeError {
   {
-    node: self.grammar.parse_context(
+    node: self.grammar.parse_generated(
       source,
       start_rule=0,
       predicate?,
@@ -190,7 +222,7 @@ pub fn ExceptionsParser::parse_caught_host(
   parser_action? : @runtime.ParserAction,
 ) -> ExceptionsCaught_hostContext raise @runtime.RuntimeError {
   {
-    node: self.grammar.parse_context(
+    node: self.grammar.parse_generated(
       source,
       start_rule=1,
       predicate?,
@@ -254,7 +286,7 @@ pub fn ExceptionsParser::parse_specific(
   parser_action? : @runtime.ParserAction,
 ) -> ExceptionsSpecificContext raise @runtime.RuntimeError {
   {
-    node: self.grammar.parse_context(
+    node: self.grammar.parse_generated(
       source,
       start_rule=2,
       predicate?,
@@ -330,7 +362,7 @@ pub fn ExceptionsParser::parse_predicate_failure(
   parser_action? : @runtime.ParserAction,
 ) -> ExceptionsPredicate_failureContext raise @runtime.RuntimeError {
   {
-    node: self.grammar.parse_context(
+    node: self.grammar.parse_generated(
       source,
       start_rule=3,
       predicate?,
@@ -394,7 +426,7 @@ pub fn ExceptionsParser::parse_outer(
   parser_action? : @runtime.ParserAction,
 ) -> ExceptionsOuterContext raise @runtime.RuntimeError {
   {
-    node: self.grammar.parse_context(
+    node: self.grammar.parse_generated(
       source,
       start_rule=4,
       predicate?,
@@ -467,7 +499,7 @@ pub fn ExceptionsParser::parse_nested_callee(
   parser_action? : @runtime.ParserAction,
 ) -> ExceptionsNested_calleeContext raise @runtime.RuntimeError {
   {
-    node: self.grammar.parse_context(
+    node: self.grammar.parse_generated(
       source,
       start_rule=5,
       predicate?,

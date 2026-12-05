@@ -2,6 +2,7 @@
 package "wdgodghl/moonantlr/generated/upstream/parsererrors_multitokendeletionbeforeloop"
 
 import {
+  "moonbitlang/core/json",
   "wdgodghl/moonantlr",
 }
 
@@ -51,6 +52,7 @@ pub struct TParser {
 }
 pub fn TParser::new() -> Self raise @moonantlr.RuntimeError
 pub fn TParser::parse_a(Self, String) -> TAContext raise @moonantlr.RuntimeError
+pub fn TParser::recognize(Self, String, start_rule? : Int32, work_limit? : Int32, semantics? : @moonantlr.RuleSemantics, arguments? : Map[String, @json.Json], shared? : Map[String, @json.Json], prediction_mode? : @moonantlr.PredictionMode, report_prediction? : Bool, build_tree? : Bool, diagnostic? : (@moonantlr.Diagnostic) -> Unit) -> @moonantlr.DefaultParseResult raise @moonantlr.RuntimeError
 
 // Type aliases
 

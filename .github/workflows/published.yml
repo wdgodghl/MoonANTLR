@@ -6,7 +6,7 @@ on:
       version:
         description: Immutable Mooncakes version matching this commit
         required: true
-        default: "0.2.2"
+        default: "0.2.3"
 
 permissions:
   contents: read

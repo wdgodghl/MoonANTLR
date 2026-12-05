@@ -66,6 +66,36 @@ pub fn ControlParser::new() -> ControlParser raise @runtime.RuntimeError {
 }
 
 ///|
+pub fn ControlParser::recognize(
+  self : ControlParser,
+  source : String,
+  start_rule~ : Int32 = 0,
+  work_limit~ : Int32 = 1_000_000,
+  semantics? : @runtime.RuleSemantics,
+  arguments~ : Map[String, Json] = Map([]),
+  shared~ : Map[String, Json] = Map([]),
+  prediction_mode~ : @runtime.PredictionMode = @runtime.LL,
+  report_prediction~ : Bool = false,
+  build_tree~ : Bool = true,
+  diagnostic? : (@runtime.Diagnostic) -> Unit,
+  parser_action? : @runtime.ParserAction,
+) -> @runtime.DefaultParseResult raise @runtime.RuntimeError {
+  self.grammar.parse_default(
+    source,
+    start_rule~,
+    work_limit~,
+    semantics?,
+    arguments~,
+    shared~,
+    prediction_mode~,
+    report_prediction~,
+    build_tree~,
+    diagnostic?,
+    parser_action?,
+  )
+}
+
+///|
 pub struct ControlDocumentContext {
   node : @runtime.RuleContext
 }
@@ -94,7 +124,7 @@ pub fn ControlParser::parse_document(
   source : String,
   parser_action? : @runtime.ParserAction,
 ) -> ControlDocumentContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=0, parser_action?), }
+  { node: self.grammar.parse_generated(source, start_rule=0, parser_action?), }
 }
 
 ///|
@@ -162,7 +192,7 @@ pub fn ControlParser::parse_branch(
   source : String,
   parser_action? : @runtime.ParserAction,
 ) -> ControlBranchContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=1, parser_action?), }
+  { node: self.grammar.parse_generated(source, start_rule=1, parser_action?), }
 }
 
 ///|
@@ -237,7 +267,7 @@ pub fn ControlParser::parse_toggle(
   source : String,
   parser_action? : @runtime.ParserAction,
 ) -> ControlToggleContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=2, parser_action?), }
+  { node: self.grammar.parse_generated(source, start_rule=2, parser_action?), }
 }
 
 ///|
@@ -316,7 +346,7 @@ pub fn ControlParser::parse_child(
   source : String,
   parser_action? : @runtime.ParserAction,
 ) -> ControlChildContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=3, parser_action?), }
+  { node: self.grammar.parse_generated(source, start_rule=3, parser_action?), }
 }
 
 ///|
@@ -368,7 +398,7 @@ pub fn ControlParser::parse_boundaries(
   source : String,
   parser_action? : @runtime.ParserAction,
 ) -> ControlBoundariesContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=4, parser_action?), }
+  { node: self.grammar.parse_generated(source, start_rule=4, parser_action?), }
 }
 
 ///|
@@ -443,7 +473,7 @@ pub fn ControlParser::parse_empty(
   source : String,
   parser_action? : @runtime.ParserAction,
 ) -> ControlEmptyContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=5, parser_action?), }
+  { node: self.grammar.parse_generated(source, start_rule=5, parser_action?), }
 }
 
 ///|

@@ -412,7 +412,11 @@ fn DefaultParser::rule(
           })
         }
         let report_start = self.predictor.events.length()
-        let alts = if (
+        let alts = if self.grammar.parser.adaptive_metadata &&
+          !self.grammar.parser.adaptive_decisions.contains(state_id) &&
+          (state.kind == 10 || state.kind == 11) {
+          self.predictor.ll1_loop(state_id, precedence, token.kind)
+        } else if (
             self.grammar.parser.adaptive_metadata &&
             self.grammar.parser.adaptive_decisions.contains(state_id)
           ) ||

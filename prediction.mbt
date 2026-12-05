@@ -477,3 +477,34 @@ fn Predictor::predict(
   self.fallbacks += 1
   self.simulate(self.start(state, precedence, context), tokens, pos)
 }
+
+///|
+/// Java's generated LL(1) while guard tests the loop body FIRST set only.
+/// A token outside it exits the loop even if the required suffix is missing;
+/// match/recoverInline, rather than adaptive prediction, recovers that suffix.
+fn Predictor::ll1_loop(
+  self : Predictor,
+  state : Int32,
+  precedence : Int32,
+  token : Int32,
+) -> Array[Int32] raise RuntimeError {
+  self.decisions += 1
+  let entry = self.states[self.start(state, precedence, 0)]
+  let mut exit = -1
+  for i, edge in self.atn.states[state].edges {
+    if self.atn.states[edge.target].kind == 12 {
+      exit = i
+    }
+  }
+  for cfg in entry.configs {
+    if cfg.alt != exit &&
+      self.atn.matches(self.atn.states[cfg.state].edges[cfg.edge], token) {
+      return [cfg.alt]
+    }
+  }
+  if exit < 0 {
+    []
+  } else {
+    [exit]
+  }
+}

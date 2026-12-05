@@ -70,6 +70,34 @@ pub fn DecisionsParser::new() -> DecisionsParser raise @runtime.RuntimeError {
 }
 
 ///|
+pub fn DecisionsParser::recognize(
+  self : DecisionsParser,
+  source : String,
+  start_rule~ : Int32 = 0,
+  work_limit~ : Int32 = 1_000_000,
+  semantics? : @runtime.RuleSemantics,
+  arguments~ : Map[String, Json] = Map([]),
+  shared~ : Map[String, Json] = Map([]),
+  prediction_mode~ : @runtime.PredictionMode = @runtime.LL,
+  report_prediction~ : Bool = false,
+  build_tree~ : Bool = true,
+  diagnostic? : (@runtime.Diagnostic) -> Unit,
+) -> @runtime.DefaultParseResult raise @runtime.RuntimeError {
+  self.grammar.parse_default(
+    source,
+    start_rule~,
+    work_limit~,
+    semantics?,
+    arguments~,
+    shared~,
+    prediction_mode~,
+    report_prediction~,
+    build_tree~,
+    diagnostic?,
+  )
+}
+
+///|
 pub struct DecisionsDocumentContext {
   node : @runtime.RuleContext
 }
@@ -97,7 +125,7 @@ pub fn DecisionsParser::parse_document(
   self : DecisionsParser,
   source : String,
 ) -> DecisionsDocumentContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=0), }
+  { node: self.grammar.parse_generated(source, start_rule=0), }
 }
 
 ///|
@@ -157,7 +185,7 @@ pub fn DecisionsParser::parse_item(
   self : DecisionsParser,
   source : String,
 ) -> DecisionsItemContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=1), }
+  { node: self.grammar.parse_generated(source, start_rule=1), }
 }
 
 ///|
@@ -268,7 +296,7 @@ pub fn DecisionsParser::parse_choice(
   self : DecisionsParser,
   source : String,
 ) -> DecisionsChoiceContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=2), }
+  { node: self.grammar.parse_generated(source, start_rule=2), }
 }
 
 ///|
@@ -393,7 +421,7 @@ pub fn DecisionsParser::parse_sequence(
   self : DecisionsParser,
   source : String,
 ) -> DecisionsSequenceContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=3), }
+  { node: self.grammar.parse_generated(source, start_rule=3), }
 }
 
 ///|
@@ -446,7 +474,7 @@ pub fn DecisionsParser::parse_longChoice(
   self : DecisionsParser,
   source : String,
 ) -> DecisionsLongChoiceContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=4), }
+  { node: self.grammar.parse_generated(source, start_rule=4), }
 }
 
 ///|
@@ -522,7 +550,7 @@ pub fn DecisionsParser::parse_either(
   self : DecisionsParser,
   source : String,
 ) -> DecisionsEitherContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=5), }
+  { node: self.grammar.parse_generated(source, start_rule=5), }
 }
 
 ///|
@@ -582,7 +610,7 @@ pub fn DecisionsParser::parse_first(
   self : DecisionsParser,
   source : String,
 ) -> DecisionsFirstContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=6), }
+  { node: self.grammar.parse_generated(source, start_rule=6), }
 }
 
 ///|
@@ -635,7 +663,7 @@ pub fn DecisionsParser::parse_second(
   self : DecisionsParser,
   source : String,
 ) -> DecisionsSecondContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=7), }
+  { node: self.grammar.parse_generated(source, start_rule=7), }
 }
 
 ///|

@@ -1496,6 +1496,36 @@ pub fn CSharpParser::new() -> CSharpParser raise @runtime.RuntimeError {
 }
 
 ///|
+pub fn CSharpParser::recognize(
+  self : CSharpParser,
+  source : String,
+  start_rule~ : Int32 = 0,
+  work_limit~ : Int32 = 1_000_000,
+  semantics? : @runtime.RuleSemantics,
+  arguments~ : Map[String, Json] = Map([]),
+  shared~ : Map[String, Json] = Map([]),
+  prediction_mode~ : @runtime.PredictionMode = @runtime.LL,
+  report_prediction~ : Bool = false,
+  build_tree~ : Bool = true,
+  diagnostic? : (@runtime.Diagnostic) -> Unit,
+  predicate? : @runtime.ParserPredicate,
+) -> @runtime.DefaultParseResult raise @runtime.RuntimeError {
+  self.grammar.parse_default(
+    source,
+    start_rule~,
+    work_limit~,
+    semantics?,
+    arguments~,
+    shared~,
+    prediction_mode~,
+    report_prediction~,
+    build_tree~,
+    diagnostic?,
+    predicate?,
+  )
+}
+
+///|
 pub struct CSharpParserCompilation_unitContext {
   node : @runtime.RuleContext
 }
@@ -1524,7 +1554,7 @@ pub fn CSharpParser::parse_compilation_unit(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserCompilation_unitContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=0, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=0, predicate?), }
 }
 
 ///|
@@ -1623,7 +1653,7 @@ pub fn CSharpParser::parse_namespace_or_type_name(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserNamespace_or_type_nameContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=1, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=1, predicate?), }
 }
 
 ///|
@@ -1706,7 +1736,7 @@ pub fn CSharpParser::parse_type_(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserType_Context raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=2, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=2, predicate?), }
 }
 
 ///|
@@ -1785,7 +1815,7 @@ pub fn CSharpParser::parse_base_type(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserBase_typeContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=3, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=3, predicate?), }
 }
 
 ///|
@@ -1875,7 +1905,7 @@ pub fn CSharpParser::parse_tuple_type(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserTuple_typeContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=4, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=4, predicate?), }
 }
 
 ///|
@@ -1954,7 +1984,7 @@ pub fn CSharpParser::parse_tuple_element(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserTuple_elementContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=5, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=5, predicate?), }
 }
 
 ///|
@@ -2019,7 +2049,7 @@ pub fn CSharpParser::parse_simple_type(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserSimple_typeContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=6, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=6, predicate?), }
 }
 
 ///|
@@ -2084,7 +2114,7 @@ pub fn CSharpParser::parse_numeric_type(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserNumeric_typeContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=7, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=7, predicate?), }
 }
 
 ///|
@@ -2158,7 +2188,7 @@ pub fn CSharpParser::parse_integral_type(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserIntegral_typeContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=8, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=8, predicate?), }
 }
 
 ///|
@@ -2270,7 +2300,7 @@ pub fn CSharpParser::parse_floating_point_type(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserFloating_point_typeContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=9, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=9, predicate?), }
 }
 
 ///|
@@ -2333,7 +2363,7 @@ pub fn CSharpParser::parse_class_type(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserClass_typeContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=10, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=10, predicate?), }
 }
 
 ///|
@@ -2412,7 +2442,7 @@ pub fn CSharpParser::parse_type_argument_list(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserType_argument_listContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=11, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=11, predicate?), }
 }
 
 ///|
@@ -2489,7 +2519,7 @@ pub fn CSharpParser::parse_argument_list(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserArgument_listContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=12, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=12, predicate?), }
 }
 
 ///|
@@ -2554,7 +2584,7 @@ pub fn CSharpParser::parse_argument(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserArgumentContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=13, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=13, predicate?), }
 }
 
 ///|
@@ -2670,7 +2700,7 @@ pub fn CSharpParser::parse_expression(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserExpressionContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=14, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=14, predicate?), }
 }
 
 ///|
@@ -2744,7 +2774,7 @@ pub fn CSharpParser::parse_non_assignment_expression(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserNon_assignment_expressionContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=15, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=15, predicate?), }
 }
 
 ///|
@@ -2820,7 +2850,7 @@ pub fn CSharpParser::parse_assignment(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserAssignmentContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=16, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=16, predicate?), }
 }
 
 ///|
@@ -2912,7 +2942,7 @@ pub fn CSharpParser::parse_assignment_operator(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserAssignment_operatorContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=17, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=17, predicate?), }
 }
 
 ///|
@@ -3040,7 +3070,7 @@ pub fn CSharpParser::parse_conditional_expression(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserConditional_expressionContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=18, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=18, predicate?), }
 }
 
 ///|
@@ -3121,7 +3151,7 @@ pub fn CSharpParser::parse_null_coalescing_expression(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserNull_coalescing_expressionContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=19, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=19, predicate?), }
 }
 
 ///|
@@ -3195,7 +3225,7 @@ pub fn CSharpParser::parse_conditional_or_expression(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserConditional_or_expressionContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=20, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=20, predicate?), }
 }
 
 ///|
@@ -3260,7 +3290,7 @@ pub fn CSharpParser::parse_conditional_and_expression(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserConditional_and_expressionContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=21, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=21, predicate?), }
 }
 
 ///|
@@ -3325,7 +3355,7 @@ pub fn CSharpParser::parse_inclusive_or_expression(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserInclusive_or_expressionContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=22, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=22, predicate?), }
 }
 
 ///|
@@ -3390,7 +3420,7 @@ pub fn CSharpParser::parse_exclusive_or_expression(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserExclusive_or_expressionContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=23, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=23, predicate?), }
 }
 
 ///|
@@ -3455,7 +3485,7 @@ pub fn CSharpParser::parse_and_expression(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserAnd_expressionContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=24, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=24, predicate?), }
 }
 
 ///|
@@ -3520,7 +3550,7 @@ pub fn CSharpParser::parse_equality_expression(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserEquality_expressionContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=25, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=25, predicate?), }
 }
 
 ///|
@@ -3592,7 +3622,7 @@ pub fn CSharpParser::parse_relational_expression(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserRelational_expressionContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=26, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=26, predicate?), }
 }
 
 ///|
@@ -3706,7 +3736,7 @@ pub fn CSharpParser::parse_shift_expression(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserShift_expressionContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=27, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=27, predicate?), }
 }
 
 ///|
@@ -3780,7 +3810,7 @@ pub fn CSharpParser::parse_additive_expression(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserAdditive_expressionContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=28, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=28, predicate?), }
 }
 
 ///|
@@ -3852,7 +3882,7 @@ pub fn CSharpParser::parse_multiplicative_expression(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserMultiplicative_expressionContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=29, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=29, predicate?), }
 }
 
 ///|
@@ -3931,7 +3961,7 @@ pub fn CSharpParser::parse_switch_expression(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserSwitch_expressionContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=30, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=30, predicate?), }
 }
 
 ///|
@@ -4026,7 +4056,7 @@ pub fn CSharpParser::parse_switch_expression_arms(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserSwitch_expression_armsContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=31, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=31, predicate?), }
 }
 
 ///|
@@ -4091,7 +4121,7 @@ pub fn CSharpParser::parse_switch_expression_arm(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserSwitch_expression_armContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=32, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=32, predicate?), }
 }
 
 ///|
@@ -4176,7 +4206,7 @@ pub fn CSharpParser::parse_range_expression(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserRange_expressionContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=33, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=33, predicate?), }
 }
 
 ///|
@@ -4241,7 +4271,7 @@ pub fn CSharpParser::parse_unary_expression(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserUnary_expressionContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=34, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=34, predicate?), }
 }
 
 ///|
@@ -4378,7 +4408,7 @@ pub fn CSharpParser::parse_cast_expression(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserCast_expressionContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=35, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=35, predicate?), }
 }
 
 ///|
@@ -4457,7 +4487,7 @@ pub fn CSharpParser::parse_primary_expression(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserPrimary_expressionContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=36, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=36, predicate?), }
 }
 
 ///|
@@ -4588,7 +4618,7 @@ pub fn CSharpParser::parse_primary_expression_start(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserPrimary_expression_startContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=37, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=37, predicate?), }
 }
 
 ///|
@@ -5461,7 +5491,7 @@ pub fn CSharpParser::parse_throwable_expression(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserThrowable_expressionContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=38, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=38, predicate?), }
 }
 
 ///|
@@ -5528,7 +5558,7 @@ pub fn CSharpParser::parse_throw_expression(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserThrow_expressionContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=39, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=39, predicate?), }
 }
 
 ///|
@@ -5593,7 +5623,7 @@ pub fn CSharpParser::parse_member_access(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserMember_accessContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=40, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=40, predicate?), }
 }
 
 ///|
@@ -5674,7 +5704,7 @@ pub fn CSharpParser::parse_bracket_expression(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserBracket_expressionContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=41, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=41, predicate?), }
 }
 
 ///|
@@ -5760,7 +5790,7 @@ pub fn CSharpParser::parse_indexer_argument(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserIndexer_argumentContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=42, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=42, predicate?), }
 }
 
 ///|
@@ -5834,7 +5864,7 @@ pub fn CSharpParser::parse_predefined_type(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserPredefined_typeContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=43, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=43, predicate?), }
 }
 
 ///|
@@ -5988,7 +6018,7 @@ pub fn CSharpParser::parse_expression_list(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserExpression_listContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=44, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=44, predicate?), }
 }
 
 ///|
@@ -6053,7 +6083,7 @@ pub fn CSharpParser::parse_object_or_collection_initializer(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserObject_or_collection_initializerContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=45, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=45, predicate?), }
 }
 
 ///|
@@ -6120,7 +6150,7 @@ pub fn CSharpParser::parse_object_initializer(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserObject_initializerContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=46, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=46, predicate?), }
 }
 
 ///|
@@ -6199,7 +6229,7 @@ pub fn CSharpParser::parse_member_initializer_list(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserMember_initializer_listContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=47, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=47, predicate?), }
 }
 
 ///|
@@ -6264,7 +6294,7 @@ pub fn CSharpParser::parse_member_initializer(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserMember_initializerContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=48, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=48, predicate?), }
 }
 
 ///|
@@ -6361,7 +6391,7 @@ pub fn CSharpParser::parse_initializer_value(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserInitializer_valueContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=49, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=49, predicate?), }
 }
 
 ///|
@@ -6428,7 +6458,7 @@ pub fn CSharpParser::parse_collection_initializer(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserCollection_initializerContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=50, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=50, predicate?), }
 }
 
 ///|
@@ -6507,7 +6537,7 @@ pub fn CSharpParser::parse_element_initializer(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserElement_initializerContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=51, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=51, predicate?), }
 }
 
 ///|
@@ -6588,7 +6618,7 @@ pub fn CSharpParser::parse_anonymous_object_initializer(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserAnonymous_object_initializerContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=52, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=52, predicate?), }
 }
 
 ///|
@@ -6667,7 +6697,7 @@ pub fn CSharpParser::parse_member_declarator_list(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserMember_declarator_listContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=53, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=53, predicate?), }
 }
 
 ///|
@@ -6732,7 +6762,7 @@ pub fn CSharpParser::parse_member_declarator(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserMember_declaratorContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=54, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=54, predicate?), }
 }
 
 ///|
@@ -6815,7 +6845,7 @@ pub fn CSharpParser::parse_unbound_type_name(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserUnbound_type_nameContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=55, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=55, predicate?), }
 }
 
 ///|
@@ -6896,7 +6926,7 @@ pub fn CSharpParser::parse_generic_dimension_specifier(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserGeneric_dimension_specifierContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=56, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=56, predicate?), }
 }
 
 ///|
@@ -6966,7 +6996,7 @@ pub fn CSharpParser::parse_isType(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserIsTypeContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=57, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=57, predicate?), }
 }
 
 ///|
@@ -7063,7 +7093,7 @@ pub fn CSharpParser::parse_isTypePatternArms(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserIsTypePatternArmsContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=58, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=58, predicate?), }
 }
 
 ///|
@@ -7142,7 +7172,7 @@ pub fn CSharpParser::parse_isTypePatternArm(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserIsTypePatternArmContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=59, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=59, predicate?), }
 }
 
 ///|
@@ -7216,7 +7246,7 @@ pub fn CSharpParser::parse_lambda_expression(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserLambda_expressionContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=60, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=60, predicate?), }
 }
 
 ///|
@@ -7299,7 +7329,7 @@ pub fn CSharpParser::parse_anonymous_function_signature(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserAnonymous_function_signatureContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=61, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=61, predicate?), }
 }
 
 ///|
@@ -7393,7 +7423,7 @@ pub fn CSharpParser::parse_explicit_anonymous_function_parameter_list(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserExplicit_anonymous_function_parameter_listContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=62, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=62, predicate?), }
 }
 
 ///|
@@ -7462,7 +7492,7 @@ pub fn CSharpParser::parse_explicit_anonymous_function_parameter(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserExplicit_anonymous_function_parameterContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=63, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=63, predicate?), }
 }
 
 ///|
@@ -7557,7 +7587,7 @@ pub fn CSharpParser::parse_implicit_anonymous_function_parameter_list(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserImplicit_anonymous_function_parameter_listContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=64, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=64, predicate?), }
 }
 
 ///|
@@ -7624,7 +7654,7 @@ pub fn CSharpParser::parse_anonymous_function_body(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserAnonymous_function_bodyContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=65, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=65, predicate?), }
 }
 
 ///|
@@ -7689,7 +7719,7 @@ pub fn CSharpParser::parse_query_expression(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserQuery_expressionContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=66, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=66, predicate?), }
 }
 
 ///|
@@ -7756,7 +7786,7 @@ pub fn CSharpParser::parse_from_clause(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserFrom_clauseContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=67, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=67, predicate?), }
 }
 
 ///|
@@ -7844,7 +7874,7 @@ pub fn CSharpParser::parse_query_body(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserQuery_bodyContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=68, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=68, predicate?), }
 }
 
 ///|
@@ -7920,7 +7950,7 @@ pub fn CSharpParser::parse_query_body_clause(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserQuery_body_clauseContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=69, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=69, predicate?), }
 }
 
 ///|
@@ -8014,7 +8044,7 @@ pub fn CSharpParser::parse_let_clause(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserLet_clauseContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=70, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=70, predicate?), }
 }
 
 ///|
@@ -8095,7 +8125,7 @@ pub fn CSharpParser::parse_where_clause(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserWhere_clauseContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=71, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=71, predicate?), }
 }
 
 ///|
@@ -8160,7 +8190,7 @@ pub fn CSharpParser::parse_combined_join_clause(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserCombined_join_clauseContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=72, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=72, predicate?), }
 }
 
 ///|
@@ -8269,7 +8299,7 @@ pub fn CSharpParser::parse_orderby_clause(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserOrderby_clauseContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=73, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=73, predicate?), }
 }
 
 ///|
@@ -8341,7 +8371,7 @@ pub fn CSharpParser::parse_ordering(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserOrderingContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=74, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=74, predicate?), }
 }
 
 ///|
@@ -8420,7 +8450,7 @@ pub fn CSharpParser::parse_select_or_group_clause(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserSelect_or_group_clauseContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=75, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=75, predicate?), }
 }
 
 ///|
@@ -8499,7 +8529,7 @@ pub fn CSharpParser::parse_query_continuation(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserQuery_continuationContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=76, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=76, predicate?), }
 }
 
 ///|
@@ -8573,7 +8603,7 @@ pub fn CSharpParser::parse_statement(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserStatementContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=77, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=77, predicate?), }
 }
 
 ///|
@@ -8649,7 +8679,7 @@ pub fn CSharpParser::parse_declarationStatement(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserDeclarationStatementContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=78, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=78, predicate?), }
 }
 
 ///|
@@ -8732,7 +8762,7 @@ pub fn CSharpParser::parse_local_function_declaration(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserLocal_function_declarationContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=79, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=79, predicate?), }
 }
 
 ///|
@@ -8799,7 +8829,7 @@ pub fn CSharpParser::parse_local_function_header(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserLocal_function_headerContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=80, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=80, predicate?), }
 }
 
 ///|
@@ -8916,7 +8946,7 @@ pub fn CSharpParser::parse_local_function_modifiers(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserLocal_function_modifiersContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=81, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=81, predicate?), }
 }
 
 ///|
@@ -8986,7 +9016,7 @@ pub fn CSharpParser::parse_local_function_body(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserLocal_function_bodyContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=82, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=82, predicate?), }
 }
 
 ///|
@@ -9067,7 +9097,7 @@ pub fn CSharpParser::parse_labeled_Statement(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserLabeled_StatementContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=83, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=83, predicate?), }
 }
 
 ///|
@@ -9141,7 +9171,7 @@ pub fn CSharpParser::parse_embedded_statement(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserEmbedded_statementContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=84, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=84, predicate?), }
 }
 
 ///|
@@ -9206,7 +9236,7 @@ pub fn CSharpParser::parse_simple_embedded_statement(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserSimple_embedded_statementContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=85, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=85, predicate?), }
 }
 
 ///|
@@ -10294,7 +10324,7 @@ pub fn CSharpParser::parse_block(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserBlockContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=86, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=86, predicate?), }
 }
 
 ///|
@@ -10364,7 +10394,7 @@ pub fn CSharpParser::parse_local_variable_declaration(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserLocal_variable_declarationContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=87, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=87, predicate?), }
 }
 
 ///|
@@ -10484,7 +10514,7 @@ pub fn CSharpParser::parse_local_variable_type(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserLocal_variable_typeContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=88, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=88, predicate?), }
 }
 
 ///|
@@ -10547,7 +10577,7 @@ pub fn CSharpParser::parse_local_variable_declarator(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserLocal_variable_declaratorContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=89, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=89, predicate?), }
 }
 
 ///|
@@ -10628,7 +10658,7 @@ pub fn CSharpParser::parse_local_variable_initializer(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserLocal_variable_initializerContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=90, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=90, predicate?), }
 }
 
 ///|
@@ -10704,7 +10734,7 @@ pub fn CSharpParser::parse_local_constant_declaration(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserLocal_constant_declarationContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=91, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=91, predicate?), }
 }
 
 ///|
@@ -10776,7 +10806,7 @@ pub fn CSharpParser::parse_if_body(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserIf_bodyContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=92, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=92, predicate?), }
 }
 
 ///|
@@ -10839,7 +10869,7 @@ pub fn CSharpParser::parse_switch_section(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserSwitch_sectionContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=93, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=93, predicate?), }
 }
 
 ///|
@@ -10906,7 +10936,7 @@ pub fn CSharpParser::parse_switch_label(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserSwitch_labelContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=94, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=94, predicate?), }
 }
 
 ///|
@@ -10994,7 +11024,7 @@ pub fn CSharpParser::parse_case_guard(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserCase_guardContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=95, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=95, predicate?), }
 }
 
 ///|
@@ -11059,7 +11089,7 @@ pub fn CSharpParser::parse_statement_list(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserStatement_listContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=96, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=96, predicate?), }
 }
 
 ///|
@@ -11117,7 +11147,7 @@ pub fn CSharpParser::parse_for_initializer(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserFor_initializerContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=97, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=97, predicate?), }
 }
 
 ///|
@@ -11191,7 +11221,7 @@ pub fn CSharpParser::parse_for_iterator(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserFor_iteratorContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=98, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=98, predicate?), }
 }
 
 ///|
@@ -11256,7 +11286,7 @@ pub fn CSharpParser::parse_catch_clauses(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserCatch_clausesContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=99, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=99, predicate?), }
 }
 
 ///|
@@ -11323,7 +11353,7 @@ pub fn CSharpParser::parse_specific_catch_clause(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserSpecific_catch_clauseContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=100, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=100, predicate?), }
 }
 
 ///|
@@ -11427,7 +11457,7 @@ pub fn CSharpParser::parse_general_catch_clause(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserGeneral_catch_clauseContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=101, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=101, predicate?), }
 }
 
 ///|
@@ -11499,7 +11529,7 @@ pub fn CSharpParser::parse_exception_filter(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserException_filterContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=102, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=102, predicate?), }
 }
 
 ///|
@@ -11578,7 +11608,7 @@ pub fn CSharpParser::parse_finally_clause(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserFinally_clauseContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=103, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=103, predicate?), }
 }
 
 ///|
@@ -11641,7 +11671,7 @@ pub fn CSharpParser::parse_resource_acquisition(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserResource_acquisitionContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=104, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=104, predicate?), }
 }
 
 ///|
@@ -11708,7 +11738,7 @@ pub fn CSharpParser::parse_namespace_declaration(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserNamespace_declarationContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=105, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=105, predicate?), }
 }
 
 ///|
@@ -11798,7 +11828,7 @@ pub fn CSharpParser::parse_qualified_identifier(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserQualified_identifierContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=106, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=106, predicate?), }
 }
 
 ///|
@@ -11863,7 +11893,7 @@ pub fn CSharpParser::parse_namespace_body(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserNamespace_bodyContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=107, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=107, predicate?), }
 }
 
 ///|
@@ -11953,7 +11983,7 @@ pub fn CSharpParser::parse_extern_alias_directives(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserExtern_alias_directivesContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=108, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=108, predicate?), }
 }
 
 ///|
@@ -12011,7 +12041,7 @@ pub fn CSharpParser::parse_extern_alias_directive(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserExtern_alias_directiveContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=109, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=109, predicate?), }
 }
 
 ///|
@@ -12090,7 +12120,7 @@ pub fn CSharpParser::parse_using_directives(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserUsing_directivesContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=110, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=110, predicate?), }
 }
 
 ///|
@@ -12148,7 +12178,7 @@ pub fn CSharpParser::parse_using_directive(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserUsing_directiveContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=111, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=111, predicate?), }
 }
 
 ///|
@@ -12341,7 +12371,7 @@ pub fn CSharpParser::parse_namespace_member_declarations(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserNamespace_member_declarationsContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=112, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=112, predicate?), }
 }
 
 ///|
@@ -12399,7 +12429,7 @@ pub fn CSharpParser::parse_namespace_member_declaration(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserNamespace_member_declarationContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=113, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=113, predicate?), }
 }
 
 ///|
@@ -12466,7 +12496,7 @@ pub fn CSharpParser::parse_type_declaration(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserType_declarationContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=114, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=114, predicate?), }
 }
 
 ///|
@@ -12578,7 +12608,7 @@ pub fn CSharpParser::parse_qualified_alias_member(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserQualified_alias_memberContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=115, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=115, predicate?), }
 }
 
 ///|
@@ -12652,7 +12682,7 @@ pub fn CSharpParser::parse_type_parameter_list(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserType_parameter_listContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=116, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=116, predicate?), }
 }
 
 ///|
@@ -12731,7 +12761,7 @@ pub fn CSharpParser::parse_type_parameter(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserType_parameterContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=117, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=117, predicate?), }
 }
 
 ///|
@@ -12798,7 +12828,7 @@ pub fn CSharpParser::parse_class_base(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserClass_baseContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=118, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=118, predicate?), }
 }
 
 ///|
@@ -12879,7 +12909,7 @@ pub fn CSharpParser::parse_interface_type_list(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserInterface_type_listContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=119, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=119, predicate?), }
 }
 
 ///|
@@ -12944,7 +12974,7 @@ pub fn CSharpParser::parse_type_parameter_constraints_clauses(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserType_parameter_constraints_clausesContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=120, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=120, predicate?), }
 }
 
 ///|
@@ -13002,7 +13032,7 @@ pub fn CSharpParser::parse_type_parameter_constraints_clause(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserType_parameter_constraints_clauseContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=121, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=121, predicate?), }
 }
 
 ///|
@@ -13083,7 +13113,7 @@ pub fn CSharpParser::parse_type_parameter_constraints(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserType_parameter_constraintsContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=122, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=122, predicate?), }
 }
 
 ///|
@@ -13166,7 +13196,7 @@ pub fn CSharpParser::parse_primary_constraint(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserPrimary_constraintContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=123, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=123, predicate?), }
 }
 
 ///|
@@ -13252,7 +13282,7 @@ pub fn CSharpParser::parse_secondary_constraints(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserSecondary_constraintsContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=124, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=124, predicate?), }
 }
 
 ///|
@@ -13317,7 +13347,7 @@ pub fn CSharpParser::parse_constructor_constraint(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserConstructor_constraintContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=125, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=125, predicate?), }
 }
 
 ///|
@@ -13387,7 +13417,7 @@ pub fn CSharpParser::parse_class_body(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserClass_bodyContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=126, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=126, predicate?), }
 }
 
 ///|
@@ -13459,7 +13489,7 @@ pub fn CSharpParser::parse_class_member_declarations(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserClass_member_declarationsContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=127, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=127, predicate?), }
 }
 
 ///|
@@ -13517,7 +13547,7 @@ pub fn CSharpParser::parse_class_member_declaration(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserClass_member_declarationContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=128, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=128, predicate?), }
 }
 
 ///|
@@ -13602,7 +13632,7 @@ pub fn CSharpParser::parse_all_member_modifiers(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserAll_member_modifiersContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=129, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=129, predicate?), }
 }
 
 ///|
@@ -13660,7 +13690,7 @@ pub fn CSharpParser::parse_all_member_modifier(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserAll_member_modifierContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=130, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=130, predicate?), }
 }
 
 ///|
@@ -13821,7 +13851,7 @@ pub fn CSharpParser::parse_common_member_declaration(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserCommon_member_declarationContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=131, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=131, predicate?), }
 }
 
 ///|
@@ -14008,7 +14038,7 @@ pub fn CSharpParser::parse_typed_member_declaration(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserTyped_member_declarationContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=132, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=132, predicate?), }
 }
 
 ///|
@@ -14139,7 +14169,7 @@ pub fn CSharpParser::parse_constant_declarators(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserConstant_declaratorsContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=133, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=133, predicate?), }
 }
 
 ///|
@@ -14204,7 +14234,7 @@ pub fn CSharpParser::parse_constant_declarator(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserConstant_declaratorContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=134, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=134, predicate?), }
 }
 
 ///|
@@ -14278,7 +14308,7 @@ pub fn CSharpParser::parse_variable_declarators(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserVariable_declaratorsContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=135, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=135, predicate?), }
 }
 
 ///|
@@ -14343,7 +14373,7 @@ pub fn CSharpParser::parse_variable_declarator(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserVariable_declaratorContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=136, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=136, predicate?), }
 }
 
 ///|
@@ -14417,7 +14447,7 @@ pub fn CSharpParser::parse_variable_initializer(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserVariable_initializerContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=137, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=137, predicate?), }
 }
 
 ///|
@@ -14484,7 +14514,7 @@ pub fn CSharpParser::parse_return_type(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserReturn_typeContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=138, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=138, predicate?), }
 }
 
 ///|
@@ -14547,7 +14577,7 @@ pub fn CSharpParser::parse_member_name(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserMember_nameContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=139, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=139, predicate?), }
 }
 
 ///|
@@ -14605,7 +14635,7 @@ pub fn CSharpParser::parse_method_body(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserMethod_bodyContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=140, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=140, predicate?), }
 }
 
 ///|
@@ -14668,7 +14698,7 @@ pub fn CSharpParser::parse_formal_parameter_list(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserFormal_parameter_listContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=141, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=141, predicate?), }
 }
 
 ///|
@@ -14742,7 +14772,7 @@ pub fn CSharpParser::parse_fixed_parameters(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserFixed_parametersContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=142, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=142, predicate?), }
 }
 
 ///|
@@ -14807,7 +14837,7 @@ pub fn CSharpParser::parse_fixed_parameter(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserFixed_parameterContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=143, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=143, predicate?), }
 }
 
 ///|
@@ -14890,7 +14920,7 @@ pub fn CSharpParser::parse_parameter_modifier(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserParameter_modifierContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=144, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=144, predicate?), }
 }
 
 ///|
@@ -14967,7 +14997,7 @@ pub fn CSharpParser::parse_parameter_array(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserParameter_arrayContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=145, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=145, predicate?), }
 }
 
 ///|
@@ -15050,7 +15080,7 @@ pub fn CSharpParser::parse_accessor_declarations(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserAccessor_declarationsContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=146, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=146, predicate?), }
 }
 
 ///|
@@ -15176,7 +15206,7 @@ pub fn CSharpParser::parse_get_accessor_declaration(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserGet_accessor_declarationContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=147, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=147, predicate?), }
 }
 
 ///|
@@ -15259,7 +15289,7 @@ pub fn CSharpParser::parse_set_accessor_declaration(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserSet_accessor_declarationContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=148, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=148, predicate?), }
 }
 
 ///|
@@ -15342,7 +15372,7 @@ pub fn CSharpParser::parse_accessor_modifier(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserAccessor_modifierContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=149, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=149, predicate?), }
 }
 
 ///|
@@ -15412,7 +15442,7 @@ pub fn CSharpParser::parse_accessor_body(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserAccessor_bodyContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=150, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=150, predicate?), }
 }
 
 ///|
@@ -15475,7 +15505,7 @@ pub fn CSharpParser::parse_event_accessor_declarations(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserEvent_accessor_declarationsContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=151, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=151, predicate?), }
 }
 
 ///|
@@ -15572,7 +15602,7 @@ pub fn CSharpParser::parse_add_accessor_declaration(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserAdd_accessor_declarationContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=152, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=152, predicate?), }
 }
 
 ///|
@@ -15644,7 +15674,7 @@ pub fn CSharpParser::parse_remove_accessor_declaration(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserRemove_accessor_declarationContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=153, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=153, predicate?), }
 }
 
 ///|
@@ -15716,7 +15746,7 @@ pub fn CSharpParser::parse_overloadable_operator(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserOverloadable_operatorContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=154, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=154, predicate?), }
 }
 
 ///|
@@ -15921,7 +15951,7 @@ pub fn CSharpParser::parse_conversion_operator_declarator(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserConversion_operator_declaratorContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=155, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=155, predicate?), }
 }
 
 ///|
@@ -16021,7 +16051,7 @@ pub fn CSharpParser::parse_constructor_initializer(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserConstructor_initializerContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=156, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=156, predicate?), }
 }
 
 ///|
@@ -16114,7 +16144,7 @@ pub fn CSharpParser::parse_body(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserBodyContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=157, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=157, predicate?), }
 }
 
 ///|
@@ -16175,7 +16205,7 @@ pub fn CSharpParser::parse_struct_interfaces(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserStruct_interfacesContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=158, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=158, predicate?), }
 }
 
 ///|
@@ -16240,7 +16270,7 @@ pub fn CSharpParser::parse_struct_body(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserStruct_bodyContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=159, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=159, predicate?), }
 }
 
 ///|
@@ -16312,7 +16342,7 @@ pub fn CSharpParser::parse_struct_member_declaration(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserStruct_member_declarationContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=160, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=160, predicate?), }
 }
 
 ///|
@@ -16418,7 +16448,7 @@ pub fn CSharpParser::parse_array_type(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserArray_typeContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=161, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=161, predicate?), }
 }
 
 ///|
@@ -16499,7 +16529,7 @@ pub fn CSharpParser::parse_rank_specifier(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserRank_specifierContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=162, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=162, predicate?), }
 }
 
 ///|
@@ -16569,7 +16599,7 @@ pub fn CSharpParser::parse_array_initializer(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserArray_initializerContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=163, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=163, predicate?), }
 }
 
 ///|
@@ -16648,7 +16678,7 @@ pub fn CSharpParser::parse_variant_type_parameter_list(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserVariant_type_parameter_listContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=164, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=164, predicate?), }
 }
 
 ///|
@@ -16727,7 +16757,7 @@ pub fn CSharpParser::parse_variant_type_parameter(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserVariant_type_parameterContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=165, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=165, predicate?), }
 }
 
 ///|
@@ -16803,7 +16833,7 @@ pub fn CSharpParser::parse_variance_annotation(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserVariance_annotationContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=166, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=166, predicate?), }
 }
 
 ///|
@@ -16866,7 +16896,7 @@ pub fn CSharpParser::parse_interface_base(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserInterface_baseContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=167, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=167, predicate?), }
 }
 
 ///|
@@ -16931,7 +16961,7 @@ pub fn CSharpParser::parse_interface_body(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserInterface_bodyContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=168, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=168, predicate?), }
 }
 
 ///|
@@ -17003,7 +17033,7 @@ pub fn CSharpParser::parse_interface_member_declaration(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserInterface_member_declarationContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=169, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=169, predicate?), }
 }
 
 ///|
@@ -17211,7 +17241,7 @@ pub fn CSharpParser::parse_interface_accessors(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserInterface_accessorsContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=170, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=170, predicate?), }
 }
 
 ///|
@@ -17290,7 +17320,7 @@ pub fn CSharpParser::parse_enum_base(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserEnum_baseContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=171, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=171, predicate?), }
 }
 
 ///|
@@ -17353,7 +17383,7 @@ pub fn CSharpParser::parse_enum_body(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserEnum_bodyContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=172, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=172, predicate?), }
 }
 
 ///|
@@ -17432,7 +17462,7 @@ pub fn CSharpParser::parse_enum_member_declaration(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserEnum_member_declarationContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=173, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=173, predicate?), }
 }
 
 ///|
@@ -17515,7 +17545,7 @@ pub fn CSharpParser::parse_global_attribute_section(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserGlobal_attribute_sectionContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=174, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=174, predicate?), }
 }
 
 ///|
@@ -17610,7 +17640,7 @@ pub fn CSharpParser::parse_global_attribute_target(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserGlobal_attribute_targetContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=175, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=175, predicate?), }
 }
 
 ///|
@@ -17675,7 +17705,7 @@ pub fn CSharpParser::parse_attributes(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserAttributesContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=176, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=176, predicate?), }
 }
 
 ///|
@@ -17733,7 +17763,7 @@ pub fn CSharpParser::parse_attribute_section(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserAttribute_sectionContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=177, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=177, predicate?), }
 }
 
 ///|
@@ -17828,7 +17858,7 @@ pub fn CSharpParser::parse_attribute_target(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserAttribute_targetContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=178, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=178, predicate?), }
 }
 
 ///|
@@ -17893,7 +17923,7 @@ pub fn CSharpParser::parse_attribute_list(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserAttribute_listContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=179, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=179, predicate?), }
 }
 
 ///|
@@ -17958,7 +17988,7 @@ pub fn CSharpParser::parse_attribute(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserAttributeContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=180, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=180, predicate?), }
 }
 
 ///|
@@ -18046,7 +18076,7 @@ pub fn CSharpParser::parse_attribute_argument(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserAttribute_argumentContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=181, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=181, predicate?), }
 }
 
 ///|
@@ -18120,7 +18150,7 @@ pub fn CSharpParser::parse_pointer_type(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserPointer_typeContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=182, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=182, predicate?), }
 }
 
 ///|
@@ -18217,7 +18247,7 @@ pub fn CSharpParser::parse_fixed_pointer_declarators(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserFixed_pointer_declaratorsContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=183, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=183, predicate?), }
 }
 
 ///|
@@ -18282,7 +18312,7 @@ pub fn CSharpParser::parse_fixed_pointer_declarator(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserFixed_pointer_declaratorContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=184, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=184, predicate?), }
 }
 
 ///|
@@ -18356,7 +18386,7 @@ pub fn CSharpParser::parse_fixed_pointer_initializer(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserFixed_pointer_initializerContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=185, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=185, predicate?), }
 }
 
 ///|
@@ -18430,7 +18460,7 @@ pub fn CSharpParser::parse_fixed_size_buffer_declarator(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserFixed_size_buffer_declaratorContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=186, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=186, predicate?), }
 }
 
 ///|
@@ -18511,7 +18541,7 @@ pub fn CSharpParser::parse_stackalloc_initializer(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserStackalloc_initializerContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=187, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=187, predicate?), }
 }
 
 ///|
@@ -18618,7 +18648,7 @@ pub fn CSharpParser::parse_right_arrow(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserRight_arrowContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=188, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=188, predicate?), }
 }
 
 ///|
@@ -18695,7 +18725,7 @@ pub fn CSharpParser::parse_right_shift(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserRight_shiftContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=189, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=189, predicate?), }
 }
 
 ///|
@@ -18765,7 +18795,7 @@ pub fn CSharpParser::parse_right_shift_assignment(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserRight_shift_assignmentContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=190, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=190, predicate?), }
 }
 
 ///|
@@ -18842,7 +18872,7 @@ pub fn CSharpParser::parse_literal(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserLiteralContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=191, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=191, predicate?), }
 }
 
 ///|
@@ -18949,7 +18979,7 @@ pub fn CSharpParser::parse_boolean_literal(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserBoolean_literalContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=192, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=192, predicate?), }
 }
 
 ///|
@@ -19012,7 +19042,7 @@ pub fn CSharpParser::parse_string_literal(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserString_literalContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=193, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=193, predicate?), }
 }
 
 ///|
@@ -19093,7 +19123,7 @@ pub fn CSharpParser::parse_interpolated_regular_string(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserInterpolated_regular_stringContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=194, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=194, predicate?), }
 }
 
 ///|
@@ -19165,7 +19195,7 @@ pub fn CSharpParser::parse_interpolated_verbatium_string(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserInterpolated_verbatium_stringContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=195, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=195, predicate?), }
 }
 
 ///|
@@ -19237,7 +19267,7 @@ pub fn CSharpParser::parse_interpolated_regular_string_part(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserInterpolated_regular_string_partContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=196, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=196, predicate?), }
 }
 
 ///|
@@ -19316,7 +19346,7 @@ pub fn CSharpParser::parse_interpolated_verbatium_string_part(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserInterpolated_verbatium_string_partContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=197, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=197, predicate?), }
 }
 
 ///|
@@ -19395,7 +19425,7 @@ pub fn CSharpParser::parse_interpolated_string_expression(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserInterpolated_string_expressionContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=198, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=198, predicate?), }
 }
 
 ///|
@@ -19474,7 +19504,7 @@ pub fn CSharpParser::parse_keyword(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserKeywordContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=199, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=199, predicate?), }
 }
 
 ///|
@@ -20067,7 +20097,7 @@ pub fn CSharpParser::parse_class_definition(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserClass_definitionContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=200, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=200, predicate?), }
 }
 
 ///|
@@ -20175,7 +20205,7 @@ pub fn CSharpParser::parse_struct_definition(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserStruct_definitionContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=201, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=201, predicate?), }
 }
 
 ///|
@@ -20297,7 +20327,7 @@ pub fn CSharpParser::parse_interface_definition(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserInterface_definitionContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=202, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=202, predicate?), }
 }
 
 ///|
@@ -20405,7 +20435,7 @@ pub fn CSharpParser::parse_enum_definition(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserEnum_definitionContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=203, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=203, predicate?), }
 }
 
 ///|
@@ -20495,7 +20525,7 @@ pub fn CSharpParser::parse_delegate_definition(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserDelegate_definitionContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=204, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=204, predicate?), }
 }
 
 ///|
@@ -20617,7 +20647,7 @@ pub fn CSharpParser::parse_event_declaration(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserEvent_declarationContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=205, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=205, predicate?), }
 }
 
 ///|
@@ -20728,7 +20758,7 @@ pub fn CSharpParser::parse_field_declaration(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserField_declarationContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=206, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=206, predicate?), }
 }
 
 ///|
@@ -20793,7 +20823,7 @@ pub fn CSharpParser::parse_property_declaration(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserProperty_declarationContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=207, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=207, predicate?), }
 }
 
 ///|
@@ -20915,7 +20945,7 @@ pub fn CSharpParser::parse_constant_declaration(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserConstant_declarationContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=208, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=208, predicate?), }
 }
 
 ///|
@@ -20994,7 +21024,7 @@ pub fn CSharpParser::parse_indexer_declaration(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserIndexer_declarationContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=209, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=209, predicate?), }
 }
 
 ///|
@@ -21121,7 +21151,7 @@ pub fn CSharpParser::parse_destructor_definition(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserDestructor_definitionContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=210, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=210, predicate?), }
 }
 
 ///|
@@ -21207,7 +21237,7 @@ pub fn CSharpParser::parse_constructor_declaration(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserConstructor_declarationContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=211, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=211, predicate?), }
 }
 
 ///|
@@ -21304,7 +21334,7 @@ pub fn CSharpParser::parse_method_declaration(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserMethod_declarationContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=212, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=212, predicate?), }
 }
 
 ///|
@@ -21437,7 +21467,7 @@ pub fn CSharpParser::parse_method_member_name(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserMethod_member_nameContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=213, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=213, predicate?), }
 }
 
 ///|
@@ -21518,7 +21548,7 @@ pub fn CSharpParser::parse_operator_declaration(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserOperator_declarationContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=214, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=214, predicate?), }
 }
 
 ///|
@@ -21652,7 +21682,7 @@ pub fn CSharpParser::parse_arg_declaration(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserArg_declarationContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=215, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=215, predicate?), }
 }
 
 ///|
@@ -21733,7 +21763,7 @@ pub fn CSharpParser::parse_method_invocation(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserMethod_invocationContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=216, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=216, predicate?), }
 }
 
 ///|
@@ -21805,7 +21835,7 @@ pub fn CSharpParser::parse_object_creation_expression(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserObject_creation_expressionContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=217, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=217, predicate?), }
 }
 
 ///|
@@ -21886,7 +21916,7 @@ pub fn CSharpParser::parse_identifier(
   source : String,
   predicate? : @runtime.ParserPredicate,
 ) -> CSharpParserIdentifierContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_context(source, start_rule=218, predicate?), }
+  { node: self.grammar.parse_generated(source, start_rule=218, predicate?), }
 }
 
 ///|
