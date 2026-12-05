@@ -303,8 +303,10 @@ public final class MoonBitTarget extends JavaTarget {
         block(out, "pub struct " + recognizer + " { grammar : @runtime.Grammar }");
         block(out, "pub fn " + recognizer + "::new() -> " + recognizer + " raise @runtime.RuntimeError { {grammar: grammar()} }");
         boolean hasPredicates = hasPredicates(g);
-        boolean lexerPredicates = hasPredicates(g.implicitLexer);
-        boolean lexerActions = hasLexerActions(g.implicitLexer);
+        // A tokenVocab parser has no implicit Lexer. Its external Lexer can
+        // contain host code, so its callbacks must remain bindable at runtime.
+        boolean lexerPredicates = g.implicitLexer == null || hasPredicates(g.implicitLexer);
+        boolean lexerActions = g.implicitLexer == null || hasLexerActions(g.implicitLexer);
         String callbacks = (hasPredicates ? ", predicate? : @runtime.ParserPredicate" : "")
             + (lexerPredicates ? ", lexer_predicate? : @runtime.LexerPredicate, lexer_context_predicate? : @runtime.LexerContextPredicate" : "")
             + (lexerActions ? ", lexer_action? : @runtime.LexerAction" : "")

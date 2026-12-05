@@ -70,6 +70,9 @@ nullable attribute frame, error-node tree, remaining token, diagnostics and
 prediction observations. It accepts `semantics`, `arguments`, `shared`,
 prediction mode, tree-building, diagnostic and applicable host callbacks.
 Use the typed context's `from_raw(result.context)` to access its labels.
+Separate `tokenVocab` parsers expose Lexer action and predicate callbacks too:
+the external Lexer's host-code requirements are not inferred from a missing
+implicit Lexer. Bind them as on the standalone Lexer or runtime Grammar.
 
 - `get_<rule>()` returns typed direct child rules.
 - `get_token_<NAME>()` returns direct tokens; literals use `literal_<type>`.

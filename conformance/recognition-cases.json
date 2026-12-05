@@ -126,5 +126,21 @@
     "name": "EofParserPlusSuffix",
     "grammar": "start: 'x' 'a'+ 'b' EOF; WS: ' ' -> skip;",
     "inputs": ["x", "xa", "xb", "xab", "xaaab", "x!", ""]
+  },
+  {
+    "name": "SplitHostEnabled",
+    "lexer_actions": true,
+    "lexer_predicate": true,
+    "lexer": "@members { public java.util.List<String> trace = new java.util.ArrayList<>(); } KEY: 'if' {Boolean.getBoolean(\"moonantlr.predicate\")}? {trace.add(\"KEY:0@\" + getCharIndex());}; ID: [a-z]+; WS: [ \\t\\r\\n]+ -> skip;",
+    "grammar": "start: (KEY | ID)+ EOF;",
+    "inputs": ["if ifs", "if\nif", "ifs"]
+  },
+  {
+    "name": "SplitHostDisabled",
+    "lexer_actions": true,
+    "lexer_predicate": false,
+    "lexer": "@members { public java.util.List<String> trace = new java.util.ArrayList<>(); } KEY: 'if' {Boolean.getBoolean(\"moonantlr.predicate\")}? {trace.add(\"KEY:0@\" + getCharIndex());}; ID: [a-z]+; WS: [ \\t\\r\\n]+ -> skip;",
+    "grammar": "start: (KEY | ID)+ EOF;",
+    "inputs": ["if ifs", "if\nif", "ifs"]
   }
 ]

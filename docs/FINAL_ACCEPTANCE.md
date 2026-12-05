@@ -1,7 +1,7 @@
 # 0.2.3 最终验收报告与证据索引
 
 验收版本为 `wdgodghl/moonantlr@0.2.3`。原申报书保持原样，功能范围不作缩减。
-逐条实现与执行证据见 [申报范围核对](SUBMISSION_AUDIT.md)。0.2.3 增加 EOF 竞争、缺失末项恢复及生成入口谓词失败回归；旧版绿色记录不能证明这些缺陷已修复。
+逐条实现与执行证据见 [申报范围核对](SUBMISSION_AUDIT.md)。0.2.3 增加 EOF 竞争、缺失末项恢复、生成入口谓词失败及拆分语法宿主回调回归；旧版绿色记录不能证明这些缺陷已修复。
 结果以同一提交的实际执行工件为准：`final-acceptance/final.json` 记录源提交、工具链、完整清单、四目标数量、失败及未解释差异；`published-package-acceptance/result.json` 记录线上版本、下载 ZIP、安装验证、许可证和源代码一致性。任一必需报告缺失或失败均不能认定通过。
 
 - [源码 CI 与运行记录](https://github.com/wdgodghl/MoonANTLR/actions/workflows/ci.yml)：四目标、官方 Java 再生成、汇总门禁。

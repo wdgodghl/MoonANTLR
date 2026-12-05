@@ -44,14 +44,22 @@ def regenerate(jar, java, javac):
         sources = []
         for fixture in cases:
             name = fixture["name"]
-            source = directory / (name + ".g4")
-            source.write_text("grammar " + name + ";\n" + fixture["grammar"] + "\n", encoding="utf8")
-            sources.append(source)
+            if "lexer" in fixture:
+                lexer = directory / (name + "Lexer.g4")
+                source = directory / (name + "Parser.g4")
+                lexer.write_text("lexer grammar " + name + "Lexer;\n" + fixture["lexer"] + "\n", encoding="utf8")
+                source.write_text("parser grammar " + name + "Parser;\noptions { tokenVocab=" + name + "Lexer; }\n" + fixture["grammar"] + "\n", encoding="utf8")
+                fixture_sources = [lexer, source]
+            else:
+                source = directory / (name + ".g4")
+                source.write_text("grammar " + name + ";\n" + fixture["grammar"] + "\n", encoding="utf8")
+                fixture_sources = [source]
+            sources.extend(fixture_sources)
             output = ROOT / "generated/recognition" / name.lower()
             output.mkdir(parents=True, exist_ok=True)
             subprocess.run([java, "-Dfile.encoding=UTF-8", "-cp", str(plugin) + os.pathsep + str(jar),
                             "org.antlr.v4.Tool", "-Dlanguage=MoonBit", "-encoding", "UTF-8",
-                            "-visitor", "-Xexact-output-dir", "-o", str(output), str(source)], check=True)
+                            "-visitor", "-Xexact-output-dir", "-lib", str(output), "-o", str(output)] + list(map(str, fixture_sources)), check=True)
             with (output / "moon.pkg").open("a", encoding="utf8") as package:
                 package.write('\nimport { "moonbitlang/core/debug" } for "wbtest"\n')
         subprocess.run([java, "-Dfile.encoding=UTF-8", "-jar", str(jar), "-encoding", "UTF-8",
@@ -64,6 +72,8 @@ def regenerate(jar, java, javac):
             name = fixture["name"]
             inputs = fixture["inputs"]
             invocation = command if not fixture.get("lexer_actions") else [java, "-Dmoonantlr.lexerTraceField=trace"] + command[1:]
+            if "lexer_predicate" in fixture:
+                invocation = [invocation[0], "-Dmoonantlr.predicate=" + str(fixture["lexer_predicate"]).lower()] + invocation[1:]
             strict = rows(invocation + [name, "start"], inputs)
             default = rows(invocation + [name, "start", "default"], inputs)
             output = ROOT / "generated/recognition" / name.lower()
@@ -72,6 +82,8 @@ def regenerate(jar, java, javac):
                 title = f"recognition {name} {index:03d}"
                 parser_binding = ", predicate=(_, _, _) => " + str(fixture["predicate"]).lower() if "predicate" in fixture else ""
                 lexer_binding = ", lexer_action=(event, _) => trace.push(lexer_rule_names()[event.rule] + \":\" + event.action.to_string() + \"@\" + event.offset.to_string())" if fixture.get("lexer_actions") else ""
+                if "lexer_predicate" in fixture:
+                    lexer_binding += ", lexer_context_predicate=event => { ignore(event); " + str(fixture["lexer_predicate"]).lower() + " }"
                 setup = ["  let trace : Array[String] = []"] if fixture.get("lexer_actions") else []
                 token_values = "[" + ", ".join("(" + ", ".join(quote(v) for v in t) + ")" for t in reference["tokens"]) + "]"
                 positions = "[" + ", ".join(f"({line}, {col})" for line, col in recovered["parserErrors"]) + "]"
@@ -97,7 +109,7 @@ def regenerate(jar, java, javac):
                           f"  assert_eq(parsed.next_token.kind, {recovered['nextKind']})",
                           f"  assert_eq(parsed.next_token.text, {quote(recovered['nextText'])})",
                           "  let events : Array[String] = []",
-                          f'  let listener = {{ ..{name}Listener::new(), enter: node => events.push("enter:" + node.name), exit: node => events.push("exit:" + node.name), terminal: token => events.push("token:" + token.text), error: token => events.push("error:" + token.text) }}',
+                          f'  let listener = {{ ..{name}{"Parser" if "lexer" in fixture else ""}Listener::new(), enter: node => events.push("enter:" + node.name), exit: node => events.push("exit:" + node.name), terminal: token => events.push("token:" + token.text), error: token => events.push("error:" + token.text) }}',
                           "  listener.walk(parsed.context)",
                           f"  @debug.assert_eq(events, {quote(recovered['events'])})", "}", ""]
                 if fixture.get("lexer_actions"):

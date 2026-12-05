@@ -1,0 +1,73 @@
+// Generated using `moon info`, DON'T EDIT IT
+package "wdgodghl/moonantlr/generated/recognition/splithostenabled"
+
+import {
+  "moonbitlang/core/json",
+  "wdgodghl/moonantlr",
+}
+
+// Values
+pub fn adaptive_decision_sites() -> Array[(Int32, Int32)]
+
+pub fn grammar() -> @moonantlr.Grammar raise @moonantlr.RuntimeError
+
+pub fn lexer_action_sources() -> Array[(Int32, Int32, String)]
+
+pub fn lexer_data() -> Array[Int32]
+
+pub fn lexer_predicate_sources() -> Array[(Int32, Int32, String)]
+
+pub fn lexer_rule_names() -> Array[String]
+
+pub fn parser_data() -> Array[Int32]
+
+// Errors
+
+// Types and methods
+pub struct SplitHostEnabledLexer {
+  atn : @moonantlr.Atn
+}
+pub fn SplitHostEnabledLexer::new() -> Self raise @moonantlr.RuntimeError
+pub fn SplitHostEnabledLexer::tokenize(Self, String, lexer_predicate? : (Int32, Int32, Int32, String) -> Bool, lexer_context_predicate? : (@moonantlr.LexerPredicateEvent) -> Bool, lexer_action? : (@moonantlr.LexerActionEvent, String) -> Unit raise @moonantlr.RuntimeError) -> Array[@moonantlr.Token] raise @moonantlr.RuntimeError
+
+pub struct SplitHostEnabledParser {
+  grammar : @moonantlr.Grammar
+}
+pub fn SplitHostEnabledParser::new() -> Self raise @moonantlr.RuntimeError
+pub fn SplitHostEnabledParser::parse_start(Self, String, lexer_predicate? : (Int32, Int32, Int32, String) -> Bool, lexer_context_predicate? : (@moonantlr.LexerPredicateEvent) -> Bool, lexer_action? : (@moonantlr.LexerActionEvent, String) -> Unit raise @moonantlr.RuntimeError) -> SplitHostEnabledParserStartContext raise @moonantlr.RuntimeError
+pub fn SplitHostEnabledParser::recognize(Self, String, start_rule? : Int32, work_limit? : Int32, semantics? : @moonantlr.RuleSemantics, arguments? : Map[String, @json.Json], shared? : Map[String, @json.Json], prediction_mode? : @moonantlr.PredictionMode, report_prediction? : Bool, build_tree? : Bool, diagnostic? : (@moonantlr.Diagnostic) -> Unit, lexer_predicate? : (Int32, Int32, Int32, String) -> Bool, lexer_context_predicate? : (@moonantlr.LexerPredicateEvent) -> Bool, lexer_action? : (@moonantlr.LexerActionEvent, String) -> Unit raise @moonantlr.RuntimeError) -> @moonantlr.DefaultParseResult raise @moonantlr.RuntimeError
+
+pub(all) struct SplitHostEnabledParserListener {
+  antlr_dispatch : Bool
+  terminal : (@moonantlr.Token) -> Unit
+  error : (@moonantlr.Token) -> Unit
+  enter : (@moonantlr.RuleContext) -> Unit
+  exit : (@moonantlr.RuleContext) -> Unit
+  enter_start : (SplitHostEnabledParserStartContext) -> Unit
+  exit_start : (SplitHostEnabledParserStartContext) -> Unit
+}
+pub fn SplitHostEnabledParserListener::new(antlr_dispatch? : Bool) -> Self
+pub fn SplitHostEnabledParserListener::walk(Self, @moonantlr.RuleContext) -> Unit
+
+pub struct SplitHostEnabledParserStartContext {
+  node : @moonantlr.RuleContext
+}
+pub fn SplitHostEnabledParserStartContext::alternative(Self) -> String?
+pub fn SplitHostEnabledParserStartContext::from_raw(@moonantlr.RuleContext) -> Self?
+pub fn SplitHostEnabledParserStartContext::get_start(Self) -> Array[Self]
+pub fn SplitHostEnabledParserStartContext::get_token_EOF(Self) -> Array[@moonantlr.Token]
+pub fn SplitHostEnabledParserStartContext::get_token_ID(Self) -> Array[@moonantlr.Token]
+pub fn SplitHostEnabledParserStartContext::get_token_KEY(Self) -> Array[@moonantlr.Token]
+pub fn SplitHostEnabledParserStartContext::raw(Self) -> @moonantlr.RuleContext
+
+pub(all) struct SplitHostEnabledParserVisitor[T] {
+  terminal : (@moonantlr.Token) -> T
+  error : (@moonantlr.Token) -> T
+  visit_start : (SplitHostEnabledParserStartContext, Array[T]) -> T
+}
+pub fn[T] SplitHostEnabledParserVisitor::new(terminal~ : (@moonantlr.Token) -> T, rule~ : (@moonantlr.RuleContext, Array[T]) -> T, error? : (@moonantlr.Token) -> T) -> Self[T]
+pub fn[T] SplitHostEnabledParserVisitor::visit(Self[T], @moonantlr.RuleContext) -> T
+
+// Type aliases
+
+// Traits

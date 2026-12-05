@@ -1,4 +1,24 @@
 ///|
+test "registry split parser forwards Lexer host callbacks" {
+  let calls : Array[Int32] = []
+  let parser = @splithostenabled.SplitHostEnabledParser::new()
+  let enabled = parser.recognize("if ifs", lexer_context_predicate=_ => true, lexer_action=(
+    event,
+    _,
+  ) => calls.push(event.offset))
+  assert_true(enabled.diagnostics.is_empty())
+  @debug.assert_eq(calls, [2])
+  assert_eq(enabled.context.tokens(1)[0].text, "if")
+  let disabled = parser.recognize(
+    "if ifs",
+    lexer_context_predicate=_ => false,
+    lexer_action=(_, _) => (),
+  )
+  assert_true(disabled.context.tokens(1).is_empty())
+  assert_eq(disabled.context.tokens(2).length(), 2)
+}
+
+///|
 test "registry EOF lexer competition and missing final item recovery" {
   let grammar = @eoffinallist.grammar()
   @debug.assert_eq(grammar.tokenize("a\nb").map(token => token.kind), [

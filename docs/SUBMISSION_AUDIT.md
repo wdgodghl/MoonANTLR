@@ -23,6 +23,7 @@
 - EOF Lexer 竞争：相同字符位置上的 EOF 接受状态应替换 EOF 前匹配。规则声明顺序仅在同一 reach 内决胜。覆盖反向规则顺序、fragment、非贪婪、重复 EOF、类型重映射、隐藏通道、Unicode 和胜出动作。
 - 缺失末项恢复：Java LL(1) 循环守卫测试循环体 FIRST 集，恢复到 EOF 后退出循环，再由后缀匹配插入缺失项。避免以通用预测失败提前丢弃后缀。
 - 失败谓词：生成 `parse_<rule>` 通过 `parse_generated` 在隐式 `entry EOF` 调用上下文中使用 committed 决策，不回溯改选已失败分支。旧签名、严格文档检查和成功后发布 Parser 回调的保证保留；新增 `recognize` 暴露规则前缀、恢复、属性绑定、预测配置和即时诊断。
+- 拆分语法：独立 Parser 没有 implicit Lexer，不能据此推断 Lexer 无宿主动作或谓词。生成入口保留并转发外部 Lexer 回调；独立语法的真假谓词、胜出动作及重复调用由 Java 对照和发布包用例验证。
 
 `conformance/recognition-cases.json` 是独立语料，`tools/recognition_oracle.py` 用固定 Java 重建预期。每个输入分别执行 Token 类型及位置、生成严格入口、生成恢复入口检查；完整检查树、诊断、剩余 Token、动作及 Listener 次序。`tests/recognition-manifest.json` 中的全部测试纳入四目标门禁。
 

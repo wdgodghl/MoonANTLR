@@ -52,6 +52,9 @@ pub fn OptionsParser::recognize(
   report_prediction~ : Bool = false,
   build_tree~ : Bool = true,
   diagnostic? : (@runtime.Diagnostic) -> Unit,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> @runtime.DefaultParseResult raise @runtime.RuntimeError {
   self.grammar.parse_default(
     source,
@@ -64,6 +67,9 @@ pub fn OptionsParser::recognize(
     report_prediction~,
     build_tree~,
     diagnostic?,
+    lexer_predicate?,
+    lexer_context_predicate?,
+    lexer_action?,
   )
 }
 
@@ -94,8 +100,19 @@ pub fn OptionsParserDocumentContext::from_raw(
 pub fn OptionsParser::parse_document(
   self : OptionsParser,
   source : String,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> OptionsParserDocumentContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=0), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=0,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -172,8 +189,19 @@ pub fn OptionsParserAtomContext::from_raw(
 pub fn OptionsParser::parse_atom(
   self : OptionsParser,
   source : String,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> OptionsParserAtomContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=1), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=1,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|

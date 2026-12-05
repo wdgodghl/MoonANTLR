@@ -50,6 +50,9 @@ pub fn StatefulParser::recognize(
   report_prediction~ : Bool = false,
   build_tree~ : Bool = true,
   diagnostic? : (@runtime.Diagnostic) -> Unit,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> @runtime.DefaultParseResult raise @runtime.RuntimeError {
   self.grammar.parse_default(
     source,
@@ -62,6 +65,9 @@ pub fn StatefulParser::recognize(
     report_prediction~,
     build_tree~,
     diagnostic?,
+    lexer_predicate?,
+    lexer_context_predicate?,
+    lexer_action?,
   )
 }
 
@@ -92,8 +98,19 @@ pub fn StatefulParserDocumentContext::from_raw(
 pub fn StatefulParser::parse_document(
   self : StatefulParser,
   source : String,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> StatefulParserDocumentContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=0), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=0,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|

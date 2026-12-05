@@ -28,9 +28,9 @@ pub struct OptionsParser {
   grammar : @moonantlr.Grammar
 }
 pub fn OptionsParser::new() -> Self raise @moonantlr.RuntimeError
-pub fn OptionsParser::parse_atom(Self, String) -> OptionsParserAtomContext raise @moonantlr.RuntimeError
-pub fn OptionsParser::parse_document(Self, String) -> OptionsParserDocumentContext raise @moonantlr.RuntimeError
-pub fn OptionsParser::recognize(Self, String, start_rule? : Int32, work_limit? : Int32, semantics? : @moonantlr.RuleSemantics, arguments? : Map[String, @json.Json], shared? : Map[String, @json.Json], prediction_mode? : @moonantlr.PredictionMode, report_prediction? : Bool, build_tree? : Bool, diagnostic? : (@moonantlr.Diagnostic) -> Unit) -> @moonantlr.DefaultParseResult raise @moonantlr.RuntimeError
+pub fn OptionsParser::parse_atom(Self, String, lexer_predicate? : (Int32, Int32, Int32, String) -> Bool, lexer_context_predicate? : (@moonantlr.LexerPredicateEvent) -> Bool, lexer_action? : (@moonantlr.LexerActionEvent, String) -> Unit raise @moonantlr.RuntimeError) -> OptionsParserAtomContext raise @moonantlr.RuntimeError
+pub fn OptionsParser::parse_document(Self, String, lexer_predicate? : (Int32, Int32, Int32, String) -> Bool, lexer_context_predicate? : (@moonantlr.LexerPredicateEvent) -> Bool, lexer_action? : (@moonantlr.LexerActionEvent, String) -> Unit raise @moonantlr.RuntimeError) -> OptionsParserDocumentContext raise @moonantlr.RuntimeError
+pub fn OptionsParser::recognize(Self, String, start_rule? : Int32, work_limit? : Int32, semantics? : @moonantlr.RuleSemantics, arguments? : Map[String, @json.Json], shared? : Map[String, @json.Json], prediction_mode? : @moonantlr.PredictionMode, report_prediction? : Bool, build_tree? : Bool, diagnostic? : (@moonantlr.Diagnostic) -> Unit, lexer_predicate? : (Int32, Int32, Int32, String) -> Bool, lexer_context_predicate? : (@moonantlr.LexerPredicateEvent) -> Bool, lexer_action? : (@moonantlr.LexerActionEvent, String) -> Unit raise @moonantlr.RuntimeError) -> @moonantlr.DefaultParseResult raise @moonantlr.RuntimeError
 
 pub struct OptionsParserAtomContext {
   node : @moonantlr.RuleContext

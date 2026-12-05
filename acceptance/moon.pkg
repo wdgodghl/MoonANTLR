@@ -1,6 +1,7 @@
 import {
   "wdgodghl/moonantlr/generated/recognition/eoffinallist",
   "wdgodghl/moonantlr/generated/recognition/eofcommittedpredicate",
+  "wdgodghl/moonantlr/generated/recognition/splithostenabled",
   "moonbitlang/core/debug",
   "wdgodghl/moonantlr" @runtime,
   "wdgodghl/moonantlr/generated/json" @json_grammar,

@@ -1,7 +1,7 @@
 {
   "antlr": "4.13.2",
   "antlr_sha256": "eae2dfa119a64327444672aff63e9ec35a20180dc5b8090b7a6ab85125df4d76",
-  "cases_sha256": "4421dc42ba0ec04c563df0eab3151ec7fa300d9c3c3b9e7df569e479831cabff",
+  "cases_sha256": "9e160bdb1f20f0ca924078c352b3322b336471aecdc2a0d5b9f84b825e592719",
   "fixtures": [
     {
       "name": "EofFinalList",
@@ -152,6 +152,18 @@
       "inputs": 7,
       "java_accepted": 2,
       "java_rejected": 5
+    },
+    {
+      "name": "SplitHostEnabled",
+      "inputs": 3,
+      "java_accepted": 3,
+      "java_rejected": 0
+    },
+    {
+      "name": "SplitHostDisabled",
+      "inputs": 3,
+      "java_accepted": 3,
+      "java_rejected": 0
     }
   ],
   "required_tests": [
@@ -1618,8 +1630,80 @@
     {
       "file": "generated/recognition/eofparserplussuffix/oracle_wbtest.mbt",
       "name": "recognition EofParserPlusSuffix 006 default"
+    },
+    {
+      "file": "generated/recognition/splithostenabled/oracle_wbtest.mbt",
+      "name": "recognition SplitHostEnabled 000 tokens"
+    },
+    {
+      "file": "generated/recognition/splithostenabled/oracle_wbtest.mbt",
+      "name": "recognition SplitHostEnabled 000 generated"
+    },
+    {
+      "file": "generated/recognition/splithostenabled/oracle_wbtest.mbt",
+      "name": "recognition SplitHostEnabled 000 default"
+    },
+    {
+      "file": "generated/recognition/splithostenabled/oracle_wbtest.mbt",
+      "name": "recognition SplitHostEnabled 001 tokens"
+    },
+    {
+      "file": "generated/recognition/splithostenabled/oracle_wbtest.mbt",
+      "name": "recognition SplitHostEnabled 001 generated"
+    },
+    {
+      "file": "generated/recognition/splithostenabled/oracle_wbtest.mbt",
+      "name": "recognition SplitHostEnabled 001 default"
+    },
+    {
+      "file": "generated/recognition/splithostenabled/oracle_wbtest.mbt",
+      "name": "recognition SplitHostEnabled 002 tokens"
+    },
+    {
+      "file": "generated/recognition/splithostenabled/oracle_wbtest.mbt",
+      "name": "recognition SplitHostEnabled 002 generated"
+    },
+    {
+      "file": "generated/recognition/splithostenabled/oracle_wbtest.mbt",
+      "name": "recognition SplitHostEnabled 002 default"
+    },
+    {
+      "file": "generated/recognition/splithostdisabled/oracle_wbtest.mbt",
+      "name": "recognition SplitHostDisabled 000 tokens"
+    },
+    {
+      "file": "generated/recognition/splithostdisabled/oracle_wbtest.mbt",
+      "name": "recognition SplitHostDisabled 000 generated"
+    },
+    {
+      "file": "generated/recognition/splithostdisabled/oracle_wbtest.mbt",
+      "name": "recognition SplitHostDisabled 000 default"
+    },
+    {
+      "file": "generated/recognition/splithostdisabled/oracle_wbtest.mbt",
+      "name": "recognition SplitHostDisabled 001 tokens"
+    },
+    {
+      "file": "generated/recognition/splithostdisabled/oracle_wbtest.mbt",
+      "name": "recognition SplitHostDisabled 001 generated"
+    },
+    {
+      "file": "generated/recognition/splithostdisabled/oracle_wbtest.mbt",
+      "name": "recognition SplitHostDisabled 001 default"
+    },
+    {
+      "file": "generated/recognition/splithostdisabled/oracle_wbtest.mbt",
+      "name": "recognition SplitHostDisabled 002 tokens"
+    },
+    {
+      "file": "generated/recognition/splithostdisabled/oracle_wbtest.mbt",
+      "name": "recognition SplitHostDisabled 002 generated"
+    },
+    {
+      "file": "generated/recognition/splithostdisabled/oracle_wbtest.mbt",
+      "name": "recognition SplitHostDisabled 002 default"
     }
   ],
-  "inputs": 122,
-  "tests": 366
+  "inputs": 128,
+  "tests": 384
 }

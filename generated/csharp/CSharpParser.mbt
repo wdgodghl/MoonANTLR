@@ -1509,6 +1509,9 @@ pub fn CSharpParser::recognize(
   build_tree~ : Bool = true,
   diagnostic? : (@runtime.Diagnostic) -> Unit,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> @runtime.DefaultParseResult raise @runtime.RuntimeError {
   self.grammar.parse_default(
     source,
@@ -1522,6 +1525,9 @@ pub fn CSharpParser::recognize(
     build_tree~,
     diagnostic?,
     predicate?,
+    lexer_predicate?,
+    lexer_context_predicate?,
+    lexer_action?,
   )
 }
 
@@ -1553,8 +1559,20 @@ pub fn CSharpParser::parse_compilation_unit(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserCompilation_unitContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=0, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=0,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -1652,8 +1670,20 @@ pub fn CSharpParser::parse_namespace_or_type_name(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserNamespace_or_type_nameContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=1, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=1,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -1735,8 +1765,20 @@ pub fn CSharpParser::parse_type_(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserType_Context raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=2, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=2,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -1814,8 +1856,20 @@ pub fn CSharpParser::parse_base_type(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserBase_typeContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=3, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=3,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -1904,8 +1958,20 @@ pub fn CSharpParser::parse_tuple_type(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserTuple_typeContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=4, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=4,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -1983,8 +2049,20 @@ pub fn CSharpParser::parse_tuple_element(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserTuple_elementContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=5, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=5,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -2048,8 +2126,20 @@ pub fn CSharpParser::parse_simple_type(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserSimple_typeContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=6, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=6,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -2113,8 +2203,20 @@ pub fn CSharpParser::parse_numeric_type(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserNumeric_typeContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=7, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=7,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -2187,8 +2289,20 @@ pub fn CSharpParser::parse_integral_type(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserIntegral_typeContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=8, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=8,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -2299,8 +2413,20 @@ pub fn CSharpParser::parse_floating_point_type(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserFloating_point_typeContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=9, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=9,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -2362,8 +2488,20 @@ pub fn CSharpParser::parse_class_type(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserClass_typeContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=10, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=10,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -2441,8 +2579,20 @@ pub fn CSharpParser::parse_type_argument_list(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserType_argument_listContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=11, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=11,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -2518,8 +2668,20 @@ pub fn CSharpParser::parse_argument_list(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserArgument_listContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=12, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=12,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -2583,8 +2745,20 @@ pub fn CSharpParser::parse_argument(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserArgumentContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=13, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=13,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -2699,8 +2873,20 @@ pub fn CSharpParser::parse_expression(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserExpressionContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=14, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=14,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -2773,8 +2959,20 @@ pub fn CSharpParser::parse_non_assignment_expression(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserNon_assignment_expressionContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=15, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=15,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -2849,8 +3047,20 @@ pub fn CSharpParser::parse_assignment(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserAssignmentContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=16, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=16,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -2941,8 +3151,20 @@ pub fn CSharpParser::parse_assignment_operator(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserAssignment_operatorContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=17, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=17,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -3069,8 +3291,20 @@ pub fn CSharpParser::parse_conditional_expression(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserConditional_expressionContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=18, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=18,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -3150,8 +3384,20 @@ pub fn CSharpParser::parse_null_coalescing_expression(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserNull_coalescing_expressionContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=19, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=19,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -3224,8 +3470,20 @@ pub fn CSharpParser::parse_conditional_or_expression(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserConditional_or_expressionContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=20, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=20,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -3289,8 +3547,20 @@ pub fn CSharpParser::parse_conditional_and_expression(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserConditional_and_expressionContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=21, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=21,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -3354,8 +3624,20 @@ pub fn CSharpParser::parse_inclusive_or_expression(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserInclusive_or_expressionContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=22, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=22,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -3419,8 +3701,20 @@ pub fn CSharpParser::parse_exclusive_or_expression(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserExclusive_or_expressionContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=23, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=23,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -3484,8 +3778,20 @@ pub fn CSharpParser::parse_and_expression(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserAnd_expressionContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=24, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=24,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -3549,8 +3855,20 @@ pub fn CSharpParser::parse_equality_expression(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserEquality_expressionContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=25, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=25,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -3621,8 +3939,20 @@ pub fn CSharpParser::parse_relational_expression(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserRelational_expressionContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=26, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=26,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -3735,8 +4065,20 @@ pub fn CSharpParser::parse_shift_expression(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserShift_expressionContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=27, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=27,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -3809,8 +4151,20 @@ pub fn CSharpParser::parse_additive_expression(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserAdditive_expressionContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=28, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=28,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -3881,8 +4235,20 @@ pub fn CSharpParser::parse_multiplicative_expression(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserMultiplicative_expressionContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=29, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=29,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -3960,8 +4326,20 @@ pub fn CSharpParser::parse_switch_expression(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserSwitch_expressionContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=30, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=30,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -4055,8 +4433,20 @@ pub fn CSharpParser::parse_switch_expression_arms(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserSwitch_expression_armsContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=31, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=31,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -4120,8 +4510,20 @@ pub fn CSharpParser::parse_switch_expression_arm(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserSwitch_expression_armContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=32, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=32,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -4205,8 +4607,20 @@ pub fn CSharpParser::parse_range_expression(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserRange_expressionContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=33, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=33,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -4270,8 +4684,20 @@ pub fn CSharpParser::parse_unary_expression(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserUnary_expressionContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=34, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=34,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -4407,8 +4833,20 @@ pub fn CSharpParser::parse_cast_expression(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserCast_expressionContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=35, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=35,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -4486,8 +4924,20 @@ pub fn CSharpParser::parse_primary_expression(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserPrimary_expressionContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=36, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=36,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -4617,8 +5067,20 @@ pub fn CSharpParser::parse_primary_expression_start(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserPrimary_expression_startContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=37, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=37,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -5490,8 +5952,20 @@ pub fn CSharpParser::parse_throwable_expression(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserThrowable_expressionContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=38, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=38,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -5557,8 +6031,20 @@ pub fn CSharpParser::parse_throw_expression(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserThrow_expressionContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=39, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=39,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -5622,8 +6108,20 @@ pub fn CSharpParser::parse_member_access(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserMember_accessContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=40, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=40,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -5703,8 +6201,20 @@ pub fn CSharpParser::parse_bracket_expression(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserBracket_expressionContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=41, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=41,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -5789,8 +6299,20 @@ pub fn CSharpParser::parse_indexer_argument(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserIndexer_argumentContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=42, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=42,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -5863,8 +6385,20 @@ pub fn CSharpParser::parse_predefined_type(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserPredefined_typeContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=43, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=43,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -6017,8 +6551,20 @@ pub fn CSharpParser::parse_expression_list(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserExpression_listContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=44, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=44,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -6082,8 +6628,20 @@ pub fn CSharpParser::parse_object_or_collection_initializer(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserObject_or_collection_initializerContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=45, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=45,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -6149,8 +6707,20 @@ pub fn CSharpParser::parse_object_initializer(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserObject_initializerContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=46, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=46,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -6228,8 +6798,20 @@ pub fn CSharpParser::parse_member_initializer_list(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserMember_initializer_listContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=47, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=47,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -6293,8 +6875,20 @@ pub fn CSharpParser::parse_member_initializer(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserMember_initializerContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=48, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=48,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -6390,8 +6984,20 @@ pub fn CSharpParser::parse_initializer_value(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserInitializer_valueContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=49, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=49,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -6457,8 +7063,20 @@ pub fn CSharpParser::parse_collection_initializer(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserCollection_initializerContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=50, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=50,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -6536,8 +7154,20 @@ pub fn CSharpParser::parse_element_initializer(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserElement_initializerContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=51, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=51,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -6617,8 +7247,20 @@ pub fn CSharpParser::parse_anonymous_object_initializer(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserAnonymous_object_initializerContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=52, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=52,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -6696,8 +7338,20 @@ pub fn CSharpParser::parse_member_declarator_list(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserMember_declarator_listContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=53, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=53,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -6761,8 +7415,20 @@ pub fn CSharpParser::parse_member_declarator(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserMember_declaratorContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=54, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=54,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -6844,8 +7510,20 @@ pub fn CSharpParser::parse_unbound_type_name(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserUnbound_type_nameContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=55, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=55,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -6925,8 +7603,20 @@ pub fn CSharpParser::parse_generic_dimension_specifier(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserGeneric_dimension_specifierContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=56, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=56,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -6995,8 +7685,20 @@ pub fn CSharpParser::parse_isType(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserIsTypeContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=57, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=57,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -7092,8 +7794,20 @@ pub fn CSharpParser::parse_isTypePatternArms(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserIsTypePatternArmsContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=58, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=58,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -7171,8 +7885,20 @@ pub fn CSharpParser::parse_isTypePatternArm(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserIsTypePatternArmContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=59, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=59,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -7245,8 +7971,20 @@ pub fn CSharpParser::parse_lambda_expression(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserLambda_expressionContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=60, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=60,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -7328,8 +8066,20 @@ pub fn CSharpParser::parse_anonymous_function_signature(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserAnonymous_function_signatureContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=61, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=61,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -7422,8 +8172,20 @@ pub fn CSharpParser::parse_explicit_anonymous_function_parameter_list(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserExplicit_anonymous_function_parameter_listContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=62, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=62,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -7491,8 +8253,20 @@ pub fn CSharpParser::parse_explicit_anonymous_function_parameter(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserExplicit_anonymous_function_parameterContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=63, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=63,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -7586,8 +8360,20 @@ pub fn CSharpParser::parse_implicit_anonymous_function_parameter_list(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserImplicit_anonymous_function_parameter_listContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=64, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=64,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -7653,8 +8439,20 @@ pub fn CSharpParser::parse_anonymous_function_body(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserAnonymous_function_bodyContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=65, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=65,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -7718,8 +8516,20 @@ pub fn CSharpParser::parse_query_expression(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserQuery_expressionContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=66, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=66,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -7785,8 +8595,20 @@ pub fn CSharpParser::parse_from_clause(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserFrom_clauseContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=67, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=67,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -7873,8 +8695,20 @@ pub fn CSharpParser::parse_query_body(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserQuery_bodyContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=68, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=68,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -7949,8 +8783,20 @@ pub fn CSharpParser::parse_query_body_clause(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserQuery_body_clauseContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=69, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=69,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -8043,8 +8889,20 @@ pub fn CSharpParser::parse_let_clause(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserLet_clauseContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=70, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=70,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -8124,8 +8982,20 @@ pub fn CSharpParser::parse_where_clause(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserWhere_clauseContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=71, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=71,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -8189,8 +9059,20 @@ pub fn CSharpParser::parse_combined_join_clause(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserCombined_join_clauseContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=72, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=72,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -8298,8 +9180,20 @@ pub fn CSharpParser::parse_orderby_clause(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserOrderby_clauseContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=73, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=73,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -8370,8 +9264,20 @@ pub fn CSharpParser::parse_ordering(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserOrderingContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=74, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=74,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -8449,8 +9355,20 @@ pub fn CSharpParser::parse_select_or_group_clause(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserSelect_or_group_clauseContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=75, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=75,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -8528,8 +9446,20 @@ pub fn CSharpParser::parse_query_continuation(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserQuery_continuationContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=76, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=76,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -8602,8 +9532,20 @@ pub fn CSharpParser::parse_statement(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserStatementContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=77, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=77,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -8678,8 +9620,20 @@ pub fn CSharpParser::parse_declarationStatement(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserDeclarationStatementContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=78, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=78,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -8761,8 +9715,20 @@ pub fn CSharpParser::parse_local_function_declaration(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserLocal_function_declarationContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=79, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=79,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -8828,8 +9794,20 @@ pub fn CSharpParser::parse_local_function_header(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserLocal_function_headerContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=80, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=80,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -8945,8 +9923,20 @@ pub fn CSharpParser::parse_local_function_modifiers(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserLocal_function_modifiersContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=81, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=81,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -9015,8 +10005,20 @@ pub fn CSharpParser::parse_local_function_body(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserLocal_function_bodyContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=82, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=82,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -9096,8 +10098,20 @@ pub fn CSharpParser::parse_labeled_Statement(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserLabeled_StatementContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=83, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=83,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -9170,8 +10184,20 @@ pub fn CSharpParser::parse_embedded_statement(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserEmbedded_statementContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=84, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=84,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -9235,8 +10261,20 @@ pub fn CSharpParser::parse_simple_embedded_statement(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserSimple_embedded_statementContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=85, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=85,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -10323,8 +11361,20 @@ pub fn CSharpParser::parse_block(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserBlockContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=86, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=86,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -10393,8 +11443,20 @@ pub fn CSharpParser::parse_local_variable_declaration(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserLocal_variable_declarationContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=87, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=87,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -10513,8 +11575,20 @@ pub fn CSharpParser::parse_local_variable_type(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserLocal_variable_typeContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=88, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=88,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -10576,8 +11650,20 @@ pub fn CSharpParser::parse_local_variable_declarator(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserLocal_variable_declaratorContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=89, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=89,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -10657,8 +11743,20 @@ pub fn CSharpParser::parse_local_variable_initializer(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserLocal_variable_initializerContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=90, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=90,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -10733,8 +11831,20 @@ pub fn CSharpParser::parse_local_constant_declaration(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserLocal_constant_declarationContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=91, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=91,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -10805,8 +11915,20 @@ pub fn CSharpParser::parse_if_body(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserIf_bodyContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=92, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=92,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -10868,8 +11990,20 @@ pub fn CSharpParser::parse_switch_section(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserSwitch_sectionContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=93, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=93,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -10935,8 +12069,20 @@ pub fn CSharpParser::parse_switch_label(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserSwitch_labelContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=94, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=94,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -11023,8 +12169,20 @@ pub fn CSharpParser::parse_case_guard(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserCase_guardContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=95, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=95,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -11088,8 +12246,20 @@ pub fn CSharpParser::parse_statement_list(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserStatement_listContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=96, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=96,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -11146,8 +12316,20 @@ pub fn CSharpParser::parse_for_initializer(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserFor_initializerContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=97, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=97,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -11220,8 +12402,20 @@ pub fn CSharpParser::parse_for_iterator(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserFor_iteratorContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=98, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=98,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -11285,8 +12479,20 @@ pub fn CSharpParser::parse_catch_clauses(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserCatch_clausesContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=99, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=99,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -11352,8 +12558,20 @@ pub fn CSharpParser::parse_specific_catch_clause(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserSpecific_catch_clauseContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=100, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=100,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -11456,8 +12674,20 @@ pub fn CSharpParser::parse_general_catch_clause(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserGeneral_catch_clauseContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=101, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=101,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -11528,8 +12758,20 @@ pub fn CSharpParser::parse_exception_filter(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserException_filterContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=102, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=102,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -11607,8 +12849,20 @@ pub fn CSharpParser::parse_finally_clause(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserFinally_clauseContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=103, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=103,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -11670,8 +12924,20 @@ pub fn CSharpParser::parse_resource_acquisition(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserResource_acquisitionContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=104, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=104,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -11737,8 +13003,20 @@ pub fn CSharpParser::parse_namespace_declaration(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserNamespace_declarationContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=105, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=105,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -11827,8 +13105,20 @@ pub fn CSharpParser::parse_qualified_identifier(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserQualified_identifierContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=106, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=106,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -11892,8 +13182,20 @@ pub fn CSharpParser::parse_namespace_body(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserNamespace_bodyContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=107, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=107,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -11982,8 +13284,20 @@ pub fn CSharpParser::parse_extern_alias_directives(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserExtern_alias_directivesContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=108, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=108,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -12040,8 +13354,20 @@ pub fn CSharpParser::parse_extern_alias_directive(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserExtern_alias_directiveContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=109, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=109,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -12119,8 +13445,20 @@ pub fn CSharpParser::parse_using_directives(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserUsing_directivesContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=110, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=110,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -12177,8 +13515,20 @@ pub fn CSharpParser::parse_using_directive(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserUsing_directiveContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=111, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=111,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -12370,8 +13720,20 @@ pub fn CSharpParser::parse_namespace_member_declarations(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserNamespace_member_declarationsContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=112, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=112,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -12428,8 +13790,20 @@ pub fn CSharpParser::parse_namespace_member_declaration(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserNamespace_member_declarationContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=113, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=113,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -12495,8 +13869,20 @@ pub fn CSharpParser::parse_type_declaration(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserType_declarationContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=114, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=114,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -12607,8 +13993,20 @@ pub fn CSharpParser::parse_qualified_alias_member(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserQualified_alias_memberContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=115, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=115,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -12681,8 +14079,20 @@ pub fn CSharpParser::parse_type_parameter_list(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserType_parameter_listContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=116, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=116,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -12760,8 +14170,20 @@ pub fn CSharpParser::parse_type_parameter(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserType_parameterContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=117, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=117,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -12827,8 +14249,20 @@ pub fn CSharpParser::parse_class_base(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserClass_baseContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=118, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=118,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -12908,8 +14342,20 @@ pub fn CSharpParser::parse_interface_type_list(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserInterface_type_listContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=119, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=119,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -12973,8 +14419,20 @@ pub fn CSharpParser::parse_type_parameter_constraints_clauses(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserType_parameter_constraints_clausesContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=120, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=120,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -13031,8 +14489,20 @@ pub fn CSharpParser::parse_type_parameter_constraints_clause(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserType_parameter_constraints_clauseContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=121, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=121,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -13112,8 +14582,20 @@ pub fn CSharpParser::parse_type_parameter_constraints(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserType_parameter_constraintsContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=122, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=122,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -13195,8 +14677,20 @@ pub fn CSharpParser::parse_primary_constraint(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserPrimary_constraintContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=123, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=123,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -13281,8 +14775,20 @@ pub fn CSharpParser::parse_secondary_constraints(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserSecondary_constraintsContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=124, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=124,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -13346,8 +14852,20 @@ pub fn CSharpParser::parse_constructor_constraint(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserConstructor_constraintContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=125, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=125,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -13416,8 +14934,20 @@ pub fn CSharpParser::parse_class_body(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserClass_bodyContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=126, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=126,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -13488,8 +15018,20 @@ pub fn CSharpParser::parse_class_member_declarations(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserClass_member_declarationsContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=127, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=127,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -13546,8 +15088,20 @@ pub fn CSharpParser::parse_class_member_declaration(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserClass_member_declarationContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=128, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=128,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -13631,8 +15185,20 @@ pub fn CSharpParser::parse_all_member_modifiers(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserAll_member_modifiersContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=129, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=129,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -13689,8 +15255,20 @@ pub fn CSharpParser::parse_all_member_modifier(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserAll_member_modifierContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=130, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=130,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -13850,8 +15428,20 @@ pub fn CSharpParser::parse_common_member_declaration(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserCommon_member_declarationContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=131, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=131,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -14037,8 +15627,20 @@ pub fn CSharpParser::parse_typed_member_declaration(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserTyped_member_declarationContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=132, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=132,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -14168,8 +15770,20 @@ pub fn CSharpParser::parse_constant_declarators(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserConstant_declaratorsContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=133, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=133,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -14233,8 +15847,20 @@ pub fn CSharpParser::parse_constant_declarator(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserConstant_declaratorContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=134, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=134,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -14307,8 +15933,20 @@ pub fn CSharpParser::parse_variable_declarators(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserVariable_declaratorsContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=135, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=135,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -14372,8 +16010,20 @@ pub fn CSharpParser::parse_variable_declarator(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserVariable_declaratorContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=136, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=136,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -14446,8 +16096,20 @@ pub fn CSharpParser::parse_variable_initializer(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserVariable_initializerContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=137, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=137,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -14513,8 +16175,20 @@ pub fn CSharpParser::parse_return_type(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserReturn_typeContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=138, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=138,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -14576,8 +16250,20 @@ pub fn CSharpParser::parse_member_name(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserMember_nameContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=139, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=139,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -14634,8 +16320,20 @@ pub fn CSharpParser::parse_method_body(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserMethod_bodyContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=140, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=140,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -14697,8 +16395,20 @@ pub fn CSharpParser::parse_formal_parameter_list(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserFormal_parameter_listContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=141, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=141,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -14771,8 +16481,20 @@ pub fn CSharpParser::parse_fixed_parameters(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserFixed_parametersContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=142, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=142,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -14836,8 +16558,20 @@ pub fn CSharpParser::parse_fixed_parameter(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserFixed_parameterContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=143, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=143,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -14919,8 +16653,20 @@ pub fn CSharpParser::parse_parameter_modifier(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserParameter_modifierContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=144, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=144,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -14996,8 +16742,20 @@ pub fn CSharpParser::parse_parameter_array(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserParameter_arrayContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=145, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=145,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -15079,8 +16837,20 @@ pub fn CSharpParser::parse_accessor_declarations(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserAccessor_declarationsContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=146, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=146,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -15205,8 +16975,20 @@ pub fn CSharpParser::parse_get_accessor_declaration(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserGet_accessor_declarationContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=147, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=147,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -15288,8 +17070,20 @@ pub fn CSharpParser::parse_set_accessor_declaration(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserSet_accessor_declarationContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=148, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=148,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -15371,8 +17165,20 @@ pub fn CSharpParser::parse_accessor_modifier(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserAccessor_modifierContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=149, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=149,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -15441,8 +17247,20 @@ pub fn CSharpParser::parse_accessor_body(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserAccessor_bodyContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=150, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=150,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -15504,8 +17322,20 @@ pub fn CSharpParser::parse_event_accessor_declarations(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserEvent_accessor_declarationsContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=151, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=151,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -15601,8 +17431,20 @@ pub fn CSharpParser::parse_add_accessor_declaration(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserAdd_accessor_declarationContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=152, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=152,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -15673,8 +17515,20 @@ pub fn CSharpParser::parse_remove_accessor_declaration(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserRemove_accessor_declarationContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=153, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=153,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -15745,8 +17599,20 @@ pub fn CSharpParser::parse_overloadable_operator(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserOverloadable_operatorContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=154, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=154,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -15950,8 +17816,20 @@ pub fn CSharpParser::parse_conversion_operator_declarator(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserConversion_operator_declaratorContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=155, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=155,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -16050,8 +17928,20 @@ pub fn CSharpParser::parse_constructor_initializer(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserConstructor_initializerContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=156, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=156,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -16143,8 +18033,20 @@ pub fn CSharpParser::parse_body(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserBodyContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=157, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=157,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -16204,8 +18106,20 @@ pub fn CSharpParser::parse_struct_interfaces(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserStruct_interfacesContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=158, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=158,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -16269,8 +18183,20 @@ pub fn CSharpParser::parse_struct_body(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserStruct_bodyContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=159, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=159,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -16341,8 +18267,20 @@ pub fn CSharpParser::parse_struct_member_declaration(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserStruct_member_declarationContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=160, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=160,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -16447,8 +18385,20 @@ pub fn CSharpParser::parse_array_type(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserArray_typeContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=161, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=161,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -16528,8 +18478,20 @@ pub fn CSharpParser::parse_rank_specifier(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserRank_specifierContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=162, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=162,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -16598,8 +18560,20 @@ pub fn CSharpParser::parse_array_initializer(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserArray_initializerContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=163, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=163,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -16677,8 +18651,20 @@ pub fn CSharpParser::parse_variant_type_parameter_list(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserVariant_type_parameter_listContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=164, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=164,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -16756,8 +18742,20 @@ pub fn CSharpParser::parse_variant_type_parameter(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserVariant_type_parameterContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=165, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=165,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -16832,8 +18830,20 @@ pub fn CSharpParser::parse_variance_annotation(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserVariance_annotationContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=166, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=166,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -16895,8 +18905,20 @@ pub fn CSharpParser::parse_interface_base(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserInterface_baseContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=167, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=167,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -16960,8 +18982,20 @@ pub fn CSharpParser::parse_interface_body(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserInterface_bodyContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=168, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=168,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -17032,8 +19066,20 @@ pub fn CSharpParser::parse_interface_member_declaration(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserInterface_member_declarationContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=169, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=169,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -17240,8 +19286,20 @@ pub fn CSharpParser::parse_interface_accessors(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserInterface_accessorsContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=170, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=170,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -17319,8 +19377,20 @@ pub fn CSharpParser::parse_enum_base(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserEnum_baseContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=171, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=171,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -17382,8 +19452,20 @@ pub fn CSharpParser::parse_enum_body(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserEnum_bodyContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=172, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=172,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -17461,8 +19543,20 @@ pub fn CSharpParser::parse_enum_member_declaration(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserEnum_member_declarationContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=173, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=173,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -17544,8 +19638,20 @@ pub fn CSharpParser::parse_global_attribute_section(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserGlobal_attribute_sectionContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=174, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=174,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -17639,8 +19745,20 @@ pub fn CSharpParser::parse_global_attribute_target(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserGlobal_attribute_targetContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=175, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=175,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -17704,8 +19822,20 @@ pub fn CSharpParser::parse_attributes(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserAttributesContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=176, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=176,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -17762,8 +19892,20 @@ pub fn CSharpParser::parse_attribute_section(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserAttribute_sectionContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=177, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=177,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -17857,8 +19999,20 @@ pub fn CSharpParser::parse_attribute_target(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserAttribute_targetContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=178, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=178,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -17922,8 +20076,20 @@ pub fn CSharpParser::parse_attribute_list(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserAttribute_listContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=179, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=179,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -17987,8 +20153,20 @@ pub fn CSharpParser::parse_attribute(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserAttributeContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=180, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=180,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -18075,8 +20253,20 @@ pub fn CSharpParser::parse_attribute_argument(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserAttribute_argumentContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=181, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=181,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -18149,8 +20339,20 @@ pub fn CSharpParser::parse_pointer_type(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserPointer_typeContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=182, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=182,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -18246,8 +20448,20 @@ pub fn CSharpParser::parse_fixed_pointer_declarators(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserFixed_pointer_declaratorsContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=183, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=183,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -18311,8 +20525,20 @@ pub fn CSharpParser::parse_fixed_pointer_declarator(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserFixed_pointer_declaratorContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=184, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=184,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -18385,8 +20611,20 @@ pub fn CSharpParser::parse_fixed_pointer_initializer(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserFixed_pointer_initializerContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=185, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=185,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -18459,8 +20697,20 @@ pub fn CSharpParser::parse_fixed_size_buffer_declarator(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserFixed_size_buffer_declaratorContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=186, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=186,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -18540,8 +20790,20 @@ pub fn CSharpParser::parse_stackalloc_initializer(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserStackalloc_initializerContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=187, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=187,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -18647,8 +20909,20 @@ pub fn CSharpParser::parse_right_arrow(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserRight_arrowContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=188, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=188,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -18724,8 +20998,20 @@ pub fn CSharpParser::parse_right_shift(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserRight_shiftContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=189, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=189,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -18794,8 +21080,20 @@ pub fn CSharpParser::parse_right_shift_assignment(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserRight_shift_assignmentContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=190, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=190,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -18871,8 +21169,20 @@ pub fn CSharpParser::parse_literal(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserLiteralContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=191, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=191,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -18978,8 +21288,20 @@ pub fn CSharpParser::parse_boolean_literal(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserBoolean_literalContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=192, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=192,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -19041,8 +21363,20 @@ pub fn CSharpParser::parse_string_literal(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserString_literalContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=193, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=193,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -19122,8 +21456,20 @@ pub fn CSharpParser::parse_interpolated_regular_string(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserInterpolated_regular_stringContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=194, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=194,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -19194,8 +21540,20 @@ pub fn CSharpParser::parse_interpolated_verbatium_string(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserInterpolated_verbatium_stringContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=195, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=195,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -19266,8 +21624,20 @@ pub fn CSharpParser::parse_interpolated_regular_string_part(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserInterpolated_regular_string_partContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=196, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=196,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -19345,8 +21715,20 @@ pub fn CSharpParser::parse_interpolated_verbatium_string_part(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserInterpolated_verbatium_string_partContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=197, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=197,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -19424,8 +21806,20 @@ pub fn CSharpParser::parse_interpolated_string_expression(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserInterpolated_string_expressionContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=198, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=198,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -19503,8 +21897,20 @@ pub fn CSharpParser::parse_keyword(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserKeywordContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=199, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=199,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -20096,8 +22502,20 @@ pub fn CSharpParser::parse_class_definition(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserClass_definitionContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=200, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=200,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -20204,8 +22622,20 @@ pub fn CSharpParser::parse_struct_definition(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserStruct_definitionContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=201, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=201,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -20326,8 +22756,20 @@ pub fn CSharpParser::parse_interface_definition(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserInterface_definitionContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=202, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=202,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -20434,8 +22876,20 @@ pub fn CSharpParser::parse_enum_definition(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserEnum_definitionContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=203, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=203,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -20524,8 +22978,20 @@ pub fn CSharpParser::parse_delegate_definition(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserDelegate_definitionContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=204, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=204,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -20646,8 +23112,20 @@ pub fn CSharpParser::parse_event_declaration(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserEvent_declarationContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=205, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=205,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -20757,8 +23235,20 @@ pub fn CSharpParser::parse_field_declaration(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserField_declarationContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=206, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=206,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -20822,8 +23312,20 @@ pub fn CSharpParser::parse_property_declaration(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserProperty_declarationContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=207, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=207,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -20944,8 +23446,20 @@ pub fn CSharpParser::parse_constant_declaration(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserConstant_declarationContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=208, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=208,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -21023,8 +23537,20 @@ pub fn CSharpParser::parse_indexer_declaration(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserIndexer_declarationContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=209, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=209,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -21150,8 +23676,20 @@ pub fn CSharpParser::parse_destructor_definition(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserDestructor_definitionContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=210, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=210,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -21236,8 +23774,20 @@ pub fn CSharpParser::parse_constructor_declaration(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserConstructor_declarationContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=211, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=211,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -21333,8 +23883,20 @@ pub fn CSharpParser::parse_method_declaration(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserMethod_declarationContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=212, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=212,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -21466,8 +24028,20 @@ pub fn CSharpParser::parse_method_member_name(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserMethod_member_nameContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=213, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=213,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -21547,8 +24121,20 @@ pub fn CSharpParser::parse_operator_declaration(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserOperator_declarationContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=214, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=214,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -21681,8 +24267,20 @@ pub fn CSharpParser::parse_arg_declaration(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserArg_declarationContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=215, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=215,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -21762,8 +24360,20 @@ pub fn CSharpParser::parse_method_invocation(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserMethod_invocationContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=216, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=216,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -21834,8 +24444,20 @@ pub fn CSharpParser::parse_object_creation_expression(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserObject_creation_expressionContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=217, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=217,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|
@@ -21915,8 +24537,20 @@ pub fn CSharpParser::parse_identifier(
   self : CSharpParser,
   source : String,
   predicate? : @runtime.ParserPredicate,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
 ) -> CSharpParserIdentifierContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=218, predicate?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=218,
+      predicate?,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+    ),
+  }
 }
 
 ///|

@@ -195,6 +195,9 @@ pub fn CSharpPreprocessorParser::recognize(
   report_prediction~ : Bool = false,
   build_tree~ : Bool = true,
   diagnostic? : (@runtime.Diagnostic) -> Unit,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
   parser_action? : @runtime.ParserAction,
 ) -> @runtime.DefaultParseResult raise @runtime.RuntimeError {
   self.grammar.parse_default(
@@ -208,6 +211,9 @@ pub fn CSharpPreprocessorParser::recognize(
     report_prediction~,
     build_tree~,
     diagnostic?,
+    lexer_predicate?,
+    lexer_context_predicate?,
+    lexer_action?,
     parser_action?,
   )
 }
@@ -239,9 +245,21 @@ pub fn CSharpPreprocessorParserPreprocessor_directiveContext::from_raw(
 pub fn CSharpPreprocessorParser::parse_preprocessor_directive(
   self : CSharpPreprocessorParser,
   source : String,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
   parser_action? : @runtime.ParserAction,
 ) -> CSharpPreprocessorParserPreprocessor_directiveContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=0, parser_action?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=0,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+      parser_action?,
+    ),
+  }
 }
 
 ///|
@@ -688,9 +706,21 @@ pub fn CSharpPreprocessorParserDirective_new_line_or_sharpContext::from_raw(
 pub fn CSharpPreprocessorParser::parse_directive_new_line_or_sharp(
   self : CSharpPreprocessorParser,
   source : String,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
   parser_action? : @runtime.ParserAction,
 ) -> CSharpPreprocessorParserDirective_new_line_or_sharpContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=1, parser_action?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=1,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+      parser_action?,
+    ),
+  }
 }
 
 ///|
@@ -753,9 +783,21 @@ pub fn CSharpPreprocessorParserPreprocessor_expressionContext::from_raw(
 pub fn CSharpPreprocessorParser::parse_preprocessor_expression(
   self : CSharpPreprocessorParser,
   source : String,
+  lexer_predicate? : @runtime.LexerPredicate,
+  lexer_context_predicate? : @runtime.LexerContextPredicate,
+  lexer_action? : @runtime.LexerAction,
   parser_action? : @runtime.ParserAction,
 ) -> CSharpPreprocessorParserPreprocessor_expressionContext raise @runtime.RuntimeError {
-  { node: self.grammar.parse_generated(source, start_rule=2, parser_action?), }
+  {
+    node: self.grammar.parse_generated(
+      source,
+      start_rule=2,
+      lexer_predicate?,
+      lexer_context_predicate?,
+      lexer_action?,
+      parser_action?,
+    ),
+  }
 }
 
 ///|
