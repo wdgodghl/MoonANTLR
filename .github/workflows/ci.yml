@@ -21,11 +21,13 @@ jobs:
           node-version: "24"
       - name: Install pinned MoonBit toolchain
         run: |
-          curl -fsSL https://cli.moonbitlang.com/install/unix.sh | bash -s -- 1.0.0-rc1+3c0520448
+          curl -fsSL https://cli.moonbitlang.com/install/unix.sh | bash -s -- 1.0.0-rc3+59b6157b9
           echo "$HOME/.moon/bin" >> "$GITHUB_PATH"
       - run: moon update
       - name: Record check, build, full test inventory and real execution
         run: python3 tools/acceptance.py target --target ${{ matrix.target }} --output .local/acceptance/${{ matrix.target }}.json
+      - name: Exercise public API scenarios in release mode
+        run: moon test acceptance --target ${{ matrix.target }} --release --deny-warn
       - run: moon run cmd/main --target ${{ matrix.target }} --deny-warn
       - run: moon run examples/evaluate --target ${{ matrix.target }} --deny-warn
       - run: moon run examples/csv --target ${{ matrix.target }} --deny-warn
@@ -60,7 +62,7 @@ jobs:
           python-version: "3.12"
       - name: Install pinned MoonBit toolchain
         run: |
-          curl -fsSL https://cli.moonbitlang.com/install/unix.sh | bash -s -- 1.0.0-rc1+3c0520448
+          curl -fsSL https://cli.moonbitlang.com/install/unix.sh | bash -s -- 1.0.0-rc3+59b6157b9
           echo "$HOME/.moon/bin" >> "$GITHUB_PATH"
       - run: python3 tools/check_toolchain.py
       - run: moon update

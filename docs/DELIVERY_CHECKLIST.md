@@ -3,10 +3,10 @@
 本清单对应申报书的具体功能及验收条件。嵌入的 Java/C# 正文按申报方案迁移为
 MoonBit 绑定，不宣称自动翻译任意宿主程序。
 
-验收版本为 `0.2.3`，工具链固定为 `moonc 1.0.0-rc1+3c0520448`。
-`tools/check_toolchain.py` 在 CI 中拒绝低于 `1.0.0-rc1` 的编译器。
+验收版本为 `0.2.4`，工具链固定为 `moonc 1.0.0-rc3+59b6157b9`。
+`tools/check_toolchain.py` 在 CI 中拒绝低于 `1.0.0-rc3` 的编译器。
 完整测试清单由 `moon test --outline` 提取；每个目标的实际执行数量、失败数、工具链与 Git 提交由 CI 的 `final-acceptance` 工件记录。示例、CLI 与浏览器编辑器继续由 CI 执行。
-安装与发布版本可通过 `moon view wdgodghl/moonantlr@0.2.3` 核对。
+安装与发布版本可通过 `moon view wdgodghl/moonantlr@0.2.4` 核对。
 
 | 申报内容 | 实现与验证入口 |
 | --- | --- |

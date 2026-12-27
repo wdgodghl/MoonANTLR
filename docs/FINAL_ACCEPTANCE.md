@@ -1,26 +1,26 @@
-# 0.2.3 最终验收报告与证据索引
+# 0.2.4 最终验收报告与证据索引
 
-验收版本为 `wdgodghl/moonantlr@0.2.3`。原申报书保持原样，功能范围不作缩减。
+验收版本为 `wdgodghl/moonantlr@0.2.4`。原申报书保持原样，功能范围不作缩减。
 逐条实现与执行证据见 [申报范围核对](SUBMISSION_AUDIT.md)。0.2.3 增加 EOF 竞争、缺失末项恢复、生成入口谓词失败及拆分语法宿主回调回归；旧版绿色记录不能证明这些缺陷已修复。
 结果以同一提交的实际执行工件为准：`final-acceptance/final.json` 记录源提交、工具链、完整清单、四目标数量、失败及未解释差异；`published-package-acceptance/result.json` 记录线上版本、下载 ZIP、安装验证、许可证和源代码一致性。任一必需报告缺失或失败均不能认定通过。
 
 - [源码 CI 与运行记录](https://github.com/wdgodghl/MoonANTLR/actions/workflows/ci.yml)：四目标、官方 Java 再生成、汇总门禁。
-- [线上发布包独立验收记录](https://github.com/wdgodghl/MoonANTLR/actions/workflows/published.yml)：发布后对同一提交运行，指定版本 `0.2.3`。
-- [Mooncakes 发布模块](https://mooncakes.io/docs/wdgodghl/moonantlr)：用 `moon view wdgodghl/moonantlr@0.2.3 --json` 核对精确版本及线上 SHA-256。
+- [线上发布包独立验收记录](https://github.com/wdgodghl/MoonANTLR/actions/workflows/published.yml)：发布后对同一提交运行，指定版本 `0.2.4`。
+- [Mooncakes 发布模块](https://mooncakes.io/docs/wdgodghl/moonantlr)：用 `moon view wdgodghl/moonantlr@0.2.4 --json` 核对精确版本及线上 SHA-256。
 - `git rev-parse HEAD` 与上述报告中的 `source.commit` 应一致；不能用其他提交的绿色记录代替。
 
 ## 九条验收指南
 
 | 条件 | 代码及证据 | 独立复现 |
 | --- | --- | --- |
-| 1. MoonBit 为主要语言，moonc 不低于 1.0.0-rc1 | 运行时根目录、`csharp`、`generated`、`csv`、`evaluate` 均为 MoonBit；CI 固定 `1.0.0-rc1+3c0520448`，`check_toolchain.py` 拒绝旧版 | `moon version --all`；`python tools/check_toolchain.py` |
+| 1. MoonBit 为主要语言，moonc 不低于 1.0.0-rc3 | 运行时根目录、`csharp`、`generated`、`csv`、`evaluate` 均为 MoonBit；CI 固定 `1.0.0-rc3+59b6157b9`，`check_toolchain.py` 拒绝旧版 | `moon version --all`；`python tools/check_toolchain.py` |
 | 2. 公开仓库、清晰提交 | [公开仓库](https://github.com/wdgodghl/MoonANTLR)、[提交记录](https://github.com/wdgodghl/MoonANTLR/commits/main)；报告固定 Git commit 和源指纹 | `git clone`；对照报告中的提交 |
 | 3. 核心功能与清晰结构 | `docs/DELIVERY_CHECKLIST.md` 映射原申报的 JSON、Visitor、CSV、DSL、WASM 编辑器、C# 宿主迁移、预测、属性、动作及恢复 | 运行 README 示例与四目标测试 |
 | 4. README 可复现 | README 包含目标、固定版本安装、生成和运行示例；`VERIFICATION.md` 含完整证据重建命令 | 从干净 checkout 执行下方命令 |
-| 5. CI 检查、构建、测试 | `ci.yml` 四目标实际 check/build/test；完整参考重建；最终 gate；缺失/失败/旧证据/日志被改均失败 | `tools/acceptance.py target/reference/gate` |
-| 6. 至少一个运行示例 | `examples/evaluate`、`csv`、`csharp`、`typed`、`editor`、`cmd/main`；独立包验收另跑六项应用/API 测试 | `moon run examples/typed`；README 的编辑器命令 |
+| 5. CI 检查、构建、测试 | `ci.yml` 四目标实际 check/build/test 及 Release 应用回归；完整参考重建；最终 gate；缺失/失败/旧证据/日志被改均失败 | `tools/acceptance.py target/reference/gate` |
+| 6. 至少一个运行示例 | `examples/evaluate`、`csv`、`csharp`、`typed`、`editor`、`cmd/main`；独立包验收另跑九项应用/API 测试，覆盖 EOF、失败谓词及拆分语法回调 | `moon run examples/typed`；README 的编辑器命令 |
 | 7. 核心路径完整测试 | 保留 0.2.2 原有全部测试；357 个官方描述、原有扩展差分、C# 58 项异常专项；完整测试清单与实际摘要相互核对 | 四个目标分别运行 `acceptance.py target` |
-| 8. 发布 Mooncakes | 精确版本 `0.2.3`；干净外部临时工程只使用注册表依赖；四目标实际运行；下载线上 ZIP 并核验源提交 | `check_registry_release.py --version 0.2.3`；线上工件必须成功 |
+| 8. 发布 Mooncakes | 精确版本 `0.2.4`；干净外部临时工程只使用注册表依赖；四目标实际运行；下载线上 ZIP 并核验源提交 | `check_registry_release.py --version 0.2.4`；线上工件必须成功 |
 | 9. OSI 许可证及第三方声明 | BSD-3-Clause、EPL-1.0、ANTLR 版权、C# 原始和派生许可证保留；生成器携带头部/相邻许可；实际线上 ZIP 校验 | `check_distribution.py --archive <实际线上ZIP>` |
 
 ## 完整兼容性清单
@@ -47,7 +47,7 @@ python tools/acceptance.py target --target native --output .local/acceptance/nat
 python tools/acceptance.py reference --jar /path/to/antlr-4.13.2-complete.jar --output .local/acceptance/reference.json
 python tools/acceptance.py gate --reports .local/acceptance --output .local/acceptance/final.json
 python tools/check_acceptance_gate.py --reports .local/acceptance
-python tools/check_registry_release.py --version 0.2.3 --output .local/registry-acceptance/result.json
+python tools/check_registry_release.py --version 0.2.4 --output .local/registry-acceptance/result.json
 ```
 
 参考命令清单在 `tools/reference_commands.json`，完整再生成不使用 `--reuse`。CI 的 gate 汇总真实工件，校验源指纹、提交、命令退出码、日志哈希、完整测试清单、官方迁移数和失败数；故意移除、失败、过期、计数矛盾、改动日志或遗漏生成入口测试的六种负向检查也必须通过。

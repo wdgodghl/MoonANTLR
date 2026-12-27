@@ -19,7 +19,7 @@ moon run examples/typed
 moon run cmd/main
 ```
 
-The acceptance baseline uses moonc 1.0.0-rc1+3c0520448. All declared runtime logic is MoonBit and has
+The acceptance baseline uses moonc 1.0.0-rc3+59b6157b9. All declared runtime logic is MoonBit and has
 a registry dependency on `moonbitlang/x@0.5.7`; execution does not call Java or Python.
 
 ## Independent Java reference
@@ -148,7 +148,9 @@ mid-rule tree-building changes and start/stop boundaries of empty rules.
 
 ## Final acceptance receipts
 
-Pin `moonc 1.0.0-rc1+3c0520448`, JDK 17 and Python 3.10+. From a clean checkout:
+For each target, CI also runs `moon test acceptance --target <target> --release --deny-warn` against the checkout. Independent registry tests use a separate temporary project.
+
+Pin `moonc 1.0.0-rc3+59b6157b9`, JDK 17 and Python 3.10+. From a clean checkout:
 
 ```sh
 python tools/acceptance.py inventory
@@ -159,7 +161,7 @@ python tools/acceptance.py target --target native --output .local/acceptance/nat
 python tools/acceptance.py reference --jar /path/to/antlr-4.13.2-complete.jar --output .local/acceptance/reference.json
 python tools/acceptance.py gate --reports .local/acceptance --output .local/acceptance/final.json
 python tools/check_acceptance_gate.py --reports .local/acceptance
-python tools/check_registry_release.py --version 0.2.3 --output .local/registry-acceptance/result.json
+python tools/check_registry_release.py --version 0.2.4 --output .local/registry-acceptance/result.json
 ```
 
 生成入口和 EOF 回归可单独重建并运行：

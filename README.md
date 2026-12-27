@@ -6,7 +6,7 @@
 
 MoonANTLR 面向 ANTLR4 的 MoonBit 代码生成目标与运行时：让 `.g4` 语法能够在 MoonBit 原生程序和 WebAssembly 中复用，为语言工具、配置处理和 DSL 提供解析基础。
 
-当前是早期开发版本。已打通 ANTLR 4.13.2 序列化 ATN → MoonBit 语法模块 → 词法分析与解析树的执行链路，提供 JSON、算术、CSV、词法模式、左递归与决策预测语法的 Java 对照测试，以及可运行的算术求值、CSV 字段提取和 JSON 报告工具。运行时完全使用 MoonBit；Java 和 Python 仅用于生成语法数据和参考测试。
+项目已打通 ANTLR 4.13.2 序列化 ATN → MoonBit 语法模块 → 词法分析与解析树的执行链路，提供 JSON、算术、CSV、词法模式、左递归与决策预测语法的 Java 对照测试，以及可运行的算术求值、CSV 字段提取和 JSON 报告工具。运行时完全使用 MoonBit；Java 和 Python 仅用于生成语法数据和参考测试。
 
 ## 当前能力
 
@@ -26,17 +26,18 @@ MoonANTLR 面向 ANTLR4 的 MoonBit 代码生成目标与运行时：让 `.g4` �
 
 ## 安装与运行
 
-Mooncakes 模块为 `wdgodghl/moonantlr`。本次验收版本为 **0.2.3**，安装时明确指定版本：
+Mooncakes 模块为 `wdgodghl/moonantlr`。本次验收版本为 **0.2.4**，安装时明确指定版本：
 
 ```sh
-moon add wdgodghl/moonantlr@0.2.3
+moon add wdgodghl/moonantlr@0.2.4
 ```
 
-旧的 0.1.2 发布包不包含本次验收的全部功能，请使用 0.2.3 或对应源码。
+0.2.4 将验收工具链升级至 rc3，保留 0.2.3 的公开接口。四个后端都运行完整测试，并额外以 Release 模式验证九项应用与接口用例。
+
 0.2.3 修复 EOF 末项词法竞争、缺失末项恢复及生成入口谓词失败后的错误回溯，并补齐拆分语法的 Lexer 宿主回调转发。
 申报范围、实际入口与验证路径见[核对表](docs/SUBMISSION_AUDIT.md)。
 
-需要 MoonBit 编译器 **1.0.0-rc1 或更新版本**。CI 固定使用 **1.0.0-rc1+3c0520448**，检查、构建和测试 wasm、wasm-gc、JS、native 四个目标。也可从源码运行：
+需要 MoonBit 编译器 **1.0.0-rc3 或更新版本**。CI 固定使用 **1.0.0-rc3+59b6157b9**，检查、构建和测试 wasm、wasm-gc、JS、native 四个目标。也可从源码运行：
 
 工具链安装方式见 [MoonBit 官方下载页](https://www.moonbitlang.com/download)。
 
