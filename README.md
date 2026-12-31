@@ -96,16 +96,37 @@ MoonBit 宿主实现。支持条件编译过滤、插值字符串状态、上下
 
 ## 库接口
 
-[`cmd/main`](cmd/main) 展示了调用生成语法模块的方法：
+安装依赖后，在可执行包的 `moon.pkg` 中导入 JSON 语法模块：
 
 ```moonbit
-let grammar = @json.grammar()
-let tokens = grammar.tokenize("{\"ready\":true}")
-let tree = grammar.parse("{\"ready\":true}")
-println(tree.to_sexpr())
+import {
+  "wdgodghl/moonantlr/generated/json",
+}
+
+pkgtype(kind: "executable")
 ```
 
-其中 `@json` 对应 `wdgodghl/moonantlr/generated/json`。基础运行时位于 `wdgodghl/moonantlr`，公开接口见 [pkg.generated.mbti](pkg.generated.mbti)。
+将以下代码保存为同一目录下的 `main.mbt`：
+
+```moonbit
+fn main {
+  try {
+    let grammar = @json.grammar()
+    let input = "{\"ready\":true}"
+    let tokens = grammar.tokenize(input)
+    println(tokens.length())
+    let tree = grammar.parse(input)
+    println(tree.to_sexpr())
+  } catch {
+    error => {
+      println(error.to_repr().to_string())
+      panic()
+    }
+  }
+}
+```
+
+在该目录运行 `moon check --deny-warn` 和 `moon run . --deny-warn`。第一行输出 Token 数量（含 EOF），第二行输出解析树。更多示例见 [cmd/main](cmd/main)，运行时公开接口见 [pkg.generated.mbti](pkg.generated.mbti)。
 
 ## 生成语法模块
 
